@@ -4,7 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>جزئیات محصول | زرنگار</title>
-<meta name="description" content="مشخصات فنی، تصاویر و قیمت دلاری محصولات صنعتی وارداتی زرنگار — حداقل سفارش ۲٬۰۰۰.">
+<meta name="description" content="مشخصات فنی، تصاویر و قیمت دلاری محصولات صنعتی وارداتی زرنگار.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@300;400;500;700;900&display=swap" rel="stylesheet">
@@ -80,8 +80,9 @@ img{max-width:100%;display:block}
 .chips{display:flex;flex-wrap:wrap;gap:8px}
 .chip{padding:6px 14px;border-radius:999px;font-size:.74rem;color:var(--gold-soft);
   background:rgba(212,175,55,.1);border:1px solid var(--line)}
+.chip.cat{background:rgba(212,175,55,.2);font-weight:700}
 
-.price-\boxed{padding:22px 24px;display:flex;flex-direction:column;gap:12px}
+.price-box{padding:22px 24px;display:flex;flex-direction:column;gap:12px}
 .price-main{display:flex;align-items:baseline;gap:12px}
 .price-main b{font-size:2.15rem;font-weight:900;color:var(--gold-soft);direction:ltr}
 .price-main span{font-size:.85rem;color:var(--muted)}
@@ -188,7 +189,7 @@ footer{margin-top:60px;padding:34px 0 10px;border-top:1px solid rgba(255,255,255
           <thead><tr><th>تعداد سفارش</th><th>قیمت واحد</th></tr></thead>
           <tbody id="tiers"></tbody>
         </table>
-        <div class="moq-line">📦 حداقل سفارش (MOQ): <span id="moq">۲٬۰۰۰</span></div>
+        <div class="moq-line">📦 حداقل سفارش (MOQ): <span id="moq">…</span></div>
       </div>
 
       <div class="actions">
@@ -198,7 +199,7 @@ footer{margin-top:60px;padding:34px 0 10px;border-top:1px solid rgba(255,255,255
 
       <div class="ship-note">
         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 7h11v10H3z"/><path d="M14 10h4l3 3v4h-7"/><circle cx="7" cy="18" r="2"/><circle cx="17" cy="18" r="2"/></svg>
-        <span id="ship">حمل دریایی • تحویل تقریبی ۱۷ تا ۲۴ روز کاری</span>
+        <span id="ship">…</span>
       </div>
     </div>
   </div>
@@ -253,141 +254,11 @@ footer{margin-top:60px;padding:34px 0 10px;border-top:1px solid rgba(255,255,255
   </a>
 </nav>
 
+<script src="products.js"></script>
 <script>
-// ── دیتای محصولات (برای افزودن محصول جدید، یک آیتم دیگر اضافه کنید) ──
-const P = {
-  1: {
-    fa: "دستکش بافتنی نایلونی ضدآب و ضدسرد",
-    en: "Nylon Knitted Gloves — Waterproof, Anti-slip, Cold Protection, Touchscreen-compatible",
-    badge: "ضدآب و ضدسرد",
-    price: "$1.00", unit: "قیمت هر جفت (سفارش ۲٬۰۰۰ جفت و بیشتر)",
-    tiers: [["۲٬۰۰۰ جفت و بیشتر", "$1.00 / جفت"]],
-    moq: "۲٬۰۰۰ جفت",
-    chips: ["ضدآب", "ضدسرد", "ضد لغزش", "سازگار با صفحه لمسی", "بستن کشی"],
-    imgs: [
-      "https://s.alicdn.com/@sc04/kf/H9173f00d0a2740b8bcc86178289a43aen.jpg_960x960q80.jpg",
-      "https://s.alicdn.com/@sc04/kf/H1355420f0b7f4143b94f7999fdabba2ei.jpg_960x960q80.jpg",
-      "https://s.alicdn.com/@sc04/kf/Ha79563a0384045b0b2c26f0e8d43f28cA.jpg_960x960q80.jpg"
-    ],
-    specs: [
-      ["جنس", "نایلون بافتنی"], ["برند", "ADTO"],
-      ["کشور سازنده", "چین"], ["نوع بستن", "کشی (Pull On)"],
-      ["محافظت در برابر", "سرما، لغزش و نفوذ آب"], ["قابلیت", "سازگار با صفحه لمسی"],
-      ["کاربرد", "کار صنعتی، باغبانی و حفاظت دست"], ["حداقل سفارش", "۲٬۰۰۰ جفت"]
-    ],
-    desc: "دستکش بافتنی نایلونی با قابلیت <strong>ضدآب و محافظت در برابر سرما</strong>؛ مناسب کارهای صنعتی، باغبانی و استفادهٔ روزمره در محیط‌های مرطوب و سرد. کف ضد لغزش و سازگاری با صفحهٔ لمسی، این دستکش را به انتخابی کاربردی برای کارگران و تکنسین‌ها تبدیل کرده است.",
-    supplier: "Changsha Xiangjia Metal Material Trading Co., Ltd.",
-    ship: "حمل دریایی • تحویل تقریبی ۱۷ تا ۲۴ روز کاری",
-    url: "https://www.alibaba.com/product-detail/subject_1601986873850.html"
-  },
-  2: {
-    fa: "دستکش ضدبرش سطح ۵ با روکش فوم نیتریل",
-    en: "CY EN388 Level 5 Cut Resistant Gloves — Nitrile Foam Coated HPPE Fiber, Level D",
-    badge: "ضدبرش EN388",
-    price: "$1.30", unit: "قیمت هر عدد (۳٬۰۰۰ تا ۱۱٬۹۹۹ عدد)",
-    tiers: [["۳٬۰۰۰ – ۱۱٬۹۹۹ عدد", "$1.30 / عدد"], ["۱۲٬۰۰۰ – ۱۱۹٬۹۹۹ عدد", "$0.91 / عدد"], ["۱۲۰٬۰۰۰ عدد و بیشتر", "$0.89 / عدد"]],
-    moq: "۲٬۰۰۰ عدد",
-    chips: ["ضدبرش سطح ۵ (Level D)", "ضداستاتیک", "سازگار با صفحه لمسی", "مچ بافتنی", "EN388"],
-    imgs: [
-      "https://s.alicdn.com/@sc04/kf/Haa4a2c933c814aeaa1c765381d730c7bB.jpg_960x960q80.jpg",
-      "https://s.alicdn.com/@sc04/kf/H0aac18af59e94a74a9d76a10ee5682c4T.jpg_960x960q80.jpg",
-      "https://s.alicdn.com/@sc04/kf/Ha3cc13ebe3524c5aba6ca74b06808b8ej.jpg_960x960q80.jpg"
-    ],
-    specs: [
-      ["جنس", "فوم نیتریل / الیاف HPPE (کولار و الیاف شیشه‌ای)"],
-      ["سطح محافظت", "ضدبرش سطح ۵ — EN388 Level D"],
-      ["بافت", "صاف (Smooth)"], ["نوع مچ", "بافتنی (Knit Wrist)"],
-      ["کارکردها", "ضدبرش، سازگار با صفحه لمسی"],
-      ["کاربرد", "فلزکاری، شیشه‌بری، کارهای عمومی صنعتی"],
-      ["ضداستاتیک", "دارد"], ["حداقل سفارش", "۲٬۰۰۰ عدد"]
-    ],
-    desc: "دستکش ایمنی <strong>ضدبرش سطح ۵ (EN388 Level D)</strong> با روکش فوم نیتریل و الیاف HPPE؛ مناسب کار با فلزات، شیشه و مواد برنده. روکش فوم نیتریل چسبندگی بالایی در محیط‌های روغنی و خشک ایجاد می‌کند و مچ بافتنی از نفوذ گرد و غبار جلوگیری می‌نماید. با تخفیف پلکانی حجمی برای سفارش‌های بالا.",
-    supplier: "Qingdao Chuangying Safety Products Co., Ltd.",
-    ship: "حمل دریایی • تحویل تقریبی ۱۷ تا ۲۴ روز کاری",
-    url: "https://www.alibaba.com/product-detail/subject_1601658360694.html"
-  },
-  3: {
-    fa: "دستکش ضدضربه و مقاوم در برابر شعله (نفت و گاز)",
-    en: "Custom Flame Resistant Aramid Palm Oil and Gas Impact Gloves for Pipeline Work",
-    badge: "ضدضربه و ضدشعله",
-    price: "$5.90", unit: "قیمت هر جفت (۳٬۰۰۰ تا ۵٬۹۹۹ جفت)",
-    tiers: [["۳٬۰۰۰ – ۵٬۹۹۹ جفت", "$5.90 / جفت"], ["۶٬۰۰۰ – ۱۱٬۹۹۹ جفت", "$5.70 / جفت"], ["۱۲٬۰۰۰ جفت و بیشتر", "$5.10 / جفت"]],
-    moq: "۲٬۰۰۰ جفت",
-    chips: ["مقاوم در برابر شعله", "ضدضربه", "ضد لغزش", "مچ ایمنی", "کف آرامید"],
-    imgs: [
-      "https://s.alicdn.com/@sc04/kf/Hfc4d3d8271b94c2b8d8bb8fc81f92dfem.jpg_960x960q80.jpg",
-      "https://s.alicdn.com/@sc04/kf/H9a9143301134472f83fef7faa9ecba1eO.jpg_960x960q80.jpg",
-      "https://s.alicdn.com/@sc04/kf/H1668ce24960248278244352502312ce9U.jpg_960x960q80.jpg"
-    ],
-    specs: [
-      ["جنس کف", "آرامید با روکش PVC"],
-      ["بافت", "با بافت (Textured)"],
-      ["نوع مچ", "مچ ایمنی (Safety Cuff)"],
-      ["کارکردها", "ضد لغزش، ضدضربه، ضد ارتعاش، بادوام"],
-      ["کاربرد", "لوله‌کشی، صنایع نفت و گاز، عملیات خطوط لوله"],
-      ["محافظت", "مقاوم در برابر شعله و ضربه"],
-      ["کشور سازنده", "چین (شاندونگ)"], ["حداقل سفارش", "۲٬۰۰۰ جفت"]
-    ],
-    desc: "دستکش تخصصی <strong>ضدضربه و مقاوم در برابر شعله</strong> با کف آرامید؛ طراحی‌شده برای کار در صنایع نفت و گاز، عملیات خطوط لوله و محیط‌های پرخطر. محافظت TPR در برابر ضربه، مچ ایمنی بلند و کف با بافت، ایمنی و چسبندگی بالایی در کارهای سنگین فراهم می‌کند.",
-    supplier: "Qingdao Blue Shield Protection Products Co., Ltd.",
-    ship: "حمل دریایی • تحویل تقریبی ۱۷ تا ۲۴ روز کاری",
-    url: "https://www.alibaba.com/product-detail/subject_1601941059249.html"
-  },
-  4: {
-    fa: "دستکش چرمی ضدبرش گاوی سطح A7",
-    en: "Durable Anticut Cowhide Split Leather Palm A7 Cut Resistant Work Gloves — Level 5",
-    badge: "ضدبرش A7",
-    price: "$3.14", unit: "قیمت هر جفت (۱۰۰ تا ۹۹۹ جفت)",
-    tiers: [["۱۰۰ – ۹۹۹ جفت", "$3.14 / جفت"], ["۱٬۰۰۰ – ۱٬۹۹۹ جفت", "$2.98 / جفت"], ["۲٬۰۰۰ جفت و بیشتر", "$2.75 / جفت"]],
-    moq: "۲٬۰۰۰ جفت",
-    chips: ["ضدبرش A7 (سطح ۵)", "چرم گاوی", "بدون لاتکس", "ضد لغزش", "رنگ خاکستری"],
-    imgs: [
-      "https://s.alicdn.com/@sc04/kf/H6a12a748ed764f4db921fd83cd0d172dR.jpg_960x960q80.jpg",
-      "https://s.alicdn.com/@sc04/kf/H8f479ac74b3a42e4a874a2ee66370a70x.jpg_960x960q80.jpg",
-      "https://s.alicdn.com/@sc04/kf/H19aaed4f8eaa4289b164a65dfa8e368br.jpg_960x960q80.jpg"
-    ],
-    specs: [
-      ["جنس", "چرم گاوی اسپلیت (Cow Split Leather)"],
-      ["سطح محافظت", "ضدبرش A7 — سطح ۵"],
-      ["برند", "HY GLOVE"], ["مدل", "HYC12"],
-      ["رنگ", "خاکستری"], ["بدون لاتکس", "بله"],
-      ["کارکردها", "ضد لغزش، ضدبرش"], ["حداقل سفارش", "۲٬۰۰۰ جفت"]
-    ],
-    desc: "دستکش چرمی <strong>ضدبرش سطح A7 (سطح ۵)</strong> با کف چرم گاوی اسپلیت؛ ترکیبی از دوام بالا و محافظت مکانیکی برای کارهای سنگین صنعتی. بدون لاتکس و مناسب افراد حساس به لاتکس؛ قابلیت سفارشی‌سازی لوگو و بسته‌بندی برای سفارش‌های عمده وجود دارد.",
-    supplier: "Henan Huayi Glove Company Ltd.",
-    ship: "حمل دریایی • تحویل تقریبی ۱۷ تا ۲۴ روز کاری",
-    url: "https://www.alibaba.com/product-detail/subject_1600409152307.html"
-  },
-  5: {
-    fa: "دستکش PVC سنگین ضدآب — لایروبی فاضلاب و تخلیه چاه",
-    en: "PVC Coated Heavy Duty Safety Work Gloves — Waterproof, Anti-slip, Sewage & Drain Cleaning, Size L/XL",
-    badge: "ویژه فاضلاب",
-    price: "$2.60", unit: "قیمت هر جفت (۱۰ تا ۱۹۹ جفت)",
-    tiers: [["۱۰ – ۱۹۹ جفت", "$2.60 / جفت"], ["۲۰۰ جفت و بیشتر", "$1.60 / جفت"]],
-    moq: "۲٬۰۰۰ جفت",
-    chips: ["ضدآب", "ضد لغزش", "روکش PVC", "ویژه فاضلاب", "سایز L و XL"],
-    imgs: [
-      "https://s.alicdn.com/@sc04/kf/Hc6adc4888d004fe78b48cf3862ca58f3k.png_960x960q80.jpg",
-      "https://s.alicdn.com/@sc04/kf/Hfbef8d9838cd4206bddcaa24360d2509W.png_960x960q80.jpg",
-      "https://s.alicdn.com/@sc04/kf/Hf1779cb68d8b41ffbcdde5b41ab1afaaz.png_960x960q80.jpg"
-    ],
-    specs: [
-      ["جنس روکش", "PVC سنگین"],
-      ["کارکردها", "ضدآب، ضد لغزش، محافظت سنگین"],
-      ["کاربرد", "لایروبی فاضلاب، تخلیه چاه، پاک‌سازی، ساختمان"],
-      ["سایزبندی", "L و XL"],
-      ["کشور سازنده", "چین"], ["حداقل سفارش", "۲٬۰۰۰ جفت"]
-    ],
-    desc: "دستکش PVC سنگین <strong>ضدآب و ضد لغزش</strong>، طراحی‌شده به‌طور ویژه برای کار در محیط‌های آلوده و مرطوب؛ ایده‌آل برای <strong>لایروبی فاضلاب، تخلیهٔ چاه، پاک‌سازی خطوط فاضلاب و پروژه‌های آب و فاضلاب خانگی</strong>. روکش PVC ضخیم از دست در برابر رطوبت، مواد شیمیایی رقیق و سایش محافظت می‌کند.",
-    supplier: "WISEStone Import and Export Co., Ltd.",
-    ship: "حمل دریایی • تحویل تقریبی ۱۷ تا ۲۴ روز کاری",
-    url: "https://www.alibaba.com/product-detail/subject_1601912654424.html"
-  }
-};
-
 // ── رندر صفحه بر اساس ?id= ──
 const id = new URLSearchParams(location.search).get("id");
-const p = P[id] || P[1];
+const p = PRODUCTS[id] || PRODUCTS[1];
 
 document.title = p.fa + " | زرنگار";
 document.getElementById("crumbName").textContent = p.fa;
@@ -403,8 +274,10 @@ document.getElementById("srcBtn").href = p.url;
 document.getElementById("orderBtn").href =
   "mailto:info@zarnegar.de?subject=" + encodeURIComponent("درخواست پیش‌فاکتور — " + p.fa);
 
-// چیپ‌ها
-document.getElementById("chips").innerHTML = p.chips.map(c => `<span class="chip">${c}</span>`).join("");
+// چیپ‌ها (دسته‌بندی + ویژگی‌ها)
+document.getElementById("chips").innerHTML =
+  `<span class="chip cat">دسته: ${p.catLabel}</span>` +
+  p.chips.map(c => `<span class="chip">${c}</span>`).join("");
 
 // جدول قیمت
 document.getElementById("tiers").innerHTML = p.tiers
@@ -420,7 +293,7 @@ const thumbsBox = document.getElementById("thumbs");
 mainImg.src = p.imgs[0];
 mainImg.alt = p.fa;
 thumbsBox.innerHTML = p.imgs.map((src, i) =>
-  `<div class="thumb${i === 0 ? " active" : ""}"><img src="${src}" alt="${p.fa} — تصویر ${i + 1}"></div>`
+  `<div class="thumb${i === 0 ? " active" : ""}"><img src="${src}" alt="${p.fa} — تصویر ${i + 1}" loading="lazy"></div>`
 ).join("");
 thumbsBox.addEventListener("click", (e) => {
   const t = e.target.closest(".thumb");

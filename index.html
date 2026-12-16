@@ -4,7 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>زرنگار | محصولات صنعتی وارداتی — صنایع آب و فاضلاب</title>
-<meta name="description" content="زرنگار؛ تأمین‌کننده محصولات صنعتی وارداتی ویژه صنایع آب و فاضلاب خانگی — دستکش‌های صنعتی، تجهیزات ایمنی و اقلام تخصصی با قیمت دلاری و حداقل سفارش ۲٬۰۰۰.">
+<meta name="description" content="زرنگار؛ تأمین‌کننده محصولات صنعتی وارداتی ویژه صنایع آب و فاضلاب خانگی — دستکش صنعتی، قیچی لوله، انبر و ابزار دستی، دستگاه‌های صنعتی با قیمت دلاری.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@300;400;500;700;900&display=swap" rel="stylesheet">
@@ -97,13 +97,23 @@ section{padding:72px 0 8px}
 
 /* ── دسته‌بندی‌ها ── */
 .cats{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
-.cat{padding:26px;display:flex;flex-direction:column;gap:10px}
+.cat{padding:26px;display:flex;flex-direction:column;gap:10px;cursor:pointer}
 .cat-ico{width:56px;height:56px;border-radius:17px;display:grid;place-items:center;font-size:1.65rem;
   background:rgba(212,175,55,.13);border:1px solid var(--line)}
 .cat h3{font-size:1.05rem}
 .cat p{font-size:.84rem;color:var(--muted);line-height:1.9}
 .cat .arrow{margin-top:auto;color:var(--gold);font-size:1.05rem;font-weight:600;transition:.3s}
 .cat:hover .arrow{transform:translateX(-7px)}
+
+/* ── فیلتر دسته‌بندی ── */
+.filters{display:flex;flex-wrap:wrap;gap:10px;justify-content:center;margin:-14px 0 34px}
+.filter-chip{padding:10px 22px;border-radius:999px;cursor:pointer;font-family:inherit;
+  font-size:.84rem;font-weight:600;color:var(--muted);background:var(--glass);
+  border:1px solid var(--line);transition:.3s}
+.filter-chip:hover{color:var(--gold-soft);background:rgba(212,175,55,.12)}
+.filter-chip.active{color:#221a06;border-color:transparent;
+  background:linear-gradient(145deg,#f9edb8,var(--gold) 55%,#c49a2f);
+  box-shadow:0 10px 26px rgba(212,175,55,.35)}
 
 /* ── محصولات ── */
 .products{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
@@ -213,15 +223,15 @@ footer{margin-top:70px;padding:34px 0 10px;border-top:1px solid rgba(255,255,255
     <div class="wrap">
       <span class="pill"><i></i> واردات مستقیم • حداقل سفارش ۲٬۰۰۰</span>
       <h1>محصولات <span class="grad">صنعتی وارداتی</span><br>ویژه صنایع آب و فاضلاب خانگی</h1>
-      <p class="lead">زرنگار تأمین‌کنندهٔ تجهیزات و اقلام مصرفی صنعتی؛ از دستکش‌های ایمنی تا تجهیزات تخصصی
-        آب و فاضلاب — با قیمت‌گذاری دلاری، تضمین اصالت کالا و ارسال دریایی.</p>
+      <p class="lead">زرنگار تأمین‌کنندهٔ تجهیزات و اقلام مصرفی صنعتی؛ از دستکش‌های ایمنی و ابزار دستی
+        تا دستگاه‌های صنعتی و تجهیزات تخصصی آب و فاضلاب — با قیمت‌گذاری دلاری، تضمین اصالت کالا و ارسال دریایی.</p>
       <div class="hero-cta">
         <a class="btn gold" href="#products">مشاهده محصولات</a>
         <a class="btn ghost" href="#contact">درخواست پیش‌فاکتور</a>
       </div>
 
       <div class="stats reveal">
-        <div class="stat"><b>۲٬۰۰۰+</b><span>حداقل سفارش (MOQ)</span></div>
+        <div class="stat"><b>+۲۳</b><span>محصول فعال در کاتالوگ</span></div>
         <div class="stat"><b>قیمت دلاری</b><span>نرخ رقابتی عمده</span></div>
         <div class="stat"><b>۱۷-۲۴ روز</b><span>حمل دریایی و تحویل</span></div>
         <div class="stat"><b>تضمین اصالت</b><span>بازرسی پیش از ارسال</span></div>
@@ -235,42 +245,42 @@ footer{margin-top:70px;padding:34px 0 10px;border-top:1px solid rgba(255,255,255
       <div class="head reveal">
         <span class="eyebrow">دسته‌بندی‌ها</span>
         <h2>دسته‌های محصولات صنعتی</h2>
-        <p>از تجهیزات ایمنی تا اقلام تخصصی صنایع آب و فاضلاب — همه در یک مجموعه.</p>
+        <p>برای مشاهدهٔ محصولات هر دسته، روی کارت آن کلیک کنید.</p>
       </div>
       <div class="cats">
-        <a class="card cat reveal" href="#products">
+        <a class="card cat reveal" href="#products" data-filter-link="glove">
           <span class="cat-ico">🧤</span>
-          <h3>دستکش و تجهیزات ایمنی</h3>
+          <h3>دستکش‌های صنعتی</h3>
           <p>انواع دستکش صنعتی؛ ضدبرش، ضدضربه، ضدآب و مقاوم در برابر مواد شیمیایی</p>
+          <span class="arrow">← مشاهده محصولات</span>
+        </a>
+        <a class="card cat reveal" href="#products" data-filter-link="cutter">
+          <span class="cat-ico">✂️</span>
+          <h3>قیچی لوله</h3>
+          <p>قیچی لوله‌بر پلاستیکی و فلزی؛ PPR، PVC، لوله آهنی و اگزوز</p>
+          <span class="arrow">← مشاهده محصولات</span>
+        </a>
+        <a class="card cat reveal" href="#products" data-filter-link="plier">
+          <span class="cat-ico">🔧</span>
+          <h3>انبر و ابزار دستی</h3>
+          <p>آچار، انبر، ست‌های ابزار و جعبه ابزارهای حرفه‌ای تعمیرات</p>
+          <span class="arrow">← مشاهده محصولات</span>
+        </a>
+        <a class="card cat reveal" href="#products" data-filter-link="machine">
+          <span class="cat-ico">🏭</span>
+          <h3>دستگاه‌های صنعتی</h3>
+          <p>دستگاه‌های برش لیزری، جوشکاری، خمکاری، خطوط تولید لوله و ماشین‌کاری CNC</p>
           <span class="arrow">← مشاهده محصولات</span>
         </a>
         <a class="card cat reveal" href="#contact">
           <span class="cat-ico">🚰</span>
           <h3>تجهیزات آب و فاضلاب خانگی</h3>
-          <p>اقلام مصرفی و تجهیزات موردنیاز پروژه‌های لوله‌کشی، تخلیه و تصفیه آب</p>
-          <span class="arrow">← درخواست سفارش</span>
-        </a>
-        <a class="card cat reveal" href="#contact">
-          <span class="cat-ico">🔧</span>
-          <h3>لوله و اتصالات صنعتی</h3>
-          <p>انواع لوله، اتصالات و واشر موردنیاز تأسیسات آب و فاضلاب</p>
-          <span class="arrow">← درخواست سفارش</span>
-        </a>
-        <a class="card cat reveal" href="#contact">
-          <span class="cat-ico">⚙️</span>
-          <h3>پمپ و سیستم‌های تصفیه</h3>
-          <p>پمپ‌های خانگی و صنعتی، فیلتراسیون و تجهیزات تصفیه آب</p>
-          <span class="arrow">← درخواست سفارش</span>
-        </a>
-        <a class="card cat reveal" href="#contact">
-          <span class="cat-ico">🚿</span>
-          <h3>شیرآلات و کنتور</h3>
-          <p>شیرآلات صنعتی و خانگی، کنتور آب و قطعات کنترل جریان</p>
+          <p>اقلام مصرفی و تجهیزات موردنیاز پروژه‌های لوله‌کشی، تخلیه و تصفیه آب — به‌زودی</p>
           <span class="arrow">← درخواست سفارش</span>
         </a>
         <a class="card cat reveal" href="#contact">
           <span class="cat-ico">📦</span>
-          <h3>سایر کالاهای صنعتی</h3>
+          <h3>سفارش ویژه سایر کالاها</h3>
           <p>تأمین سفارشی سایر اقلام وارداتی صنعتی موردنیاز پروژه‌های شما</p>
           <span class="arrow">← درخواست سفارش</span>
         </a>
@@ -282,103 +292,12 @@ footer{margin-top:70px;padding:34px 0 10px;border-top:1px solid rgba(255,255,255
   <section id="products">
     <div class="wrap">
       <div class="head reveal">
-        <span class="eyebrow">محصولات فعال — دستکش صنعتی</span>
-        <h2>دستکش‌های صنعتی وارداتی</h2>
+        <span class="eyebrow">کاتالوگ محصولات</span>
+        <h2>محصولات وارداتی</h2>
         <p>برای مشاهدهٔ مشخصات کامل، گالری تصاویر و جدول قیمت دلاری، روی هر محصول کلیک کنید.</p>
       </div>
-      <div class="products">
-
-        <a class="card product reveal" href="product.html?id=1">
-          <div class="p-media">
-            <img src="https://s.alicdn.com/@sc04/kf/H9173f00d0a2740b8bcc86178289a43aen.jpg_960x960q80.jpg" alt="دستکش بافتنی نایلونی ضدآب و ضدسرد" loading="lazy">
-            <span class="badge">ضدآب و ضدسرد</span>
-          </div>
-          <div class="p-body">
-            <h3>دستکش بافتنی نایلونی ضدآب و ضدسرد</h3>
-            <p>نایلون بافتنی • ضد لغزش • سازگار با صفحه لمسی • مناسب کار صنعتی و باغبانی</p>
-            <span class="moq">📦 حداقل سفارش: ۲٬۰۰۰ جفت</span>
-            <div class="p-foot">
-              <span class="price">$1.00<small>هر جفت</small></span>
-              <span class="btn-mini">مشاهده جزئیات ←</span>
-            </div>
-          </div>
-        </a>
-
-        <a class="card product reveal" href="product.html?id=2">
-          <div class="p-media">
-            <img src="https://s.alicdn.com/@sc04/kf/Haa4a2c933c814aeaa1c765381d730c7bB.jpg_960x960q80.jpg" alt="دستکش ضدبرش EN388 سطح ۵ با روکش نیتریل" loading="lazy">
-            <span class="badge">ضدبرش EN388</span>
-          </div>
-          <div class="p-body">
-            <h3>دستکش ضدبرش سطح ۵ با روکش فوم نیتریل</h3>
-            <p>الیاف HPPE • ضدبرش Level D • ضداستاتیک • مناسب فلزکاری و شیشه‌بری</p>
-            <span class="moq">📦 حداقل سفارش: ۲٬۰۰۰ عدد</span>
-            <div class="p-foot">
-              <span class="price">$1.30<small>هر عدد</small></span>
-              <span class="btn-mini">مشاهده جزئیات ←</span>
-            </div>
-          </div>
-        </a>
-
-        <a class="card product reveal" href="product.html?id=3">
-          <div class="p-media">
-            <img src="https://s.alicdn.com/@sc04/kf/Hfc4d3d8271b94c2b8d8bb8fc81f92dfem.jpg_960x960q80.jpg" alt="دستکش ضدضربه و مقاوم در برابر شعله نفت و گاز" loading="lazy">
-            <span class="badge">ضدضربه و ضدشعله</span>
-          </div>
-          <div class="p-body">
-            <h3>دستکش ضدضربه آرامید (نفت و گاز)</h3>
-            <p>کف آرامید • مقاوم در برابر شعله • مچ ایمنی • مناسب لوله‌کشی و صنایع نفت و گاز</p>
-            <span class="moq">📦 حداقل سفارش: ۲٬۰۰۰ جفت</span>
-            <div class="p-foot">
-              <span class="price">$5.90<small>هر جفت</small></span>
-              <span class="btn-mini">مشاهده جزئیات ←</span>
-            </div>
-          </div>
-        </a>
-
-        <a class="card product reveal" href="product.html?id=4">
-          <div class="p-media">
-            <img src="https://s.alicdn.com/@sc04/kf/H6a12a748ed764f4db921fd83cd0d172dR.jpg_960x960q80.jpg" alt="دستکش چرمی ضدبرش گاوی سطح A7" loading="lazy">
-            <span class="badge">ضدبرش A7</span>
-          </div>
-          <div class="p-body">
-            <h3>دستکش چرمی ضدبرش گاوی سطح A7</h3>
-            <p>چرم گاوی اسپلیت • ضدبرش سطح ۵ • بدون لاتکس • مناسب کارهای سنگین صنعتی</p>
-            <span class="moq">📦 حداقل سفارش: ۲٬۰۰۰ جفت</span>
-            <div class="p-foot">
-              <span class="price">$3.14<small>هر جفت</small></span>
-              <span class="btn-mini">مشاهده جزئیات ←</span>
-            </div>
-          </div>
-        </a>
-
-        <a class="card product reveal" href="product.html?id=5">
-          <div class="p-media">
-            <img src="https://s.alicdn.com/@sc04/kf/Hc6adc4888d004fe78b48cf3862ca58f3k.png_960x960q80.jpg" alt="دستکش PVC سنگین ضدآب برای لایروبی فاضلاب" loading="lazy">
-            <span class="badge">ویژه فاضلاب</span>
-          </div>
-          <div class="p-body">
-            <h3>دستکش PVC سنگین ضدآب — لایروبی فاضلاب</h3>
-            <p>روکش PVC • ضدآب و ضد لغزش • مناسب تخلیه چاه، لایروبی و پروژه‌های آب و فاضلاب</p>
-            <span class="moq">📦 حداقل سفارش: ۲٬۰۰۰ جفت</span>
-            <div class="p-foot">
-              <span class="price">$2.60<small>هر جفت</small></span>
-              <span class="btn-mini">مشاهده جزئیات ←</span>
-            </div>
-          </div>
-        </a>
-
-        <a class="card product reveal" href="#contact" style="display:grid;place-items:center;text-align:center;padding:30px;min-height:330px">
-          <div>
-            <div style="font-size:2.6rem;margin-bottom:14px">🛠️</div>
-            <h3 style="margin-bottom:10px">محصول موردنیازتان اینجا نیست؟</h3>
-            <p style="color:var(--muted);font-size:.85rem;line-height:2;margin-bottom:18px">
-              هر کالای صنعتی دیگری را برایتان وارد می‌کنیم.<br>کافی است درخواست خود را ثبت کنید.</p>
-            <span class="btn-mini">ثبت درخواست سفارشی ←</span>
-          </div>
-        </a>
-
-      </div>
+      <div class="filters reveal" id="filters"></div>
+      <div class="products" id="grid"></div>
     </div>
   </section>
 
@@ -404,12 +323,12 @@ footer{margin-top:70px;padding:34px 0 10px;border-top:1px solid rgba(255,255,255
         <div class="card feat reveal">
           <div class="feat-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v10M9 10h6M9 14h6"/></svg></div>
           <h3>قیمت دلاری رقابتی</h3>
-          <p>قیمت‌گذاری عمده به دلار با حداقل سفارش ۲٬۰۰۰ و تخفیف‌های پلکانی حجمی.</p>
+          <p>قیمت‌گذاری عمده به دلار با تخفیف‌های پلکانی حجمی و حداقل سفارش منعطف.</p>
         </div>
         <div class="card feat reveal">
           <div class="feat-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 5h16v11H9l-5 4V5Z"/><path d="M8 9h8"/><path d="M8 12h5"/></svg></div>
           <h3>مشاوره تخصصی رایگان</h3>
-          <p>کارشناسان ما در انتخاب محصول مناسب پروژه‌های آب و فاضلاب کنار شما هستند.</p>
+          <p>کارشناسان ما در انتخاب محصول مناسب پروژه‌های صنعتی کنار شما هستند.</p>
         </div>
       </div>
     </div>
@@ -423,7 +342,7 @@ footer{margin-top:70px;padding:34px 0 10px;border-top:1px solid rgba(255,255,255
           <span class="eyebrow">در تماس باشید</span>
           <h3>برای استعلام قیمت و ثبت سفارش عمده، همین حالا تماس بگیرید</h3>
           <p class="lead">تیم بازرگانی زرنگار آمادهٔ ارائهٔ پیش‌فاکتور، مشاورهٔ فنی و هماهنگی شرایط
-            ارسال برای سفارش‌های ۲٬۰۰۰ عددی و بالاتر است.</p>
+            ارسال برای سفارش‌های عمده و پروژه‌های صنعتی است.</p>
           <a class="btn gold" href="mailto:info@zarnegar.de?subject=درخواست%20پیش‌فاکتور">درخواست پیش‌فاکتور</a>
         </div>
         <div class="info">
@@ -488,6 +407,7 @@ footer{margin-top:70px;padding:34px 0 10px;border-top:1px solid rgba(255,255,255
   </a>
 </nav>
 
+<script src="products.js"></script>
 <script>
 // انیمیشن ظاهر شدن المان‌ها هنگام اسکرول
 const io = new IntersectionObserver((entries) => {
@@ -496,6 +416,76 @@ const io = new IntersectionObserver((entries) => {
   });
 }, { threshold: 0.12 });
 document.querySelectorAll('.reveal').forEach(el => io.observe(el));
+
+// ── رندر کارت‌های محصول + فیلتر دسته‌بندی ──
+const grid = document.getElementById('grid');
+const filtersBox = document.getElementById('filters');
+let activeFilter = 'all';
+
+function shortUnit(unit) {
+  const m = unit.match(/قیمت (هر [^ (]+)/);
+  return m ? m[1] : 'قیمت';
+}
+
+function cardHTML(p, id) {
+  return `<a class="card product reveal" href="product.html?id=${id}">
+    <div class="p-media">
+      <img src="${p.imgs[0]}" alt="${p.fa}" loading="lazy">
+      <span class="badge">${p.badge}</span>
+    </div>
+    <div class="p-body">
+      <h3>${p.fa}</h3>
+      <p>${p.chips.slice(0, 4).join(' • ')}</p>
+      <span class="moq">📦 حداقل سفارش: ${p.moq}</span>
+      <div class="p-foot">
+        <span class="price">${p.price}<small>${shortUnit(p.unit)}</small></span>
+        <span class="btn-mini">مشاهده جزئیات ←</span>
+      </div>
+    </div>
+  </a>`;
+}
+
+function ctaHTML() {
+  return `<a class="card product reveal" href="#contact" style="display:grid;place-items:center;text-align:center;padding:30px">
+    <div>
+      <div style="font-size:2.6rem;margin-bottom:14px">🛠️</div>
+      <h3 style="margin-bottom:10px">محصول موردنیازتان اینجا نیست؟</h3>
+      <p style="color:var(--muted);font-size:.85rem;line-height:2;margin-bottom:18px">
+        هر کالای صنعتی دیگری را برایتان وارد می‌کنیم.<br>کافی است درخواست خود را ثبت کنید.</p>
+      <span class="btn-mini">ثبت درخواست سفارشی ←</span>
+    </div>
+  </a>`;
+}
+
+function renderGrid() {
+  const items = Object.entries(PRODUCTS)
+    .filter(([, p]) => activeFilter === 'all' || p.cat === activeFilter);
+  grid.innerHTML = items.map(([id, p]) => cardHTML(p, id)).join('') +
+    (activeFilter === 'all' ? ctaHTML() : '');
+  grid.querySelectorAll('.reveal').forEach(el => io.observe(el));
+}
+
+filtersBox.innerHTML = CATEGORIES.map(c =>
+  `<button class="filter-chip${c.key === 'all' ? ' active' : ''}" data-filter="${c.key}">${c.label}</button>`
+).join('');
+
+filtersBox.addEventListener('click', (e) => {
+  const b = e.target.closest('.filter-chip');
+  if (!b) return;
+  activeFilter = b.dataset.filter;
+  filtersBox.querySelectorAll('.filter-chip').forEach(x => x.classList.toggle('active', x === b));
+  renderGrid();
+});
+
+// اعمال فیلتر از کارت‌های دسته‌بندی
+document.querySelectorAll('[data-filter-link]').forEach(el => {
+  el.addEventListener('click', () => {
+    const btn = filtersBox.querySelector(`[data-filter="${el.dataset.filterLink}"]`);
+    if (btn) btn.click();
+  });
+});
+
+renderGrid();
 
 // فعال‌سازی آیتم منوی پایین بر اساس بخش مشاهده‌شده
 const items = document.querySelectorAll('.dock-item');
