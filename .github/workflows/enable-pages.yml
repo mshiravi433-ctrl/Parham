@@ -1,0 +1,29 @@
+name: Enable GitHub Pages
+
+on:
+  push:
+    branches: [arena/d6a268d2-parham]
+    paths: ['.github/workflows/enable-pages.yml']
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+
+jobs:
+  enable:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Enable Pages from branch (idempotent)
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          if gh api "repos/${{ github.repository }}/pages" >/dev/null 2>&1; then
+            echo "Pages is already enabled — nothing to do."
+          else
+            echo "Enabling Pages from branch ${{ github.ref_name }} / root ..."
+            gh api -X POST "repos/${{ github.repository }}/pages" \
+              -f "source[branch]=${{ github.ref_name }}" \
+              -f "source[path]=/"
+          fi
+          gh api "repos/${{ github.repository }}/pages" --jq '{status: .status, url: .html_url, branch: .source.branch, path: .source.path}'
