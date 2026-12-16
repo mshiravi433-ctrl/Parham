@@ -1,0 +1,520 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>زرنگار | محصولات صنعتی وارداتی — صنایع آب و فاضلاب</title>
+<meta name="description" content="زرنگار؛ تأمین‌کننده محصولات صنعتی وارداتی ویژه صنایع آب و فاضلاب خانگی — دستکش‌های صنعتی، تجهیزات ایمنی و اقلام تخصصی با قیمت دلاری و حداقل سفارش ۲٬۰۰۰.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@300;400;500;700;900&display=swap" rel="stylesheet">
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+:root{
+  --bg:#0c0b09; --bg-soft:#14120c;
+  --gold:#d4af37; --gold-soft:#f3e2a0; --gold-deep:#a87c1e;
+  --text:#f2ede2; --muted:rgba(242,237,226,.62);
+  --glass:rgba(255,255,255,.055); --line:rgba(212,175,55,.16);
+  --radius:22px;
+}
+html{scroll-behavior:smooth;scroll-padding:130px}
+body{
+  font-family:'Vazirmatn',Tahoma,'Segoe UI',sans-serif;
+  background:var(--bg); color:var(--text); overflow-x:hidden; padding-bottom:130px;
+  background-image:radial-gradient(1100px 560px at 82% -12%, rgba(212,175,55,.08), transparent 62%);
+}
+a{text-decoration:none;color:inherit}
+img{max-width:100%;display:block}
+.wrap{width:min(1100px,92%);margin-inline:auto}
+
+/* ── نوار پیشرفت ── */
+.progress{position:fixed;top:0;right:0;height:3px;width:0;z-index:99;
+  background:linear-gradient(90deg,var(--gold-deep),var(--gold-soft),var(--gold));}
+
+/* ── هدر ── */
+.top{display:flex;align-items:center;justify-content:space-between;padding:26px 0 10px}
+.brand{display:flex;align-items:center;gap:12px}
+.brand-mark{width:44px;height:44px;border-radius:14px;display:grid;place-items:center;
+  font-weight:900;font-size:22px;color:#241b06;
+  background:linear-gradient(145deg,#f9edb8,var(--gold) 55%,var(--gold-deep));
+  box-shadow:0 10px 26px rgba(212,175,55,.35)}
+.brand-name{font-size:1.35rem;font-weight:800;letter-spacing:.5px}
+.brand-name small{display:block;font-size:.62rem;font-weight:400;letter-spacing:4px;color:var(--gold);margin-top:-2px}
+
+/* ── دکمه‌ها ── */
+.btn{display:inline-flex;align-items:center;gap:10px;padding:14px 28px;border-radius:999px;
+  font-weight:700;font-size:.95rem;cursor:pointer;border:1px solid transparent;transition:.3s}
+.btn.gold{background:linear-gradient(145deg,#f7e9a8,var(--gold) 55%,#bd922c);color:#221a06;
+  box-shadow:0 14px 34px rgba(212,175,55,.32)}
+.btn.gold:hover{transform:translateY(-3px);box-shadow:0 20px 44px rgba(212,175,55,.45)}
+.btn.ghost{background:var(--glass);border-color:var(--line);color:var(--gold-soft);backdrop-filter:blur(10px)}
+.btn.ghost:hover{background:rgba(212,175,55,.12);transform:translateY(-3px)}
+.btn.small{padding:10px 20px;font-size:.82rem}
+
+/* ── هیرو ── */
+.hero{position:relative;text-align:center;padding:70px 0 40px;overflow:hidden}
+.hero::before{content:"";position:absolute;inset:-25% -10% auto;height:150%;pointer-events:none;
+  background:
+    radial-gradient(620px 330px at 76% 12%, rgba(212,175,55,.17), transparent 65%),
+    radial-gradient(520px 400px at 12% 82%, rgba(184,137,42,.11), transparent 62%)}
+.hero::after{content:"";position:absolute;inset:0;pointer-events:none;opacity:.5;
+  background-image:
+    linear-gradient(rgba(212,175,55,.05) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(212,175,55,.05) 1px, transparent 1px);
+  background-size:52px 52px;
+  -webkit-mask-image:radial-gradient(circle at 50% 28%, #000, transparent 78%);
+  mask-image:radial-gradient(circle at 50% 28%, #000, transparent 78%)}
+.hero .wrap{position:relative;z-index:1}
+.pill{display:inline-flex;align-items:center;gap:8px;padding:8px 18px;border-radius:999px;
+  font-size:.78rem;color:var(--gold-soft);border:1px solid var(--line);background:var(--glass);backdrop-filter:blur(8px)}
+.pill i{width:7px;height:7px;border-radius:50%;background:var(--gold);box-shadow:0 0 12px var(--gold)}
+h1{font-size:clamp(2rem,5.4vw,3.5rem);font-weight:900;line-height:1.55;margin:26px 0 18px}
+.grad{background:linear-gradient(120deg,#f9edb8,var(--gold) 45%,#b0842a);-webkit-background-clip:text;background-clip:text;color:transparent}
+.lead{max-width:660px;margin:0 auto;color:var(--muted);font-size:1.05rem;line-height:2.1}
+.hero-cta{display:flex;gap:14px;justify-content:center;flex-wrap:wrap;margin-top:34px}
+
+/* ── آمار ── */
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:2px;margin:56px 0 10px;
+  background:var(--glass);border:1px solid var(--line);border-radius:var(--radius);
+  backdrop-filter:blur(14px);overflow:hidden}
+.stat{padding:26px 12px;text-align:center;background:rgba(255,255,255,.02)}
+.stat b{display:block;font-size:1.55rem;font-weight:900;color:var(--gold-soft)}
+.stat span{font-size:.82rem;color:var(--muted)}
+
+/* ── تیتر بخش‌ها ── */
+section{padding:72px 0 8px}
+.head{text-align:center;margin-bottom:44px}
+.eyebrow{display:inline-block;font-size:.78rem;letter-spacing:3px;color:var(--gold);margin-bottom:12px}
+.head h2{font-size:clamp(1.55rem,3.6vw,2.35rem);font-weight:800}
+.head p{color:var(--muted);margin-top:12px;line-height:2}
+
+/* ── کارت‌های شیشه‌ای ── */
+.card{background:linear-gradient(165deg,rgba(255,255,255,.07),rgba(255,255,255,.022));
+  border:1px solid rgba(255,255,255,.09);border-radius:var(--radius);
+  backdrop-filter:blur(12px);transition:.35s}
+.card:hover{transform:translateY(-7px);border-color:rgba(212,175,55,.38);
+  box-shadow:0 26px 55px rgba(0,0,0,.45), 0 0 0 1px rgba(212,175,55,.14)}
+
+/* ── دسته‌بندی‌ها ── */
+.cats{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.cat{padding:26px;display:flex;flex-direction:column;gap:10px}
+.cat-ico{width:56px;height:56px;border-radius:17px;display:grid;place-items:center;font-size:1.65rem;
+  background:rgba(212,175,55,.13);border:1px solid var(--line)}
+.cat h3{font-size:1.05rem}
+.cat p{font-size:.84rem;color:var(--muted);line-height:1.9}
+.cat .arrow{margin-top:auto;color:var(--gold);font-size:1.05rem;font-weight:600;transition:.3s}
+.cat:hover .arrow{transform:translateX(-7px)}
+
+/* ── محصولات ── */
+.products{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.product{overflow:hidden;display:flex;flex-direction:column}
+.p-media{position:relative;height:205px;background:#171410}
+.p-media img{width:100%;height:100%;object-fit:cover;transition:.5s}
+.product:hover .p-media img{transform:scale(1.06)}
+.badge{position:absolute;top:14px;right:14px;padding:6px 14px;border-radius:999px;font-size:.72rem;font-weight:700;
+  color:#221a06;background:linear-gradient(145deg,#f7e9a8,var(--gold));box-shadow:0 8px 20px rgba(212,175,55,.3)}
+.p-body{padding:20px 22px 22px;display:flex;flex-direction:column;gap:9px;flex:1}
+.p-body h3{font-size:1.02rem;line-height:1.9}
+.p-body p{font-size:.82rem;color:var(--muted);line-height:1.9}
+.moq{display:inline-flex;align-items:center;gap:7px;font-size:.75rem;color:var(--gold-soft);
+  background:rgba(212,175,55,.1);border:1px solid var(--line);border-radius:999px;padding:5px 12px;align-self:flex-start}
+.p-foot{margin-top:auto;display:flex;align-items:center;justify-content:space-between;padding-top:14px;gap:10px}
+.price{font-weight:800;color:var(--gold-soft);font-size:1.05rem;direction:ltr}
+.price small{display:block;font-size:.68rem;font-weight:400;color:var(--muted)}
+.btn-mini{padding:9px 18px;border-radius:999px;font-size:.78rem;font-weight:700;white-space:nowrap;
+  border:1px solid var(--line);color:var(--gold-soft);background:rgba(212,175,55,.1);transition:.3s}
+.product:hover .btn-mini{background:linear-gradient(145deg,#f7e9a8,var(--gold));color:#221a06}
+
+/* ── ویژگی‌ها ── */
+.feats{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}
+.feat{padding:28px 22px;text-align:center;display:flex;flex-direction:column;align-items:center;gap:12px}
+.feat-ico{width:58px;height:58px;border-radius:18px;display:grid;place-items:center;color:var(--gold-soft);
+  background:rgba(212,175,55,.12);border:1px solid var(--line)}
+.feat-ico svg{width:27px;height:27px}
+.feat h3{font-size:.98rem}
+.feat p{font-size:.82rem;color:var(--muted);line-height:1.9}
+
+/* ── تماس ── */
+.contact-box{display:grid;grid-template-columns:1.1fr .9fr;gap:26px;padding:38px;align-items:center}
+.contact-box h3{font-size:1.45rem;line-height:1.9}
+.contact-box .lead{margin:14px 0 26px}
+.info{display:flex;flex-direction:column;gap:14px}
+.info-item{display:flex;gap:14px;align-items:center;padding:15px 18px;border-radius:16px;
+  background:rgba(255,255,255,.035);border:1px solid rgba(255,255,255,.07)}
+.info-item .ic{width:42px;height:42px;flex:none;border-radius:13px;display:grid;place-items:center;
+  background:rgba(212,175,55,.13);color:var(--gold-soft)}
+.info-item .ic svg{width:20px;height:20px}
+.info-item b{display:block;font-size:.88rem}
+.info-item span{font-size:.78rem;color:var(--muted)}
+
+/* ── فوتر ── */
+footer{margin-top:70px;padding:34px 0 10px;border-top:1px solid rgba(255,255,255,.07)}
+.foot{display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap}
+.socials{display:flex;gap:18px}
+.socials a{font-size:.85rem;color:var(--muted);transition:.3s}
+.socials a:hover{color:var(--gold-soft)}
+.copy{font-size:.8rem;color:var(--muted)}
+
+/* ── منوی شیشه‌ای پایین ── */
+.dock{position:fixed;z-index:90;bottom:18px;left:50%;transform:translateX(-50%);
+  display:flex;gap:2px;padding:8px;border-radius:26px;
+  background:rgba(18,16,12,.58);backdrop-filter:blur(22px) saturate(1.6);
+  -webkit-backdrop-filter:blur(22px) saturate(1.6);
+  border:1px solid rgba(212,175,55,.24);
+  box-shadow:0 22px 55px rgba(0,0,0,.55), inset 0 1px 0 rgba(255,255,255,.1)}
+.dock-item{display:flex;flex-direction:column;align-items:center;gap:5px;
+  min-width:64px;padding:9px 12px;border-radius:19px;
+  font-size:.68rem;font-weight:600;color:rgba(242,237,226,.58);transition:.3s}
+.dock-item svg{width:22px;height:22px}
+.dock-item:hover{color:var(--gold-soft);background:rgba(212,175,55,.1)}
+.dock-item.active{color:#221a06;
+  background:linear-gradient(145deg,#f9edb8,var(--gold) 55%,#c49a2f);
+  box-shadow:0 10px 26px rgba(212,175,55,.4)}
+
+/* ── انیمیشن ── */
+.reveal{opacity:0;transform:translateY(26px);transition:opacity .75s ease,transform .75s ease}
+.reveal.in{opacity:1;transform:none}
+
+/* ── واکنش‌گرا ── */
+@media (max-width:900px){
+  .cats,.products{grid-template-columns:repeat(2,1fr)}
+  .feats{grid-template-columns:repeat(2,1fr)}
+  .contact-box{grid-template-columns:1fr}
+}
+@media (max-width:620px){
+  .stats{grid-template-columns:repeat(2,1fr)}
+  .cats,.products,.feats{grid-template-columns:1fr}
+  .hero{padding-top:44px}
+  .dock-item{min-width:56px;padding:8px 9px;font-size:.62rem}
+  .dock-item svg{width:20px;height:20px}
+  .top .btn{display:none}
+}
+@media (prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  .reveal{opacity:1;transform:none;transition:none}
+}
+</style>
+</head>
+<body>
+
+<div class="progress" id="progress"></div>
+
+<header class="top wrap">
+  <a class="brand" href="index.html">
+    <span class="brand-mark">ز</span>
+    <span class="brand-name">زرنگار<small>ZARNEGAR</small></span>
+  </a>
+  <a class="btn ghost small" href="#contact">درخواست پیش‌فاکتور</a>
+</header>
+
+<main>
+  <!-- هیرو -->
+  <section class="hero" id="home">
+    <div class="wrap">
+      <span class="pill"><i></i> واردات مستقیم • حداقل سفارش ۲٬۰۰۰</span>
+      <h1>محصولات <span class="grad">صنعتی وارداتی</span><br>ویژه صنایع آب و فاضلاب خانگی</h1>
+      <p class="lead">زرنگار تأمین‌کنندهٔ تجهیزات و اقلام مصرفی صنعتی؛ از دستکش‌های ایمنی تا تجهیزات تخصصی
+        آب و فاضلاب — با قیمت‌گذاری دلاری، تضمین اصالت کالا و ارسال دریایی.</p>
+      <div class="hero-cta">
+        <a class="btn gold" href="#products">مشاهده محصولات</a>
+        <a class="btn ghost" href="#contact">درخواست پیش‌فاکتور</a>
+      </div>
+
+      <div class="stats reveal">
+        <div class="stat"><b>۲٬۰۰۰+</b><span>حداقل سفارش (MOQ)</span></div>
+        <div class="stat"><b>قیمت دلاری</b><span>نرخ رقابتی عمده</span></div>
+        <div class="stat"><b>۱۷-۲۴ روز</b><span>حمل دریایی و تحویل</span></div>
+        <div class="stat"><b>تضمین اصالت</b><span>بازرسی پیش از ارسال</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- دسته‌بندی‌ها -->
+  <section id="categories">
+    <div class="wrap">
+      <div class="head reveal">
+        <span class="eyebrow">دسته‌بندی‌ها</span>
+        <h2>دسته‌های محصولات صنعتی</h2>
+        <p>از تجهیزات ایمنی تا اقلام تخصصی صنایع آب و فاضلاب — همه در یک مجموعه.</p>
+      </div>
+      <div class="cats">
+        <a class="card cat reveal" href="#products">
+          <span class="cat-ico">🧤</span>
+          <h3>دستکش و تجهیزات ایمنی</h3>
+          <p>انواع دستکش صنعتی؛ ضدبرش، ضدضربه، ضدآب و مقاوم در برابر مواد شیمیایی</p>
+          <span class="arrow">← مشاهده محصولات</span>
+        </a>
+        <a class="card cat reveal" href="#contact">
+          <span class="cat-ico">🚰</span>
+          <h3>تجهیزات آب و فاضلاب خانگی</h3>
+          <p>اقلام مصرفی و تجهیزات موردنیاز پروژه‌های لوله‌کشی، تخلیه و تصفیه آب</p>
+          <span class="arrow">← درخواست سفارش</span>
+        </a>
+        <a class="card cat reveal" href="#contact">
+          <span class="cat-ico">🔧</span>
+          <h3>لوله و اتصالات صنعتی</h3>
+          <p>انواع لوله، اتصالات و واشر موردنیاز تأسیسات آب و فاضلاب</p>
+          <span class="arrow">← درخواست سفارش</span>
+        </a>
+        <a class="card cat reveal" href="#contact">
+          <span class="cat-ico">⚙️</span>
+          <h3>پمپ و سیستم‌های تصفیه</h3>
+          <p>پمپ‌های خانگی و صنعتی، فیلتراسیون و تجهیزات تصفیه آب</p>
+          <span class="arrow">← درخواست سفارش</span>
+        </a>
+        <a class="card cat reveal" href="#contact">
+          <span class="cat-ico">🚿</span>
+          <h3>شیرآلات و کنتور</h3>
+          <p>شیرآلات صنعتی و خانگی، کنتور آب و قطعات کنترل جریان</p>
+          <span class="arrow">← درخواست سفارش</span>
+        </a>
+        <a class="card cat reveal" href="#contact">
+          <span class="cat-ico">📦</span>
+          <h3>سایر کالاهای صنعتی</h3>
+          <p>تأمین سفارشی سایر اقلام وارداتی صنعتی موردنیاز پروژه‌های شما</p>
+          <span class="arrow">← درخواست سفارش</span>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- محصولات -->
+  <section id="products">
+    <div class="wrap">
+      <div class="head reveal">
+        <span class="eyebrow">محصولات فعال — دستکش صنعتی</span>
+        <h2>دستکش‌های صنعتی وارداتی</h2>
+        <p>برای مشاهدهٔ مشخصات کامل، گالری تصاویر و جدول قیمت دلاری، روی هر محصول کلیک کنید.</p>
+      </div>
+      <div class="products">
+
+        <a class="card product reveal" href="product.html?id=1">
+          <div class="p-media">
+            <img src="https://s.alicdn.com/@sc04/kf/H9173f00d0a2740b8bcc86178289a43aen.jpg_960x960q80.jpg" alt="دستکش بافتنی نایلونی ضدآب و ضدسرد" loading="lazy">
+            <span class="badge">ضدآب و ضدسرد</span>
+          </div>
+          <div class="p-body">
+            <h3>دستکش بافتنی نایلونی ضدآب و ضدسرد</h3>
+            <p>نایلون بافتنی • ضد لغزش • سازگار با صفحه لمسی • مناسب کار صنعتی و باغبانی</p>
+            <span class="moq">📦 حداقل سفارش: ۲٬۰۰۰ جفت</span>
+            <div class="p-foot">
+              <span class="price">$1.00<small>هر جفت</small></span>
+              <span class="btn-mini">مشاهده جزئیات ←</span>
+            </div>
+          </div>
+        </a>
+
+        <a class="card product reveal" href="product.html?id=2">
+          <div class="p-media">
+            <img src="https://s.alicdn.com/@sc04/kf/Haa4a2c933c814aeaa1c765381d730c7bB.jpg_960x960q80.jpg" alt="دستکش ضدبرش EN388 سطح ۵ با روکش نیتریل" loading="lazy">
+            <span class="badge">ضدبرش EN388</span>
+          </div>
+          <div class="p-body">
+            <h3>دستکش ضدبرش سطح ۵ با روکش فوم نیتریل</h3>
+            <p>الیاف HPPE • ضدبرش Level D • ضداستاتیک • مناسب فلزکاری و شیشه‌بری</p>
+            <span class="moq">📦 حداقل سفارش: ۲٬۰۰۰ عدد</span>
+            <div class="p-foot">
+              <span class="price">$1.30<small>هر عدد</small></span>
+              <span class="btn-mini">مشاهده جزئیات ←</span>
+            </div>
+          </div>
+        </a>
+
+        <a class="card product reveal" href="product.html?id=3">
+          <div class="p-media">
+            <img src="https://s.alicdn.com/@sc04/kf/Hfc4d3d8271b94c2b8d8bb8fc81f92dfem.jpg_960x960q80.jpg" alt="دستکش ضدضربه و مقاوم در برابر شعله نفت و گاز" loading="lazy">
+            <span class="badge">ضدضربه و ضدشعله</span>
+          </div>
+          <div class="p-body">
+            <h3>دستکش ضدضربه آرامید (نفت و گاز)</h3>
+            <p>کف آرامید • مقاوم در برابر شعله • مچ ایمنی • مناسب لوله‌کشی و صنایع نفت و گاز</p>
+            <span class="moq">📦 حداقل سفارش: ۲٬۰۰۰ جفت</span>
+            <div class="p-foot">
+              <span class="price">$5.90<small>هر جفت</small></span>
+              <span class="btn-mini">مشاهده جزئیات ←</span>
+            </div>
+          </div>
+        </a>
+
+        <a class="card product reveal" href="product.html?id=4">
+          <div class="p-media">
+            <img src="https://s.alicdn.com/@sc04/kf/H6a12a748ed764f4db921fd83cd0d172dR.jpg_960x960q80.jpg" alt="دستکش چرمی ضدبرش گاوی سطح A7" loading="lazy">
+            <span class="badge">ضدبرش A7</span>
+          </div>
+          <div class="p-body">
+            <h3>دستکش چرمی ضدبرش گاوی سطح A7</h3>
+            <p>چرم گاوی اسپلیت • ضدبرش سطح ۵ • بدون لاتکس • مناسب کارهای سنگین صنعتی</p>
+            <span class="moq">📦 حداقل سفارش: ۲٬۰۰۰ جفت</span>
+            <div class="p-foot">
+              <span class="price">$3.14<small>هر جفت</small></span>
+              <span class="btn-mini">مشاهده جزئیات ←</span>
+            </div>
+          </div>
+        </a>
+
+        <a class="card product reveal" href="product.html?id=5">
+          <div class="p-media">
+            <img src="https://s.alicdn.com/@sc04/kf/Hc6adc4888d004fe78b48cf3862ca58f3k.png_960x960q80.jpg" alt="دستکش PVC سنگین ضدآب برای لایروبی فاضلاب" loading="lazy">
+            <span class="badge">ویژه فاضلاب</span>
+          </div>
+          <div class="p-body">
+            <h3>دستکش PVC سنگین ضدآب — لایروبی فاضلاب</h3>
+            <p>روکش PVC • ضدآب و ضد لغزش • مناسب تخلیه چاه، لایروبی و پروژه‌های آب و فاضلاب</p>
+            <span class="moq">📦 حداقل سفارش: ۲٬۰۰۰ جفت</span>
+            <div class="p-foot">
+              <span class="price">$2.60<small>هر جفت</small></span>
+              <span class="btn-mini">مشاهده جزئیات ←</span>
+            </div>
+          </div>
+        </a>
+
+        <a class="card product reveal" href="#contact" style="display:grid;place-items:center;text-align:center;padding:30px;min-height:330px">
+          <div>
+            <div style="font-size:2.6rem;margin-bottom:14px">🛠️</div>
+            <h3 style="margin-bottom:10px">محصول موردنیازتان اینجا نیست؟</h3>
+            <p style="color:var(--muted);font-size:.85rem;line-height:2;margin-bottom:18px">
+              هر کالای صنعتی دیگری را برایتان وارد می‌کنیم.<br>کافی است درخواست خود را ثبت کنید.</p>
+            <span class="btn-mini">ثبت درخواست سفارشی ←</span>
+          </div>
+        </a>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- چرا ما -->
+  <section id="why">
+    <div class="wrap">
+      <div class="head reveal">
+        <span class="eyebrow">چرا زرنگار؟</span>
+        <h2>خرید عمدهٔ صنعتی، مطمئن و اقتصادی</h2>
+        <p>ما فرایند واردات را برای کسب‌وکارها ساده و شفاف کرده‌ایم.</p>
+      </div>
+      <div class="feats">
+        <div class="card feat reveal">
+          <div class="feat-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l7 3v6c0 4.5-3 7.5-7 9-4-1.5-7-4.5-7-9V6l7-3Z"/><path d="M9 12l2 2 4-4"/></svg></div>
+          <h3>تضمین اصالت و کیفیت</h3>
+          <p>تمام محصولات از تولیدکنندگان معتبر تأمین و پیش از ارسال بازرسی می‌شوند.</p>
+        </div>
+        <div class="card feat reveal">
+          <div class="feat-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 7h11v10H3z"/><path d="M14 10h4l3 3v4h-7"/><circle cx="7" cy="18" r="2"/><circle cx="17" cy="18" r="2"/></svg></div>
+          <h3>حمل دریایی اقتصادی</h3>
+          <p>ارسال با بار دریایی و تحویل تقریبی ۱۷ تا ۲۴ روزه با هماهنگی کامل.</p>
+        </div>
+        <div class="card feat reveal">
+          <div class="feat-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v10M9 10h6M9 14h6"/></svg></div>
+          <h3>قیمت دلاری رقابتی</h3>
+          <p>قیمت‌گذاری عمده به دلار با حداقل سفارش ۲٬۰۰۰ و تخفیف‌های پلکانی حجمی.</p>
+        </div>
+        <div class="card feat reveal">
+          <div class="feat-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 5h16v11H9l-5 4V5Z"/><path d="M8 9h8"/><path d="M8 12h5"/></svg></div>
+          <h3>مشاوره تخصصی رایگان</h3>
+          <p>کارشناسان ما در انتخاب محصول مناسب پروژه‌های آب و فاضلاب کنار شما هستند.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- تماس -->
+  <section id="contact">
+    <div class="wrap">
+      <div class="card contact-box reveal">
+        <div>
+          <span class="eyebrow">در تماس باشید</span>
+          <h3>برای استعلام قیمت و ثبت سفارش عمده، همین حالا تماس بگیرید</h3>
+          <p class="lead">تیم بازرگانی زرنگار آمادهٔ ارائهٔ پیش‌فاکتور، مشاورهٔ فنی و هماهنگی شرایط
+            ارسال برای سفارش‌های ۲٬۰۰۰ عددی و بالاتر است.</p>
+          <a class="btn gold" href="mailto:info@zarnegar.de?subject=درخواست%20پیش‌فاکتور">درخواست پیش‌فاکتور</a>
+        </div>
+        <div class="info">
+          <div class="info-item">
+            <span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M12 21s-7-5.4-7-11a7 7 0 1 1 14 0c0 5.6-7 11-7 11Z"/><circle cx="12" cy="10" r="2.6"/></svg></span>
+            <div><b>آدرس</b><span>فرانکفورت آم ماین، مرکز شهر</span></div>
+          </div>
+          <div class="info-item">
+            <span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a1 1 0 0 1-1 1A16 16 0 0 1 4 5a1 1 0 0 1 1-1Z"/></svg></span>
+            <div><b>تلفن</b><span dir="ltr">+49 69 1234 5678</span></div>
+          </div>
+          <div class="info-item">
+            <span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg></span>
+            <div><b>ایمیل</b><span dir="ltr">info@zarnegar.de</span></div>
+          </div>
+          <div class="info-item">
+            <span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></span>
+            <div><b>ساعات کاری</b><span>همه‌روزه، ۱۰:۰۰ تا ۲۰:۰۰</span></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap foot">
+    <a class="brand" href="index.html">
+      <span class="brand-mark">ز</span>
+      <span class="brand-name">زرنگار<small>ZARNEGAR</small></span>
+    </a>
+    <div class="socials">
+      <a href="#">اینستاگرام</a>
+      <a href="#">تلگرام</a>
+      <a href="#">واتساپ</a>
+    </div>
+    <p class="copy">© ۲۰۲۶ زرنگار — تأمین محصولات صنعتی وارداتی.</p>
+  </div>
+</footer>
+
+<!-- منوی شیشه‌ای پایین -->
+<nav class="dock" aria-label="ناوبری اصلی">
+  <a class="dock-item active" href="#home">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 11 12 4l8 7"/><path d="M6 10v10h4v-6h4v6h4V10"/></svg>
+    <span>خانه</span>
+  </a>
+  <a class="dock-item" href="#categories">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="4" y="4" width="7" height="7" rx="2"/><rect x="13" y="4" width="7" height="7" rx="2"/><rect x="4" y="13" width="7" height="7" rx="2"/><rect x="13" y="13" width="7" height="7" rx="2"/></svg>
+    <span>دسته‌ها</span>
+  </a>
+  <a class="dock-item" href="#products">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M6 8h12l1 12H5L6 8Z"/><path d="M9 8V7a3 3 0 0 1 6 0v1"/></svg>
+    <span>محصولات</span>
+  </a>
+  <a class="dock-item" href="#why">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"><path d="M12 3l2.2 6.2L20.5 11l-6.3 2L12 19.2 9.8 13 3.5 11l6.3-1.8L12 3Z"/></svg>
+    <span>ویژگی‌ها</span>
+  </a>
+  <a class="dock-item" href="#contact">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a1 1 0 0 1-1 1A16 16 0 0 1 4 5a1 1 0 0 1 1-1Z"/></svg>
+    <span>تماس</span>
+  </a>
+</nav>
+
+<script>
+// انیمیشن ظاهر شدن المان‌ها هنگام اسکرول
+const io = new IntersectionObserver((entries) => {
+  entries.forEach(e => {
+    if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); }
+  });
+}, { threshold: 0.12 });
+document.querySelectorAll('.reveal').forEach(el => io.observe(el));
+
+// فعال‌سازی آیتم منوی پایین بر اساس بخش مشاهده‌شده
+const items = document.querySelectorAll('.dock-item');
+const sections = [...items].map(i => document.querySelector(i.getAttribute('href')));
+function spy() {
+  const y = window.scrollY + 150;
+  let idx = 0;
+  sections.forEach((s, i) => { if (s && s.offsetTop <= y) idx = i; });
+  items.forEach((it, i) => it.classList.toggle('active', i === idx));
+}
+window.addEventListener('scroll', spy, { passive: true });
+spy();
+
+// نوار پیشرفت مطالعه
+const bar = document.getElementById('progress');
+window.addEventListener('scroll', () => {
+  const h = document.documentElement.scrollHeight - window.innerHeight;
+  bar.style.width = (h > 0 ? (window.scrollY / h) * 100 : 0) + '%';
+}, { passive: true });
+</script>
+</body>
+</html>

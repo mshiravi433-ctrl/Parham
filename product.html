@@ -1,0 +1,441 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>جزئیات محصول | زرنگار</title>
+<meta name="description" content="مشخصات فنی، تصاویر و قیمت دلاری محصولات صنعتی وارداتی زرنگار — حداقل سفارش ۲٬۰۰۰.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@300;400;500;700;900&display=swap" rel="stylesheet">
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+:root{
+  --bg:#0c0b09; --bg-soft:#14120c;
+  --gold:#d4af37; --gold-soft:#f3e2a0; --gold-deep:#a87c1e;
+  --text:#f2ede2; --muted:rgba(242,237,226,.62);
+  --glass:rgba(255,255,255,.055); --line:rgba(212,175,55,.16);
+  --radius:22px;
+}
+html{scroll-behavior:smooth}
+body{
+  font-family:'Vazirmatn',Tahoma,'Segoe UI',sans-serif;
+  background:var(--bg); color:var(--text); overflow-x:hidden; padding-bottom:130px;
+  background-image:radial-gradient(1100px 560px at 82% -12%, rgba(212,175,55,.08), transparent 62%);
+}
+a{text-decoration:none;color:inherit}
+img{max-width:100%;display:block}
+.wrap{width:min(1100px,92%);margin-inline:auto}
+
+.progress{position:fixed;top:0;right:0;height:3px;width:0;z-index:99;
+  background:linear-gradient(90deg,var(--gold-deep),var(--gold-soft),var(--gold))}
+
+/* هدر */
+.top{display:flex;align-items:center;justify-content:space-between;padding:26px 0 10px}
+.brand{display:flex;align-items:center;gap:12px}
+.brand-mark{width:44px;height:44px;border-radius:14px;display:grid;place-items:center;
+  font-weight:900;font-size:22px;color:#241b06;
+  background:linear-gradient(145deg,#f9edb8,var(--gold) 55%,var(--gold-deep));
+  box-shadow:0 10px 26px rgba(212,175,55,.35)}
+.brand-name{font-size:1.35rem;font-weight:800;letter-spacing:.5px}
+.brand-name small{display:block;font-size:.62rem;font-weight:400;letter-spacing:4px;color:var(--gold);margin-top:-2px}
+
+.btn{display:inline-flex;align-items:center;gap:10px;padding:14px 28px;border-radius:999px;
+  font-weight:700;font-size:.95rem;cursor:pointer;border:1px solid transparent;transition:.3s}
+.btn.gold{background:linear-gradient(145deg,#f7e9a8,var(--gold) 55%,#bd922c);color:#221a06;
+  box-shadow:0 14px 34px rgba(212,175,55,.32)}
+.btn.gold:hover{transform:translateY(-3px);box-shadow:0 20px 44px rgba(212,175,55,.45)}
+.btn.ghost{background:var(--glass);border-color:var(--line);color:var(--gold-soft);backdrop-filter:blur(10px)}
+.btn.ghost:hover{background:rgba(212,175,55,.12);transform:translateY(-3px)}
+.btn.small{padding:10px 20px;font-size:.82rem}
+
+.card{background:linear-gradient(165deg,rgba(255,255,255,.07),rgba(255,255,255,.022));
+  border:1px solid rgba(255,255,255,.09);border-radius:var(--radius);
+  backdrop-filter:blur(12px)}
+.eyebrow{display:inline-block;font-size:.78rem;letter-spacing:3px;color:var(--gold);margin-bottom:12px}
+
+/* مسیر */
+.crumb{padding:22px 0 6px;font-size:.82rem;color:var(--muted)}
+.crumb a{color:var(--gold-soft)}
+.crumb span{margin:0 8px;opacity:.5}
+
+/* محصول */
+.product-view{display:grid;grid-template-columns:1.05fr .95fr;gap:30px;padding:26px 0 10px}
+.gallery{display:flex;flex-direction:column;gap:14px}
+.main-img{position:relative;border-radius:var(--radius);overflow:hidden;background:#171410;
+  border:1px solid rgba(255,255,255,.09);aspect-ratio:1/1}
+.main-img img{width:100%;height:100%;object-fit:cover}
+.badge{position:absolute;top:16px;right:16px;padding:7px 16px;border-radius:999px;font-size:.75rem;font-weight:700;
+  color:#221a06;background:linear-gradient(145deg,#f7e9a8,var(--gold));box-shadow:0 8px 20px rgba(212,175,55,.3)}
+.thumbs{display:flex;gap:12px}
+.thumb{width:86px;height:86px;border-radius:16px;overflow:hidden;cursor:pointer;
+  border:2px solid transparent;background:#171410;transition:.3s;flex:none}
+.thumb img{width:100%;height:100%;object-fit:cover}
+.thumb.active{border-color:var(--gold);box-shadow:0 10px 26px rgba(212,175,55,.3)}
+.thumb:hover{border-color:rgba(212,175,55,.55)}
+
+.info-panel{display:flex;flex-direction:column;gap:16px}
+.info-panel h1{font-size:clamp(1.35rem,3vw,1.95rem);font-weight:900;line-height:1.8}
+.en-name{font-size:.85rem;color:var(--muted);line-height:1.9;direction:ltr;text-align:left}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chip{padding:6px 14px;border-radius:999px;font-size:.74rem;color:var(--gold-soft);
+  background:rgba(212,175,55,.1);border:1px solid var(--line)}
+
+.price-\boxed{padding:22px 24px;display:flex;flex-direction:column;gap:12px}
+.price-main{display:flex;align-items:baseline;gap:12px}
+.price-main b{font-size:2.15rem;font-weight:900;color:var(--gold-soft);direction:ltr}
+.price-main span{font-size:.85rem;color:var(--muted)}
+.tiers{width:100%;border-collapse:collapse;font-size:.82rem}
+.tiers th,.tiers td{padding:10px 12px;text-align:right;border-bottom:1px solid rgba(255,255,255,.07)}
+.tiers th{color:var(--muted);font-weight:500;font-size:.76rem}
+.tiers td:last-child{color:var(--gold-soft);font-weight:700;direction:ltr;text-align:left}
+.tiers tr:last-child td{border-bottom:none}
+.moq-line{display:flex;align-items:center;gap:9px;font-size:.86rem;font-weight:700;color:var(--gold-soft);
+  background:rgba(212,175,55,.11);border:1px solid var(--line);border-radius:14px;padding:12px 16px}
+
+.actions{display:flex;gap:12px;flex-wrap:wrap}
+.actions .btn{flex:1;justify-content:center;min-width:180px}
+
+/* مشخصات */
+.section-block{padding:34px 0 6px}
+.section-block h2{font-size:1.35rem;font-weight:800;margin-bottom:20px}
+.specs{display:grid;grid-template-columns:repeat(2,1fr);gap:12px}
+.spec-item{display:flex;justify-content:space-between;gap:14px;padding:15px 18px;border-radius:15px;
+  background:rgba(255,255,255,.035);border:1px solid rgba(255,255,255,.07);font-size:.85rem}
+.spec-item b{color:var(--muted);font-weight:500;flex:none}
+.spec-item span{text-align:left}
+.desc{padding:24px 28px;font-size:.92rem;line-height:2.2;color:var(--muted)}
+.desc strong{color:var(--gold-soft)}
+.ship-note{display:flex;align-items:center;gap:12px;padding:16px 20px;margin-top:14px;border-radius:15px;
+  background:rgba(255,255,255,.035);border:1px solid rgba(255,255,255,.07);font-size:.85rem;color:var(--muted)}
+.ship-note svg{width:22px;height:22px;color:var(--gold-soft);flex:none}
+
+/* فوتر */
+footer{margin-top:60px;padding:34px 0 10px;border-top:1px solid rgba(255,255,255,.07)}
+.foot{display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap}
+.copy{font-size:.8rem;color:var(--muted)}
+
+/* منوی شیشه‌ای */
+.dock{position:fixed;z-index:90;bottom:18px;left:50%;transform:translateX(-50%);
+  display:flex;gap:2px;padding:8px;border-radius:26px;
+  background:rgba(18,16,12,.58);backdrop-filter:blur(22px) saturate(1.6);
+  -webkit-backdrop-filter:blur(22px) saturate(1.6);
+  border:1px solid rgba(212,175,55,.24);
+  box-shadow:0 22px 55px rgba(0,0,0,.55), inset 0 1px 0 rgba(255,255,255,.1)}
+.dock-item{display:flex;flex-direction:column;align-items:center;gap:5px;
+  min-width:64px;padding:9px 12px;border-radius:19px;
+  font-size:.68rem;font-weight:600;color:rgba(242,237,226,.58);transition:.3s}
+.dock-item svg{width:22px;height:22px}
+.dock-item:hover{color:var(--gold-soft);background:rgba(212,175,55,.1)}
+.dock-item.active{color:#221a06;
+  background:linear-gradient(145deg,#f9edb8,var(--gold) 55%,#c49a2f);
+  box-shadow:0 10px 26px rgba(212,175,55,.4)}
+
+@media (max-width:900px){
+  .product-view{grid-template-columns:1fr}
+  .specs{grid-template-columns:1fr}
+}
+@media (max-width:620px){
+  .dock-item{min-width:56px;padding:8px 9px;font-size:.62rem}
+  .dock-item svg{width:20px;height:20px}
+  .top .btn{display:none}
+}
+@media (prefers-reduced-motion:reduce){ html{scroll-behavior:auto} }
+</style>
+</head>
+<body>
+
+<div class="progress" id="progress"></div>
+
+<header class="top wrap">
+  <a class="brand" href="index.html">
+    <span class="brand-mark">ز</span>
+    <span class="brand-name">زرنگار<small>ZARNEGAR</small></span>
+  </a>
+  <a class="btn ghost small" href="index.html#products">بازگشت به محصولات</a>
+</header>
+
+<main class="wrap">
+  <nav class="crumb">
+    <a href="index.html">خانه</a><span>/</span><a href="index.html#products">محصولات</a><span>/</span><b id="crumbName">…</b>
+  </nav>
+
+  <div class="product-view">
+    <!-- گالری -->
+    <div class="gallery">
+      <div class="main-img">
+        <img id="mainImg" src="" alt="تصویر محصول">
+        <span class="badge" id="badge">…</span>
+      </div>
+      <div class="thumbs" id="thumbs"></div>
+    </div>
+
+    <!-- اطلاعات -->
+    <div class="info-panel">
+      <div>
+        <span class="eyebrow">محصول صنعتی وارداتی</span>
+        <h1 id="faName">…</h1>
+        <p class="en-name" id="enName">…</p>
+      </div>
+      <div class="chips" id="chips"></div>
+
+      <div class="card price-box">
+        <div class="price-main">
+          <b id="priceMain">…</b>
+          <span id="priceUnit">…</span>
+        </div>
+        <table class="tiers">
+          <thead><tr><th>تعداد سفارش</th><th>قیمت واحد</th></tr></thead>
+          <tbody id="tiers"></tbody>
+        </table>
+        <div class="moq-line">📦 حداقل سفارش (MOQ): <span id="moq">۲٬۰۰۰</span></div>
+      </div>
+
+      <div class="actions">
+        <a class="btn gold" id="orderBtn" href="#">ثبت سفارش / درخواست پیش‌فاکتور</a>
+        <a class="btn ghost" id="srcBtn" href="#" target="_blank" rel="noopener">مشاهدهٔ صفحهٔ اصلی محصول ↗</a>
+      </div>
+
+      <div class="ship-note">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 7h11v10H3z"/><path d="M14 10h4l3 3v4h-7"/><circle cx="7" cy="18" r="2"/><circle cx="17" cy="18" r="2"/></svg>
+        <span id="ship">حمل دریایی • تحویل تقریبی ۱۷ تا ۲۴ روز کاری</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- مشخصات فنی -->
+  <section class="section-block">
+    <h2>مشخصات فنی</h2>
+    <div class="specs" id="specs"></div>
+  </section>
+
+  <!-- توضیحات -->
+  <section class="section-block">
+    <h2>توضیحات محصول</h2>
+    <div class="card desc" id="desc"></div>
+    <div class="ship-note">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><circle cx="12" cy="12" r="9"/><path d="M12 8v5"/><path d="M12 16h.01"/></svg>
+      <span>قیمت‌ها به دلار آمریکا و بر مبنای تحویل عمده است؛ برای سفارش‌های بالاتر، تخفیف پلکانی اعمال می‌شود.</span>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap foot">
+    <a class="brand" href="index.html">
+      <span class="brand-mark">ز</span>
+      <span class="brand-name">زرنگار<small>ZARNEGAR</small></span>
+    </a>
+    <p class="copy">© ۲۰۲۶ زرنگار — تأمین محصولات صنعتی وارداتی.</p>
+  </div>
+</footer>
+
+<nav class="dock" aria-label="ناوبری اصلی">
+  <a class="dock-item" href="index.html#home">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 11 12 4l8 7"/><path d="M6 10v10h4v-6h4v6h4V10"/></svg>
+    <span>خانه</span>
+  </a>
+  <a class="dock-item" href="index.html#categories">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="4" y="4" width="7" height="7" rx="2"/><rect x="13" y="4" width="7" height="7" rx="2"/><rect x="4" y="13" width="7" height="7" rx="2"/><rect x="13" y="13" width="7" height="7" rx="2"/></svg>
+    <span>دسته‌ها</span>
+  </a>
+  <a class="dock-item active" href="index.html#products">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M6 8h12l1 12H5L6 8Z"/><path d="M9 8V7a3 3 0 0 1 6 0v1"/></svg>
+    <span>محصولات</span>
+  </a>
+  <a class="dock-item" href="index.html#why">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"><path d="M12 3l2.2 6.2L20.5 11l-6.3 2L12 19.2 9.8 13 3.5 11l6.3-1.8L12 3Z"/></svg>
+    <span>ویژگی‌ها</span>
+  </a>
+  <a class="dock-item" href="index.html#contact">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a1 1 0 0 1-1 1A16 16 0 0 1 4 5a1 1 0 0 1 1-1Z"/></svg>
+    <span>تماس</span>
+  </a>
+</nav>
+
+<script>
+// ── دیتای محصولات (برای افزودن محصول جدید، یک آیتم دیگر اضافه کنید) ──
+const P = {
+  1: {
+    fa: "دستکش بافتنی نایلونی ضدآب و ضدسرد",
+    en: "Nylon Knitted Gloves — Waterproof, Anti-slip, Cold Protection, Touchscreen-compatible",
+    badge: "ضدآب و ضدسرد",
+    price: "$1.00", unit: "قیمت هر جفت (سفارش ۲٬۰۰۰ جفت و بیشتر)",
+    tiers: [["۲٬۰۰۰ جفت و بیشتر", "$1.00 / جفت"]],
+    moq: "۲٬۰۰۰ جفت",
+    chips: ["ضدآب", "ضدسرد", "ضد لغزش", "سازگار با صفحه لمسی", "بستن کشی"],
+    imgs: [
+      "https://s.alicdn.com/@sc04/kf/H9173f00d0a2740b8bcc86178289a43aen.jpg_960x960q80.jpg",
+      "https://s.alicdn.com/@sc04/kf/H1355420f0b7f4143b94f7999fdabba2ei.jpg_960x960q80.jpg",
+      "https://s.alicdn.com/@sc04/kf/Ha79563a0384045b0b2c26f0e8d43f28cA.jpg_960x960q80.jpg"
+    ],
+    specs: [
+      ["جنس", "نایلون بافتنی"], ["برند", "ADTO"],
+      ["کشور سازنده", "چین"], ["نوع بستن", "کشی (Pull On)"],
+      ["محافظت در برابر", "سرما، لغزش و نفوذ آب"], ["قابلیت", "سازگار با صفحه لمسی"],
+      ["کاربرد", "کار صنعتی، باغبانی و حفاظت دست"], ["حداقل سفارش", "۲٬۰۰۰ جفت"]
+    ],
+    desc: "دستکش بافتنی نایلونی با قابلیت <strong>ضدآب و محافظت در برابر سرما</strong>؛ مناسب کارهای صنعتی، باغبانی و استفادهٔ روزمره در محیط‌های مرطوب و سرد. کف ضد لغزش و سازگاری با صفحهٔ لمسی، این دستکش را به انتخابی کاربردی برای کارگران و تکنسین‌ها تبدیل کرده است.",
+    supplier: "Changsha Xiangjia Metal Material Trading Co., Ltd.",
+    ship: "حمل دریایی • تحویل تقریبی ۱۷ تا ۲۴ روز کاری",
+    url: "https://www.alibaba.com/product-detail/subject_1601986873850.html"
+  },
+  2: {
+    fa: "دستکش ضدبرش سطح ۵ با روکش فوم نیتریل",
+    en: "CY EN388 Level 5 Cut Resistant Gloves — Nitrile Foam Coated HPPE Fiber, Level D",
+    badge: "ضدبرش EN388",
+    price: "$1.30", unit: "قیمت هر عدد (۳٬۰۰۰ تا ۱۱٬۹۹۹ عدد)",
+    tiers: [["۳٬۰۰۰ – ۱۱٬۹۹۹ عدد", "$1.30 / عدد"], ["۱۲٬۰۰۰ – ۱۱۹٬۹۹۹ عدد", "$0.91 / عدد"], ["۱۲۰٬۰۰۰ عدد و بیشتر", "$0.89 / عدد"]],
+    moq: "۲٬۰۰۰ عدد",
+    chips: ["ضدبرش سطح ۵ (Level D)", "ضداستاتیک", "سازگار با صفحه لمسی", "مچ بافتنی", "EN388"],
+    imgs: [
+      "https://s.alicdn.com/@sc04/kf/Haa4a2c933c814aeaa1c765381d730c7bB.jpg_960x960q80.jpg",
+      "https://s.alicdn.com/@sc04/kf/H0aac18af59e94a74a9d76a10ee5682c4T.jpg_960x960q80.jpg",
+      "https://s.alicdn.com/@sc04/kf/Ha3cc13ebe3524c5aba6ca74b06808b8ej.jpg_960x960q80.jpg"
+    ],
+    specs: [
+      ["جنس", "فوم نیتریل / الیاف HPPE (کولار و الیاف شیشه‌ای)"],
+      ["سطح محافظت", "ضدبرش سطح ۵ — EN388 Level D"],
+      ["بافت", "صاف (Smooth)"], ["نوع مچ", "بافتنی (Knit Wrist)"],
+      ["کارکردها", "ضدبرش، سازگار با صفحه لمسی"],
+      ["کاربرد", "فلزکاری، شیشه‌بری، کارهای عمومی صنعتی"],
+      ["ضداستاتیک", "دارد"], ["حداقل سفارش", "۲٬۰۰۰ عدد"]
+    ],
+    desc: "دستکش ایمنی <strong>ضدبرش سطح ۵ (EN388 Level D)</strong> با روکش فوم نیتریل و الیاف HPPE؛ مناسب کار با فلزات، شیشه و مواد برنده. روکش فوم نیتریل چسبندگی بالایی در محیط‌های روغنی و خشک ایجاد می‌کند و مچ بافتنی از نفوذ گرد و غبار جلوگیری می‌نماید. با تخفیف پلکانی حجمی برای سفارش‌های بالا.",
+    supplier: "Qingdao Chuangying Safety Products Co., Ltd.",
+    ship: "حمل دریایی • تحویل تقریبی ۱۷ تا ۲۴ روز کاری",
+    url: "https://www.alibaba.com/product-detail/subject_1601658360694.html"
+  },
+  3: {
+    fa: "دستکش ضدضربه و مقاوم در برابر شعله (نفت و گاز)",
+    en: "Custom Flame Resistant Aramid Palm Oil and Gas Impact Gloves for Pipeline Work",
+    badge: "ضدضربه و ضدشعله",
+    price: "$5.90", unit: "قیمت هر جفت (۳٬۰۰۰ تا ۵٬۹۹۹ جفت)",
+    tiers: [["۳٬۰۰۰ – ۵٬۹۹۹ جفت", "$5.90 / جفت"], ["۶٬۰۰۰ – ۱۱٬۹۹۹ جفت", "$5.70 / جفت"], ["۱۲٬۰۰۰ جفت و بیشتر", "$5.10 / جفت"]],
+    moq: "۲٬۰۰۰ جفت",
+    chips: ["مقاوم در برابر شعله", "ضدضربه", "ضد لغزش", "مچ ایمنی", "کف آرامید"],
+    imgs: [
+      "https://s.alicdn.com/@sc04/kf/Hfc4d3d8271b94c2b8d8bb8fc81f92dfem.jpg_960x960q80.jpg",
+      "https://s.alicdn.com/@sc04/kf/H9a9143301134472f83fef7faa9ecba1eO.jpg_960x960q80.jpg",
+      "https://s.alicdn.com/@sc04/kf/H1668ce24960248278244352502312ce9U.jpg_960x960q80.jpg"
+    ],
+    specs: [
+      ["جنس کف", "آرامید با روکش PVC"],
+      ["بافت", "با بافت (Textured)"],
+      ["نوع مچ", "مچ ایمنی (Safety Cuff)"],
+      ["کارکردها", "ضد لغزش، ضدضربه، ضد ارتعاش، بادوام"],
+      ["کاربرد", "لوله‌کشی، صنایع نفت و گاز، عملیات خطوط لوله"],
+      ["محافظت", "مقاوم در برابر شعله و ضربه"],
+      ["کشور سازنده", "چین (شاندونگ)"], ["حداقل سفارش", "۲٬۰۰۰ جفت"]
+    ],
+    desc: "دستکش تخصصی <strong>ضدضربه و مقاوم در برابر شعله</strong> با کف آرامید؛ طراحی‌شده برای کار در صنایع نفت و گاز، عملیات خطوط لوله و محیط‌های پرخطر. محافظت TPR در برابر ضربه، مچ ایمنی بلند و کف با بافت، ایمنی و چسبندگی بالایی در کارهای سنگین فراهم می‌کند.",
+    supplier: "Qingdao Blue Shield Protection Products Co., Ltd.",
+    ship: "حمل دریایی • تحویل تقریبی ۱۷ تا ۲۴ روز کاری",
+    url: "https://www.alibaba.com/product-detail/subject_1601941059249.html"
+  },
+  4: {
+    fa: "دستکش چرمی ضدبرش گاوی سطح A7",
+    en: "Durable Anticut Cowhide Split Leather Palm A7 Cut Resistant Work Gloves — Level 5",
+    badge: "ضدبرش A7",
+    price: "$3.14", unit: "قیمت هر جفت (۱۰۰ تا ۹۹۹ جفت)",
+    tiers: [["۱۰۰ – ۹۹۹ جفت", "$3.14 / جفت"], ["۱٬۰۰۰ – ۱٬۹۹۹ جفت", "$2.98 / جفت"], ["۲٬۰۰۰ جفت و بیشتر", "$2.75 / جفت"]],
+    moq: "۲٬۰۰۰ جفت",
+    chips: ["ضدبرش A7 (سطح ۵)", "چرم گاوی", "بدون لاتکس", "ضد لغزش", "رنگ خاکستری"],
+    imgs: [
+      "https://s.alicdn.com/@sc04/kf/H6a12a748ed764f4db921fd83cd0d172dR.jpg_960x960q80.jpg",
+      "https://s.alicdn.com/@sc04/kf/H8f479ac74b3a42e4a874a2ee66370a70x.jpg_960x960q80.jpg",
+      "https://s.alicdn.com/@sc04/kf/H19aaed4f8eaa4289b164a65dfa8e368br.jpg_960x960q80.jpg"
+    ],
+    specs: [
+      ["جنس", "چرم گاوی اسپلیت (Cow Split Leather)"],
+      ["سطح محافظت", "ضدبرش A7 — سطح ۵"],
+      ["برند", "HY GLOVE"], ["مدل", "HYC12"],
+      ["رنگ", "خاکستری"], ["بدون لاتکس", "بله"],
+      ["کارکردها", "ضد لغزش، ضدبرش"], ["حداقل سفارش", "۲٬۰۰۰ جفت"]
+    ],
+    desc: "دستکش چرمی <strong>ضدبرش سطح A7 (سطح ۵)</strong> با کف چرم گاوی اسپلیت؛ ترکیبی از دوام بالا و محافظت مکانیکی برای کارهای سنگین صنعتی. بدون لاتکس و مناسب افراد حساس به لاتکس؛ قابلیت سفارشی‌سازی لوگو و بسته‌بندی برای سفارش‌های عمده وجود دارد.",
+    supplier: "Henan Huayi Glove Company Ltd.",
+    ship: "حمل دریایی • تحویل تقریبی ۱۷ تا ۲۴ روز کاری",
+    url: "https://www.alibaba.com/product-detail/subject_1600409152307.html"
+  },
+  5: {
+    fa: "دستکش PVC سنگین ضدآب — لایروبی فاضلاب و تخلیه چاه",
+    en: "PVC Coated Heavy Duty Safety Work Gloves — Waterproof, Anti-slip, Sewage & Drain Cleaning, Size L/XL",
+    badge: "ویژه فاضلاب",
+    price: "$2.60", unit: "قیمت هر جفت (۱۰ تا ۱۹۹ جفت)",
+    tiers: [["۱۰ – ۱۹۹ جفت", "$2.60 / جفت"], ["۲۰۰ جفت و بیشتر", "$1.60 / جفت"]],
+    moq: "۲٬۰۰۰ جفت",
+    chips: ["ضدآب", "ضد لغزش", "روکش PVC", "ویژه فاضلاب", "سایز L و XL"],
+    imgs: [
+      "https://s.alicdn.com/@sc04/kf/Hc6adc4888d004fe78b48cf3862ca58f3k.png_960x960q80.jpg",
+      "https://s.alicdn.com/@sc04/kf/Hfbef8d9838cd4206bddcaa24360d2509W.png_960x960q80.jpg",
+      "https://s.alicdn.com/@sc04/kf/Hf1779cb68d8b41ffbcdde5b41ab1afaaz.png_960x960q80.jpg"
+    ],
+    specs: [
+      ["جنس روکش", "PVC سنگین"],
+      ["کارکردها", "ضدآب، ضد لغزش، محافظت سنگین"],
+      ["کاربرد", "لایروبی فاضلاب، تخلیه چاه، پاک‌سازی، ساختمان"],
+      ["سایزبندی", "L و XL"],
+      ["کشور سازنده", "چین"], ["حداقل سفارش", "۲٬۰۰۰ جفت"]
+    ],
+    desc: "دستکش PVC سنگین <strong>ضدآب و ضد لغزش</strong>، طراحی‌شده به‌طور ویژه برای کار در محیط‌های آلوده و مرطوب؛ ایده‌آل برای <strong>لایروبی فاضلاب، تخلیهٔ چاه، پاک‌سازی خطوط فاضلاب و پروژه‌های آب و فاضلاب خانگی</strong>. روکش PVC ضخیم از دست در برابر رطوبت، مواد شیمیایی رقیق و سایش محافظت می‌کند.",
+    supplier: "WISEStone Import and Export Co., Ltd.",
+    ship: "حمل دریایی • تحویل تقریبی ۱۷ تا ۲۴ روز کاری",
+    url: "https://www.alibaba.com/product-detail/subject_1601912654424.html"
+  }
+};
+
+// ── رندر صفحه بر اساس ?id= ──
+const id = new URLSearchParams(location.search).get("id");
+const p = P[id] || P[1];
+
+document.title = p.fa + " | زرنگار";
+document.getElementById("crumbName").textContent = p.fa;
+document.getElementById("faName").textContent = p.fa;
+document.getElementById("enName").textContent = p.en;
+document.getElementById("badge").textContent = p.badge;
+document.getElementById("priceMain").textContent = p.price;
+document.getElementById("priceUnit").textContent = p.unit;
+document.getElementById("moq").textContent = p.moq;
+document.getElementById("ship").textContent = p.ship + " • تأمین‌کننده: " + p.supplier;
+document.getElementById("desc").innerHTML = p.desc;
+document.getElementById("srcBtn").href = p.url;
+document.getElementById("orderBtn").href =
+  "mailto:info@zarnegar.de?subject=" + encodeURIComponent("درخواست پیش‌فاکتور — " + p.fa);
+
+// چیپ‌ها
+document.getElementById("chips").innerHTML = p.chips.map(c => `<span class="chip">${c}</span>`).join("");
+
+// جدول قیمت
+document.getElementById("tiers").innerHTML = p.tiers
+  .map(t => `<tr><td>${t[0]}</td><td>${t[1]}</td></tr>`).join("");
+
+// مشخصات
+document.getElementById("specs").innerHTML = p.specs
+  .map(s => `<div class="spec-item"><b>${s[0]}</b><span>${s[1]}</span></div>`).join("");
+
+// گالری
+const mainImg = document.getElementById("mainImg");
+const thumbsBox = document.getElementById("thumbs");
+mainImg.src = p.imgs[0];
+mainImg.alt = p.fa;
+thumbsBox.innerHTML = p.imgs.map((src, i) =>
+  `<div class="thumb${i === 0 ? " active" : ""}"><img src="${src}" alt="${p.fa} — تصویر ${i + 1}"></div>`
+).join("");
+thumbsBox.addEventListener("click", (e) => {
+  const t = e.target.closest(".thumb");
+  if (!t) return;
+  mainImg.src = t.querySelector("img").src;
+  thumbsBox.querySelectorAll(".thumb").forEach(x => x.classList.remove("active"));
+  t.classList.add("active");
+});
+
+// نوار پیشرفت
+const bar = document.getElementById("progress");
+window.addEventListener("scroll", () => {
+  const h = document.documentElement.scrollHeight - window.innerHeight;
+  bar.style.width = (h > 0 ? (window.scrollY / h) * 100 : 0) + "%";
+}, { passive: true });
+</script>
+</body>
+</html>
