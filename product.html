@@ -204,7 +204,6 @@ footer{margin-top:60px;padding:34px 0 10px;border-top:1px solid rgba(255,255,255
 
       <div class="actions">
         <a class="btn gold" id="orderBtn" href="#">ثبت سفارش و دریافت شمارهٔ پیگیری</a>
-        <a class="btn ghost" id="srcBtn" href="#" target="_blank" rel="noopener">مشاهدهٔ صفحهٔ اصلی محصول ↗</a>
       </div>
 
       <div class="ship-note">
@@ -285,7 +284,6 @@ document.getElementById("priceUnit").textContent = p.unit;
 document.getElementById("moq").textContent = p.moq;
 document.getElementById("ship").textContent = p.ship + " • تأمین‌کننده: " + p.supplier;
 document.getElementById("desc").innerHTML = p.desc;
-document.getElementById("srcBtn").href = p.url;
 document.getElementById("orderBtn").href =
   "index.html?req=" + encodeURIComponent(id) + "#request";
 
