@@ -240,6 +240,16 @@ footer{margin-top:70px;padding:34px 0 10px;border-top:1px solid rgba(255,255,255
   background:rgba(212,175,55,.1);border:1px solid var(--line);border-radius:999px;padding:6px 14px;transition:.25s}
 .map-link:hover{background:rgba(212,175,55,.22);transform:translateY(-2px)}
 
+/* ── دکمهٔ بازگشت به بالا ── */
+.to-top{position:fixed;bottom:112px;left:18px;z-index:98;width:48px;height:48px;border-radius:50%;
+  display:grid;place-items:center;cursor:pointer;color:#241b06;
+  background:linear-gradient(145deg,#f9edb8,var(--gold) 55%,var(--gold-deep));
+  border:1px solid rgba(212,175,55,.5);box-shadow:0 14px 30px rgba(212,175,55,.38);
+  opacity:0;transform:translateY(16px);pointer-events:none;transition:.35s}
+.to-top.show{opacity:1;transform:none;pointer-events:auto}
+.to-top:hover{transform:translateY(-4px)}
+.to-top svg{width:22px;height:22px}
+
 @media (prefers-reduced-motion:reduce){
   html{scroll-behavior:auto}
   .reveal{opacity:1;transform:none;transition:none}
@@ -378,6 +388,11 @@ footer{margin-top:70px;padding:34px 0 10px;border-top:1px solid rgba(255,255,255
             <option value="cheap">ارزان‌ترین</option>
             <option value="expensive">گران‌ترین</option>
           </select>
+        </div>
+        <div class="sort-group">
+          <label>کاتالوگ:</label>
+          <a class="filter-chip mini" href="catalog.pdf" download>📄 دانلود PDF</a>
+          <a class="filter-chip mini" href="catalog.html" target="_blank" rel="noopener">🖨 نسخه چاپی</a>
         </div>
         <div class="sort-group">
           <label>فیلتر قیمت (دلار):</label>
@@ -559,6 +574,10 @@ footer{margin-top:70px;padding:34px 0 10px;border-top:1px solid rgba(255,255,255
   </a>
 </nav>
 
+<button class="to-top" id="toTop" aria-label="بازگشت به بالای صفحه">
+  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 19V5"/><path d="M5.5 11.5 12 5l6.5 6.5"/></svg>
+</button>
+
 <script src="products.js"></script>
 <script>
 // انیمیشن ظاهر شدن المان‌ها هنگام اسکرول
@@ -736,6 +755,11 @@ reqForm.addEventListener('submit', (e) => {
   reqDone.hidden = false;
   reqDone.scrollIntoView({behavior:'smooth', block:'center'});
 });
+
+/* ── دکمهٔ بازگشت به بالا ── */
+const toTop = document.getElementById('toTop');
+window.addEventListener('scroll', () => toTop.classList.toggle('show', window.scrollY > 500), { passive: true });
+toTop.addEventListener('click', () => window.scrollTo({ top: 0, behavior: 'smooth' }));
 </script>
 </body>
 </html>

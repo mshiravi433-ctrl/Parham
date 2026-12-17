@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>کاتالوگ PDF محصولات | بازرگانی پرهام (شیروی)</title>
+<meta name="description" content="کاتالوگ قابل چاپ محصولات صنعتی وارداتی بازرگانی پرهام (شیروی) — برای دریافت PDF از دکمهٔ چاپ استفاده کنید.">
+<link rel="icon" type="image/svg+xml" href="logo.svg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@300;400;500;700;900&display=swap" rel="stylesheet">
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+:root{--ink:#241b06;--muted:#7a6a48;--gold:#b8912b;--gold-deep:#8a6a1f;--line:#e3d5ad;--bg:#faf6ec;--card:#fffdf7}
+body{font-family:'Vazirmatn',Tahoma,sans-serif;background:var(--bg);color:var(--ink);line-height:2}
+a{color:inherit;text-decoration:none}
+.wrap{width:min(1060px,92%);margin-inline:auto}
+
+.bar{position:sticky;top:0;z-index:20;background:rgba(250,246,236,.94);border-bottom:1px solid var(--line);backdrop-filter:blur(10px)}
+.bar .wrap{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:12px 0;flex-wrap:wrap}
+.bar .btns{display:flex;gap:10px;flex-wrap:wrap}
+.btn{display:inline-flex;align-items:center;gap:8px;padding:11px 24px;border-radius:999px;font-weight:700;font-size:.88rem;cursor:pointer;border:1px solid transparent;transition:.25s}
+.btn.print{background:linear-gradient(145deg,#f2d98b,var(--gold) 55%,#9c7a22);color:#241b06;box-shadow:0 10px 24px rgba(184,145,43,.3)}
+.btn.print:hover{transform:translateY(-2px)}
+.btn.ghost{border-color:var(--line);color:var(--gold-deep);background:#fffdf7}
+
+.head{padding:34px 0 10px;display:flex;align-items:center;gap:18px}
+.head img{width:64px;height:64px;border-radius:18px}
+.head h1{font-size:clamp(1.35rem,3.4vw,2rem);font-weight:900}
+.head .sub{color:var(--gold-deep);font-size:.92rem;font-weight:600}
+.meta{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:12px;margin:16px 0 8px}
+.meta .m{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:13px 17px;font-size:.83rem;color:var(--muted)}
+.meta .m b{display:block;color:var(--ink);font-size:.92rem;margin-bottom:3px}
+
+.group{margin-top:30px}
+.group > h2{font-size:1.3rem;font-weight:900;color:var(--gold-deep);border-right:5px solid var(--gold);padding-right:14px;margin-bottom:6px;break-after:avoid}
+.group > .g-note{color:var(--muted);font-size:.84rem;margin:0 0 14px}
+.grid{display:grid;grid-template-columns:repeat(2,1fr);gap:12px}
+.p{display:flex;gap:13px;background:var(--card);border:1px solid var(--line);border-radius:16px;padding:12px;break-inside:avoid}
+.p img{width:84px;height:84px;object-fit:cover;border-radius:11px;background:#f1e9d5;flex-shrink:0}
+.p .info{flex:1;min-width:0}
+.p h3{font-size:.87rem;font-weight:700;line-height:1.85}
+.p .chips{color:var(--muted);font-size:.72rem;line-height:1.8;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.p .foot{display:flex;align-items:center;justify-content:space-between;gap:8px;margin-top:6px;flex-wrap:wrap}
+.p .price{font-weight:800;color:var(--gold-deep);font-size:.92rem;direction:ltr}
+.p .moq{font-size:.72rem;color:var(--muted)}
+.p .code{font-size:.7rem;color:#a89a72}
+
+.foot-note{margin:36px 0 60px;border-top:2px solid var(--gold);padding-top:18px;font-size:.85rem;color:var(--muted)}
+.foot-note b{color:var(--ink)}
+.foot-note .map{color:var(--gold-deep);font-weight:700}
+
+.to-top{position:fixed;bottom:22px;left:18px;z-index:30;width:46px;height:46px;border-radius:50%;display:grid;place-items:center;cursor:pointer;
+  color:#241b06;background:linear-gradient(145deg,#f2d98b,var(--gold) 55%,#9c7a22);border:1px solid rgba(184,145,43,.5);
+  box-shadow:0 12px 26px rgba(184,145,43,.35);opacity:0;transform:translateY(14px);pointer-events:none;transition:.35s}
+.to-top.show{opacity:1;transform:none;pointer-events:auto}
+.to-top svg{width:21px;height:21px}
+
+@page{size:A4;margin:11mm}
+@media print{
+  .no-print{display:none!important}
+  body{background:#fff;font-size:9.5pt;line-height:1.9}
+  .wrap{width:100%}
+  .head{padding:0 0 6px}
+  .head img{width:46px;height:46px}
+  .meta .m{padding:8px 11px;font-size:8pt}
+  .group{margin-top:16px}
+  .group > h2{font-size:12pt}
+  .grid{gap:8px}
+  .p{padding:8px;border-radius:10px}
+  .p img{width:58px;height:58px;border-radius:8px}
+  .p h3{font-size:8.6pt;line-height:1.75}
+  .p .chips{font-size:7.2pt}
+  .p .price{font-size:8.8pt}
+  .foot-note{margin:18px 0 0;font-size:8pt}
+}
+@media (max-width:720px){.grid{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+
+<div class="bar no-print">
+  <div class="wrap">
+    <strong>📄 کاتالوگ محصولات — بازرگانی پرهام (شیروی)</strong>
+    <div class="btns">
+      <button class="btn print" onclick="window.print()">🖨 دریافت PDF / چاپ</button>
+      <a class="btn ghost" href="index.html">بازگشت به سایت</a>
+    </div>
+  </div>
+</div>
+
+<div class="wrap">
+  <div class="head">
+    <img src="logo.svg" alt="لوگوی بازرگانی پرهام شیروی">
+    <div>
+      <h1>کاتالوگ محصولات صنعتی وارداتی</h1>
+      <div class="sub">بازرگانی پرهام (شیروی) — ۹۹ محصول در ۱۲ دسته</div>
+    </div>
+  </div>
+
+  <div class="meta">
+    <div class="m"><b>قیمت‌ها</b>بدون احتساب کارمزد و ارسال</div>
+    <div class="m"><b>ارسال دریایی: ۷۰ تا ۱۲۰ روز</b>حمل زمینی: ۴۵ تا ۶۰ روز — تا درب فروشگاه</div>
+    <div class="m"><b>هزینهٔ ارسال</b>متغیر بر اساس ابعاد و وزن — تماس بگیرید</div>
+    <div class="m"><b>ثبت درخواست</b>با شمارهٔ پیگیری — ۰۹۱۳۱۱۲۷۲۷۸</div>
+  </div>
+
+  <div id="catalog"></div>
+
+  <div class="foot-note">
+    <p><b>بازرگانی پرهام (شیروی)</b> — موبایل / واتساپ / ایتا / روبیکا: <b dir="ltr">۰۹۱۳۱۱۲۷۲۷۸</b> — تلفن: <b dir="ltr">۰۳۱۳۳۳۶۴۶۶۴۱</b></p>
+    <p>آدرس: اصفهان، خمینی شهر، میدان قدس، بلوار شهید بهشتی، کوچه علی محمدی، جنب شهرداری منطقه ۴ —
+      <a class="map" href="https://nshn.ir/7bZKItYxTsMk" target="_blank" rel="noopener">نقشهٔ نشان: شهید بهشتی</a></p>
+    <p>قیمت‌ها بدون احتساب کارمزد و ارسال می‌باشد. قیمت ارسال با توجه به ابعاد و وزن محصول متغیر است — لطفاً تماس بگیرید.</p>
+  </div>
+</div>
+
+<button class="to-top" id="toTop" aria-label="بازگشت به بالای صفحه">
+  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 19V5"/><path d="M5.5 11.5 12 5l6.5 6.5"/></svg>
+</button>
+
+<script src="products.js"></script>
+<script>
+const ORDER = [
+  ['glove','دستکش‌های صنعتی'],['cutter','قیچی لوله'],
+  ['tool','ابزارها — ابزار و تجهیزات'],['plier','ابزارها — انبرها'],['wrench','ابزارها — آچارها'],
+  ['machine','دستگاه‌های صنعتی'],['foam','فوم'],['resin','رزین‌ها و ایزوگام'],
+  ['panel','پنل‌های PVC'],['filter','فیلترهای آب'],['elevator','آسانسور']
+];
+function shortUnit(unit){const m=unit.match(/قیمت (هر [^ (]+)/);return m?m[1]:'قیمت';}
+document.getElementById('catalog').innerHTML = ORDER.map(([cat,label])=>{
+  const items = Object.entries(PRODUCTS).filter(([,p])=>p.cat===cat);
+  if(!items.length) return '';
+  return `<section class="group"><h2>${label}</h2>
+    <div class="grid">${items.map(([id,p])=>`
+      <a class="p" href="product.html?id=${id}">
+        <img src="${p.imgs[0]}" alt="${p.fa}" loading="lazy">
+        <div class="info">
+          <h3>${p.fa}</h3>
+          <div class="chips">${p.chips.slice(0,3).join(' • ')}</div>
+          <div class="foot">
+            <span class="price">${p.price} <small>${shortUnit(p.unit)}</small></span>
+            <span class="moq">حداقل سفارش: ${p.moq}</span>
+          </div>
+          <div class="code">کد ${id}</div>
+        </div>
+      </a>`).join('')}</div></section>`;
+}).join('');
+
+const toTop = document.getElementById('toTop');
+window.addEventListener('scroll',()=>toTop.classList.toggle('show',window.scrollY>400),{passive:true});
+toTop.addEventListener('click',()=>window.scrollTo({top:0,behavior:'smooth'}));
+</script>
+</body>
+</html>

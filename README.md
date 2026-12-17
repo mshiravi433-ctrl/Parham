@@ -2,11 +2,18 @@
 
 کاتالوگ آنلاین **بازرگانی پرهام (شیروی)** — تأمین‌کنندهٔ محصولات صنعتی وارداتی با تمرکز بر **صنایع آب و فاضلاب خانگی**.
 
-**مشاهدهٔ سریع (بدون نیاز به فعال‌سازی GitHub Pages):**
+**مشاهدهٔ سریع (سایت زنده — GitHub Pages فعال است):**
 
-https://cdn.jsdelivr.net/gh/mshiravi433-ctrl/Parham@main/index.html
+https://mshiravi433-ctrl.github.io/Parham/index.html
 
-> ⚠️ اگر این لینک را قبلاً باز کرده‌اید و صفحه قدیمی است، مرورگر را با `Ctrl+F5` ریفرش کنید (کش jsDelivr).
+> پشتیبان (pin-شده): https://cdn.jsdelivr.net/gh/mshiravi433-ctrl/Parham@main/index.html — در صورت مشاهدهٔ نسخهٔ قدیمی، `Ctrl+F5` بزنید.
+
+## 📄 کاتالوگ PDF
+
+- **فایل PDF آماده:** [catalog.pdf](catalog.pdf) — کاتالوگ متنی ۹۹ محصول با قیمت و حداقل سفارش (قابل دانلود/دانلود خودکار از سایت)
+- **نسخهٔ چاپی با تصاویر:** [catalog.html](catalog.html) — با دکمهٔ «دریافت PDF / چاپ»، مستقیماً از مرورگر به PDF با تصویر محصولات تبدیل می‌شود
+- از بخش محصولات سایت هم «📄 دانلود PDF» و «🖨 نسخه چاپی» در دسترس است
+- بازسازی فایل PDF: `npm install && node scripts/make-catalog-pdf.js`
 
 ## 🧾 شرایط قیمت و ارسال
 

@@ -1,0 +1,23 @@
+{
+  "name": "parham-catalog",
+  "version": "1.0.0",
+  "description": "بازرگانی پرهام (شیروی) — کاتالوگ محصولات صنعتی وارداتی",
+  "scripts": {
+    "catalog": "node scripts/make-catalog-pdf.js"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/mshiravi433-ctrl/Parham.git"
+  },
+  "bugs": {
+    "url": "https://github.com/mshiravi433-ctrl/Parham/issues"
+  },
+  "homepage": "https://github.com/mshiravi433-ctrl/Parham#readme",
+  "dependencies": {
+    "arabic-persian-reshaper": "^1.0.1",
+    "bidi-js": "^1.1.0",
+    "pdfkit": "^0.21.0",
+    "vazirmatn": "^33.0.3"
+  },
+  "private": true
+}
