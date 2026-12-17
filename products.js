@@ -2477,7 +2477,2470 @@ const PRODUCTS = {
     supplier: "Shanghai Fifty Meters Trading Co., Ltd.",
     ship: "ارسال تا درب فروشگاه • دریایی ۷۰–۱۲۰ روز • زمینی ۴۵–۶۰ روز",
     url: "https://www.alibaba.com/product-detail/subject_1601939598799.html"
-  }
+  },
+  101: {
+    cat: "valve", catLabel: "شیرالات",
+    fa: "پنل دوش ترموستاتیک استیل با نور LED — بارانی و جت ماساژ",
+    en: "Thermostatic Stainless Steel Shower Panel LED Rainfall Jet Massage Wall Mounted Polished Triple Handle Bathroom",
+    badge: "ترموستاتیک LED",
+    price: "$45", unit: "قیمت هر عدد",
+    tiers: [[50, "$45"], [200, "$44"], [500, "$43"]],
+    moq: "۵۰ عدد",
+    chips: ["استیل ضدزنگ", "ترموستاتیک", "نور LED", "جت ماساژ"],
+    imgs: [
+      "https://s.alicdn.com/@sc04/kf/H2a74439e0a094b5582ec5a9ae28e7c43w.jpg_960x960q80.jpg",
+      "https://s.alicdn.com/@sc04/kf/He8a843a323da44abaf4668d43eea1461N.jpg_960x960q80.jpg",
+      "https://s.alicdn.com/@sc04/kf/H7d0a9268a5dd43fb8b191d49f6e9d25di.png_960x960q80.jpg"
+    ],
+    specs: [
+      ["جنس", "استیل ضدزنگ"], ["شکل سردوش", "مربع"], ["پرداخت سطح", "استیل صیقلی"],
+      ["نوع نصب", "دیواری"], ["ویژگی", "ست دوش، شیر ترموستاتیک"], ["گارانتی", "۳ ساله"]
+    ],
+    desc: "پنل دوش ترموستاتیک استیل با سردوش بارانی، جت‌های ماساژ و نور LED؛ نصب دیواری با سه دستهٔ مستقل برای هتل‌ها، ویلا و سرویس‌های لوکس.",
+    supplier: "Wenzhou Jiayu Sanitary Ware Co., Ltd.",
+    ship: "ارسال تا درب فروشگاه • دریایی ۷۰–۱۲۰ روز • زمینی ۴۵–۶۰ روز",
+    url: "https://www.alibaba.com/product-detail/subject_1601772207332.html"
+  },
+  103: {
+    cat: "valve", catLabel: "شیرالات",
+    fa: "شیر ظرفشویی فنری استیل ۳۰۴ با شلنگ کششی — سرد و گرم",
+    en: "Rotating Ceramic Pull Spring Stainless Steel Kitchen Cold Hot Water Tap Sink Pulldown Stainless Steel Kitchen Faucet",
+    badge: "فنری کششی",
+    price: "از $9", unit: "قیمت هر عدد (بسته به رنگ: $9 تا $10)",
+    tiers: [["سفارش عمده", "$9 – $10 / عدد"]],
+    moq: "۱ عدد",
+    chips: ["استیل ۳۰۴", "شلنگ کششی", "چرخش ۳۶۰ درجه", "سرد و گرم"],
+    imgs: [
+      "https://s.alicdn.com/@sc04/kf/H3f9fd18ea98940d6979af30b7e09350e6.jpg_960x960q80.jpg",
+      "https://s.alicdn.com/@sc04/kf/Ha7e3b4dc123b47598181d922d4a15fe6a.jpg_960x960q80.jpg",
+      "https://s.alicdn.com/@sc04/kf/Hc153a938de3644fabb79bd14ae66c687F.jpg_960x960q80.jpg"
+    ],
+    specs: [
+      ["کاربرد", "شیر ظرفشویی و سینک"], ["جنس", "استیل ۳۰۴"], ["نوع نصب", "روکار"],
+      ["تعداد دسته", "۱ دسته"], ["ویژگی", "شلنگ کششی، چرخش ۳۶۰ درجه"]
+    ],
+    desc: "شیر سینک آشپزخانه با بدنهٔ استیل ۳۰۴، شلنگ کششی فنری و چرخش ۳۶۰ درجه؛ مناسب سینک‌های خانگی و حرفه‌ای با آب سرد و گرم.",
+    supplier: "Wenzhou Jiayu Sanitary Ware Co., Ltd.",
+    ship: "ارسال تا درب فروشگاه • دریایی ۷۰–۱۲۰ روز • زمینی ۴۵–۶۰ روز",
+    url: "https://www.alibaba.com/product-detail/subject_1601772800434.html"
+  },
+  104: {
+    cat: "valve", catLabel: "شیرالات",
+    fa: "شیر روشویی مات مشکی تک‌دسته — نصب روکار با صفحهٔ تکمیلی",
+    en: "Matte Black Bathroom Basin Faucet Single Handle Mixer Tap Square Deck Mounted Wash Hand Tap With Extension Cover Plate and Water",
+    badge: "مات مشکی",
+    price: "$4.75", unit: "قیمت هر ست",
+    tiers: [[1, "$4.75"], [100, "$4.15"], [1000, "$3.80"]],
+    moq: "۱ ست",
+    chips: ["بدنه استیل", "تک‌دسته", "نصب روکار", "کنترل مصرف"],
+    imgs: [
+      "https://s.alicdn.com/@sc04/kf/H5ac67658c35a45a4ac691216663f3693j.png_960x960q80.jpg",
+      "https://s.alicdn.com/@sc04/kf/H131db561933d4f4b9e15f6fec70cbfa3C.jpg_960x960q80.jpg",
+      "https://s.alicdn.com/@sc04/kf/Hf6fac445a3d044f18b254b7861e10bb4S.jpg_960x960q80.jpg"
+    ],
+    specs: [
+      ["کاربرد", "روشویی، هتل، آپارتمان، بیمارستان"], ["جنس", "استیل ضدزنگ"], ["نوع نصب", "روکار"],
+      ["تعداد دسته", "تک‌دسته"], ["نوع", "شیر روشویی"], ["ویژگی", "کنترل مصرف آب"]
+    ],
+    desc: "شیر روشویی مات مشکی با طراحی مربعی و نصب روکار؛ به‌همراه صفحهٔ تکمیلی و شیلنگ‌های اتصال، مناسب پروژه‌های هتلی و مسکونی.",
+    supplier: "Wenzhou Jiayu Sanitary Ware Co., Ltd.",
+    ship: "ارسال تا درب فروشگاه • دریایی ۷۰–۱۲۰ روز • زمینی ۴۵–۶۰ روز",
+    url: "https://www.alibaba.com/product-detail/subject_1601919179045.html"
+  },
+  105: {
+    cat: "valve", catLabel: "شیرالات",
+    fa: "ست شاور توالت دیواری با شیر برنجی — اکو و نصب آسان",
+    en: "Modern Eco-Friendly Wall-Mounted Handheld Bidet Sprayer Set with Brass Faucet for Toilet Hotel Bathroom Kitchen & Apartment Use",
+    badge: "شیر برنجی",
+    price: "$15", unit: "قیمت هر عدد",
+    tiers: [[1, "$15"], [100, "$14.90"], [500, "$14.50"], [1000, "$14"]],
+    moq: "۱ عدد",
+    chips: ["شیر برنجی", "نصب دیواری", "دوستدار محیط زیست", "نصب آسان"],
+    imgs: [
+      "https://s.alicdn.com/@sc04/kf/Hfc385bc553c84e6a91d6e3764e3092d7B.jpg_960x960q80.jpg",
+      "https://s.alicdn.com/@sc04/kf/Ha74a6991dd794a4fa37b1edcf52edb38s.jpg_960x960q80.jpg",
+      "https://s.alicdn.com/@sc04/kf/H288139df94d043f68b98cf9e7f2204c7E.jpg_960x960q80.jpg"
+    ],
+    specs: [
+      ["جنس", "برنج"], ["نوع نصب", "دیواری"], ["نوع", "شاور توالت دستی"],
+      ["شکل", "گرد"], ["ویژگی", "سازگار با محیط زیست، نصب آسان"]
+    ],
+    desc: "ست شاور توالت دیواری با شیر برنجی و نازل دستی؛ مناسب منازل، هتل‌ها و آپارتمان‌ها با نصب سریع و مصرف بهینهٔ آب.",
+    supplier: "Wenzhou Jiayu Sanitary Ware Co., Ltd.",
+    ship: "ارسال تا درب فروشگاه • دریایی ۷۰–۱۲۰ روز • زمینی ۴۵–۶۰ روز",
+    url: "https://www.alibaba.com/product-detail/subject_1601772089608.html"
+  },
+  107: {
+    cat: "valve", catLabel: "شیرالات",
+    fa: "شیر روشویی کششی مشکی با نمایشگر LED — پاشش چرخشی",
+    en: "Black Pull Out Basin Mixer Faucet LED Display Swivel Spray Single Handle Deck Mounted for Bathroom Sink",
+    badge: "نمایشگر LED",
+    price: "$26", unit: "قیمت هر عدد",
+    tiers: [[1, "$26"]],
+    moq: "۱ عدد",
+    chips: ["شلنگ کششی", "نمایشگر LED", "پاشش چرخشی", "گارانتی ۵ ساله"],
+    imgs: [
+      "https://s.alicdn.com/@sc04/kf/H5027e381f1e4422caf42d81aa4d54e27i.png_960x960q80.jpg",
+      "https://s.alicdn.com/@sc04/kf/Hb094733eefdf4f57b57b7d95a5e6f208J.jpg_960x960q80.jpg",
+      "https://s.alicdn.com/@sc04/kf/H00fd5d27bda14c48a2ae96718ab0a80fx.jpg_960x960q80.jpg"
+    ],
+    specs: [
+      ["نوع نصب", "روکار"], ["سبک طراحی", "مدرن"], ["سوراخ نصب", "تک‌سوراخ"],
+      ["ویژگی", "شلنگ کششی، نور LED، کنترل مصرف"], ["گارانتی", "۵ ساله"]
+    ],
+    desc: "شیر روشویی کششی مشکی با نمایشگر LED دما و پاشش چرخشی؛ طراحی مدرن تک‌دسته برای سینک‌های روشویی مدرن.",
+    supplier: "Wenzhou Jiayu Sanitary Ware Co., Ltd.",
+    ship: "ارسال تا درب فروشگاه • دریایی ۷۰–۱۲۰ روز • زمینی ۴۵–۶۰ روز",
+    url: "https://www.alibaba.com/product-detail/subject_1601772739459.html"
+  },
+  108: {
+    cat: "valve", catLabel: "شیرالات",
+    fa: "شاور توالت دستی با میکسر آب گرم و سرد — برنجی و ABS",
+    en: "Handheld Bidet Sprayer Brass and ABS Material Hot and Cold Water Mixing Valve for Bathroom Use",
+    badge: "میکسر گرم و سرد",
+    price: "$12", unit: "قیمت هر عدد",
+    tiers: [[2, "$12"], [50, "$11.90"], [100, "$11.30"], [500, "$10.80"]],
+    moq: "۲ عدد",
+    chips: ["بدنه برنجی", "میکسر گرم و سرد", "خودشویی نازل", "نصب دیواری"],
+    imgs: [
+      "https://s.alicdn.com/@sc04/kf/H33c967181e804641a6be5aa82a50efd68.jpg_960x960q80.jpg",
+      "https://s.alicdn.com/@sc04/kf/H8a189ef5b6824eaebddf38055708e015d.png_960x960q80.jpg",
+      "https://s.alicdn.com/@sc04/kf/Hfb060da6f9e246fe96416b6fe9836fb6d.png_960x960q80.jpg"
+    ],
+    specs: [
+      ["جنس", "برنج"], ["نوع نصب", "دیواری"], ["شکل", "مستطیل"],
+      ["ویژگی", "نصب آسان، خودشویی نازل، سازگار با محیط زیست"], ["کاربرد", "حمام و سرویس بهداشتی"]
+    ],
+    desc: "شاور توالت دستی با میکسر آب گرم و سرد و بدنهٔ برنجی/ABS؛ نصب دیواری آسان با نازل خودشویی.",
+    supplier: "Wenzhou Jiayu Sanitary Ware Co., Ltd.",
+    ship: "ارسال تا درب فروشگاه • دریایی ۷۰–۱۲۰ روز • زمینی ۴۵–۶۰ روز",
+    url: "https://www.alibaba.com/product-detail/subject_1601648173491.html"
+  },
+  110: {
+    cat: "valve", catLabel: "شیرالات",
+    fa: "ست دوش ۴ کارهٔ هتلی ویلایی — مات مشکی با ریل و دو دسته",
+    en: "Modern 4-Function Hotel Villa Shower Set Dual Handle Slide Bar Soft Spray Rainfall Ceramic Matte Black Bathroom Faucet System",
+    badge: "۴ کاره مات مشکی",
+    price: "$14", unit: "قیمت هر عدد",
+    tiers: [[1, "$14"], [1000, "$13.07"], [50000, "$13"]],
+    moq: "۱ عدد",
+    chips: ["۴ کاره", "دو دسته", "ریل تنظیم", "سردوش مربع"],
+    imgs: [
+      "https://s.alicdn.com/@sc04/kf/H67d6ed26766545a1a0b880739258ea588.jpg_960x960q80.jpg",
+      "https://s.alicdn.com/@sc04/kf/H98107178f05340d9949e97d009b24296e.jpg_960x960q80.jpg",
+      "https://s.alicdn.com/@sc04/kf/H9a1ef31d69e345fd93b1c0ccf2f97650D.jpg_960x960q80.jpg"
+    ],
+    specs: [
+      ["جنس", "فلز"], ["شکل سردوش", "مربع"], ["پرداخت سطح", "مات مشکی"],
+      ["نوع نصب", "دیواری"], ["ویژگی", "آب سرد و گرم"], ["گارانتی", "۳ ساله"]
+    ],
+    desc: "ست دوش چهارکاره با سردوش بارانی، پاشش نرم، دستهٔ دوم و ریل تنظیم ارتفاع؛ پرداخت مات مشکی مناسب هتل‌ها و ویلاها.",
+    supplier: "Wenzhou Jiayu Sanitary Ware Co., Ltd.",
+    ship: "ارسال تا درب فروشگاه • دریایی ۷۰–۱۲۰ روز • زمینی ۴۵–۶۰ روز",
+    url: "https://www.alibaba.com/product-detail/subject_1601772178262.html"
+  },
+  100: {
+    cat: "valve", catLabel: "شیرالات",
+    fa: "ست دوش بارانی پیانویی لوکس با نمایشگر LCD — مات مشکی",
+    en: "Luxury Metal Piano Rain Shower Mixer Faucet Set with LCD Display Bathroom Shower System for Hotel Home",
+    badge: "پیانویی LCD",
+    price: "$18.90", unit: "قیمت هر عدد",
+    tiers: [[1, "$18.90"]],
+    moq: "۱ عدد",
+    chips: ["نمایشگر LCD", "ترموستاتیک", "بدنه آلومینیومی", "مات مشکی"],
+    imgs: [
+      "https://s.alicdn.com/@sc04/kf/H04f11a546b87427cb1d17de8f3d114e0i.jpg_960x960q80.jpg",
+      "https://s.alicdn.com/@sc04/kf/H6af928ebb782431bb918c9e30a0a35469.jpg_960x960q80.jpg",
+      "https://s.alicdn.com/@sc04/kf/He7fee430b96445f283487058ebf18924k.jpg_960x960q80.jpg"
+    ],
+    specs: [
+      ["کاربرد", "حمام"], ["جنس", "آلومینیوم"], ["ویژگی", "شیر ترموستاتیک"],
+      ["نوع", "ست دوش"], ["پرداخت سطح", "مات مشکی"], ["سبک", "مدرن"]
+    ],
+    desc: "ست دوش بارانی لوکس با کلیدهای پیانویی و نمایشگر LCD دما؛ بدنهٔ آلومینیومی مات مشکی مناسب هتل‌ها و منازل لوکس.",
+    supplier: "Wenzhou Jiayu Sanitary Ware Co., Ltd.",
+    ship: "ارسال تا درب فروشگاه • دریایی ۷۰–۱۲۰ روز • زمینی ۴۵–۶۰ روز",
+    url: "https://www.alibaba.com/product-detail/subject_1601761744870.html"
+  },
+  102: {
+    cat: "valve", catLabel: "شیرالات",
+    fa: "ست دوش دوکارهٔ مات مشکی دیواری — بارانی و آبشاری",
+    en: "2 Function Matte Black Wall Mounted Shower System, Rainfall & Waterfall Bathroom Shower Set for Hotel Project Wholesale OEM",
+    badge: "دوکاره آبشاری",
+    price: "$50", unit: "قیمت هر عدد",
+    tiers: [[2, "$50"], [50, "$49"], [200, "$48"]],
+    moq: "۲ عدد",
+    chips: ["برنج و استیل", "بارانی و آبشاری", "پرفشار", "فیلتردار"],
+    imgs: [
+      "https://s.alicdn.com/@sc04/kf/H4cd8c96611bc403492787c454ad48b04O.jpg_960x960q80.jpg",
+      "https://s.alicdn.com/@sc04/kf/Hd94be9eeb38d47ebb3009c2fc788dceec.jpg_960x960q80.jpg",
+      "https://s.alicdn.com/@sc04/kf/H62bf0a890579444d8a16b2d74b584c99G.jpg_960x960q80.jpg"
+    ],
+    specs: [
+      ["جنس", "برنج و استیل ضدزنگ"], ["شکل سردوش", "مثلثی"], ["پرداخت سطح", "برنجی"],
+      ["نوع نصب", "دیواری"], ["ویژگی", "ترموستاتیک، پرفشار، آبشاری، فیلتردار"], ["گارانتی", "۵ ساله"]
+    ],
+    desc: "ست دوش دوکاره با خروجی بارانی و آبشاری، شیر ترموستاتیک و فیلتر داخلی؛ پرداخت مات مشکی با ۵ رنگ بدنه، مناسب پروژه‌های هتلی.",
+    supplier: "Wenzhou Jiayu Sanitary Ware Co., Ltd.",
+    ship: "ارسال تا درب فروشگاه • دریایی ۷۰–۱۲۰ روز • زمینی ۴۵–۶۰ روز",
+    url: "https://www.alibaba.com/product-detail/subject_1601772424310.html"
+  },
+  109: {
+    cat: "valve", catLabel: "شیرالات",
+    fa: "ست دوش آب سرد گان‌متال — سردوش مربع با کلید پیانویی",
+    en: "Single Cold Water Shower Set Brushed Gunmetal Square Rainfall Head Hand Shower Riser Rail with Piano Key Diverter",
+    badge: "گان‌متال برس‌خورده",
+    price: "$11.90", unit: "قیمت هر عدد",
+    tiers: [[1, "$11.90"]],
+    moq: "۱ عدد",
+    chips: ["گان‌متال برس‌خورده", "کلید پیانویی", "ریل تنظیم", "گارانتی ۵ ساله"],
+    imgs: [
+      "https://s.alicdn.com/@sc04/kf/Hf8c8bf5ca81f475695ccb756340124d0X.png_960x960q80.jpg",
+      "https://s.alicdn.com/@sc04/kf/H00e8683d967e4a289de7b3b9a825d3501.png_960x960q80.jpg",
+      "https://s.alicdn.com/@sc04/kf/He7ef5aaa8d2344359ba14637301f28eaD.png_960x960q80.jpg"
+    ],
+    specs: [
+      ["جنس", "آلومینیوم"], ["شکل سردوش", "مربع"], ["پرداخت سطح", "نیکل برس‌خورده"],
+      ["نوع نصب", "دیواری"], ["ویژگی", "کنترل مصرف، ترموستاتیک"], ["گارانتی", "۵ ساله"]
+    ],
+    desc: "ست دوش تک‌شاخه با سردوش مربع بارانی، دوش دستی، ریل تنظیم ارتفاع و کلید توزیع پیانویی؛ پرداخت گان‌متال برس‌خورده.",
+    supplier: "Wenzhou Jiayu Sanitary Ware Co., Ltd.",
+    ship: "ارسال تا درب فروشگاه • دریایی ۷۰–۱۲۰ روز • زمینی ۴۵–۶۰ روز",
+    url: "https://www.alibaba.com/product-detail/subject_1601970225965.html"
+  },
+  111: {
+    cat: "valve", catLabel: "شیرالات",
+    fa: "پنل دوش ترموستاتیک روکار برنجی — بارانی، دستی و ریلی",
+    en: "Thermostatic Exposed Shower Panel Rainfall Shower Head Handheld Sprayer Mixer Faucet Brass Bathroom Shower Set with Slide Bar",
+    badge: "ترموستاتیک روکار",
+    price: "$129", unit: "قیمت هر ست",
+    tiers: [[1, "$129"], [20, "$128"], [100, "$126"], [500, "$116"]],
+    moq: "۱ ست",
+    chips: ["بدنه برنجی", "ترموستاتیک", "شیر حسگری", "ریل تنظیم"],
+    imgs: [
+      "https://s.alicdn.com/@sc04/kf/Hebacffd1cf4843fd945380cd7b9b66cdk.jpg_960x960q80.jpg",
+      "https://s.alicdn.com/@sc04/kf/Hfebf833112b34ac9a15fc0a22553d8eez.jpg_960x960q80.jpg",
+      "https://s.alicdn.com/@sc04/kf/H1b569cb4257849799e13ba65440ad7589.jpg_960x960q80.jpg"
+    ],
+    specs: [
+      ["جنس", "برنج"], ["شکل سردوش", "مستطیل"], ["پرداخت سطح", "برنج و استیل"],
+      ["ویژگی", "شیر حسگری، ترموستاتیک"], ["گارانتی", "۳ ساله"], ["دبی", "۱.۶ تا بیش از ۷ گالن بر دقیقه"]
+    ],
+    desc: "پنل دوش روکار ترموستاتیک با بدنهٔ برنجی، سردوش بارانی، دوش دستی و ریل تنظیم؛ مناسب پروژه‌های هتلی و لوکس.",
+    supplier: "Quanzhou Rongxin Sanitary Ware Group Co., Ltd.",
+    ship: "ارسال تا درب فروشگاه • دریایی ۷۰–۱۲۰ روز • زمینی ۴۵–۶۰ روز",
+    url: "https://www.alibaba.com/product-detail/subject_1601511926364.html"
+  },
+  112: {
+    cat: "valve", catLabel: "شیرالات",
+    fa: "سیستم دوش لوکس ۴ کارهٔ ترموستاتیک — ماساژ شانه و نمایشگر LED",
+    en: "Luxury Shower System Thermostatic with 4 Functions Shoulder Massage Jet Spray Digital Display LED Light Brass Piano Buttons",
+    badge: "ماساژ شانه LED",
+    price: "از $95.80", unit: "قیمت هر ست (بسته به مدل: $95.80 تا $99.80)",
+    tiers: [["سفارش عمده", "$95.80 – $99.80 / ست"]],
+    moq: "۱ ست",
+    chips: ["۴ کاره", "ماساژ شانه و کمر", "نمایشگر LED", "کلیدهای برنجی"],
+    imgs: [
+      "https://s.alicdn.com/@sc04/kf/H82f31aa602724356907d41c61c5c187fU.jpg_960x960q80.jpg",
+      "https://s.alicdn.com/@sc04/kf/H9f7de78096524fc189ae8e5f0b9b804ap.jpg_960x960q80.jpg",
+      "https://s.alicdn.com/@sc04/kf/Hedcc915249084e4bb781c441d1ce5b63e.jpg_960x960q80.jpg"
+    ],
+    specs: [
+      ["جنس", "برنج"], ["شکل سردوش", "مستطیل"], ["پرداخت سطح", "برنج و استیل"],
+      ["نوع نصب", "دیواری"], ["ویژگی", "شیر حسگری، ترموستاتیک"], ["گارانتی", "۳ ساله"]
+    ],
+    desc: "سیستم دوش لوکس چهارکاره با جت‌های ماساژ شانه و کمر، نمایشگر LED و کلیدهای پیانویی برنجی؛ شیر ترموستاتیک با بدنهٔ تمام‌برنجی.",
+    supplier: "Quanzhou Rongxin Sanitary Ware Group Co., Ltd.",
+    ship: "ارسال تا درب فروشگاه • دریایی ۷۰–۱۲۰ روز • زمینی ۴۵–۶۰ روز",
+    url: "https://www.alibaba.com/product-detail/subject_1601226234359.html"
+  },
+  106: {
+    cat: "valve", catLabel: "شیرالات",
+    fa: "شاور توالت دیواری مات مشکی خودشویی — دو حالت پرفشار",
+    en: "Matte Black Self-Cleaning Wall Mounted Bidet Toilet Shower Sprayer Dual Mode High Pressure Stainless Steel",
+    badge: "خودشویی پرفشار",
+    price: "$8", unit: "قیمت هر عدد",
+    tiers: [[2, "$8"]],
+    moq: "۲ عدد",
+    chips: ["بدنه استیل", "خودشویی", "دو حالت پرفشار", "مات مشکی"],
+    imgs: [
+      "https://s.alicdn.com/@sc04/kf/H06e2fa20e0dc402a97657ea4227ff86dG.jpg_960x960q80.jpg",
+      "https://s.alicdn.com/@sc04/kf/H977a751d703f4fb1af1872b1731a2d74p.jpg_960x960q80.jpg",
+      "https://s.alicdn.com/@sc04/kf/H0cef13a94a5641a78bd6ae53e738d4e1P.jpg_960x960q80.jpg"
+    ],
+    specs: [
+      ["جنس", "استیل ضدزنگ"], ["نوع نصب", "دیواری"], ["نوع", "شاور توالت"],
+      ["شکل", "گرد"], ["ویژگی", "نصب آسان، دو حالت پرفشار"]
+    ],
+    desc: "شاور توالت دیواری مات مشکی با قابلیت خودشویی نازل و دو حالت پاشش پرفشار؛ بدنهٔ استیل مناسب هتل‌ها و منازل مدرن.",
+    supplier: "Wenzhou Jiayu Sanitary Ware Co., Ltd.",
+    ship: "ارسال تا درب فروشگاه • دریایی ۷۰–۱۲۰ روز • زمینی ۴۵–۶۰ روز",
+    url: "https://www.alibaba.com/product-detail/subject_1601772082611.html"
+  },
+  114: {
+    cat: "valve", catLabel: "شیرالات",
+    fa: "ست جاشنی و حوله‌خور آلومینیومی مشکی طلایی — ۳ تا ۶ تکه",
+    en: "Black Gold Aluminum Towel Rack Set Bath Hardware Sets Bathroom Accessories Set",
+    badge: "مشکی طلایی",
+    price: "از $3.85", unit: "قیمت هر ست (بسته به تعداد تکه: $3.85 تا $31.57)",
+    tiers: [["سفارش عمده", "$3.85 – $31.57 / ست"]],
+    moq: "۲ ست",
+    chips: ["آلومینیومی", "مشکی طلایی", "نصب دیواری", "۳ تا ۶ تکه"],
+    imgs: [
+      "https://s.alicdn.com/@sc04/kf/H684c3e571a9740e68bb52d6d75e58aa7C.jpg_960x960q80.jpg",
+      "https://s.alicdn.com/@sc04/kf/Ha3ae59ae3f6541ffaff3106b56e82f00s.jpg_960x960q80.jpg",
+      "https://s.alicdn.com/@sc04/kf/H14674c7eede741b2bfca305cea3b23f4J.jpg_960x960q80.jpg"
+    ],
+    specs: [
+      ["جنس", "آلومینیوم"], ["پرداخت سطح", "صیقلی"], ["نوع نصب", "دیواری"],
+      ["کاربرد", "هتل، حمام، پذیرایی"], ["شکل", "مستطیل"], ["ویژگی", "دوستدار محیط زیست"]
+    ],
+    desc: "ست اکسسوری حمام مشکی طلایی شامل حوله‌خور، جاشنی، جای رول، قلاب و سبد؛ بدنهٔ آلومینیومی صیقلی با نصب دیواری، مناسب هتل‌ها.",
+    supplier: "Xiamen Wenxingshang Technology Co., Ltd.",
+    ship: "ارسال تا درب فروشگاه • دریایی ۷۰–۱۲۰ روز • زمینی ۴۵–۶۰ روز",
+    url: "https://www.alibaba.com/product-detail/subject_1601807959990.html"
+  },
+  115: {
+    cat: "valve", catLabel: "شیرالات",
+    fa: "شیر آبگرم فوری برقی ۳۴۰۰ وات با نمایشگر دیجیتال — بدون نیاز به نصب",
+    en: "Instant Hot Water Faucet 3400W Flow-Through Heating Tap Smart Digital Display No Installation Required",
+    badge: "آبگرم فوری ۳۴۰۰ وات",
+    price: "از $24.55", unit: "قیمت هر عدد (بسته به مدل: $24.55 تا $27.55)",
+    tiers: [["سفارش عمده", "$24.55 – $27.55 / عدد"]],
+    moq: "۵ عدد",
+    chips: ["آبگرم فوری", "نمایشگر دیجیتال", "شلنگ کششی", "چرخش ۳۶۰ درجه"],
+    imgs: [
+      "https://s.alicdn.com/@sc04/kf/H2ecf275705624e89a75df573ba236b22W.jpg_960x960q80.jpg",
+      "https://s.alicdn.com/@sc04/kf/H7b122b251bc443ebb1a1554071881332p.jpg_960x960q80.jpg",
+      "https://s.alicdn.com/@sc04/kf/He04a29a3c1194688a440ab8ce93ae9f9I.jpg_960x960q80.jpg"
+    ],
+    specs: [
+      ["کاربرد", "آشپزخانه، سینک، هتل"], ["جنس", "ABS"], ["نوع نصب", "روکار"],
+      ["ویژگی", "شیر برقی، چرخش ۳۶۰ درجه، شلنگ کششی، نور LED"], ["سوراخ نصب", "۱"]
+    ],
+    desc: "شیر آبگرم فوری برقی ۳۴۰۰ وات با نمایشگر دیجیتال دما؛ بدون نیاز به مخزن و نصب‌کاری، مناسب آشپزخانه و سرویس‌های هتلی.",
+    supplier: "Xiamen Wenxingshang Technology Co., Ltd.",
+    ship: "ارسال تا درب فروشگاه • دریایی ۷۰–۱۲۰ روز • زمینی ۴۵–۶۰ روز",
+    url: "https://www.alibaba.com/product-detail/subject_1601961099446.html"
+  },
+  116: {
+    cat: "valve", catLabel: "شیرالات",
+    fa: "شیر روشویی آبشاری LED طلایی — نور دمای رنگی، میکسر سرد و گرم",
+    en: "LED Waterfall Basin Faucet Gold Short Model Hot Cold Mixing Single Hole Bathroom Sink Tap with Color Temperature Light",
+    badge: "آبشاری LED",
+    price: "از $16.84", unit: "قیمت هر عدد (بسته به مدل: $16.84 تا $19.55)",
+    tiers: [["سفارش عمده", "$16.84 – $19.55 / عدد"]],
+    moq: "۲ عدد",
+    chips: ["بدنه برنجی", "خروجی آبشاری", "نور LED دمایی", "تک‌سوراخ"],
+    imgs: [
+      "https://s.alicdn.com/@sc04/kf/H3caa77dbecaf4486bf224e86d0d9e7efj.jpg_960x960q80.jpg",
+      "https://s.alicdn.com/@sc04/kf/Heb7cf4e74c924868bfe5cb7e7863eaa1Y.jpg_960x960q80.jpg",
+      "https://s.alicdn.com/@sc04/kf/H03a6c69fbc454f3e8f4fed183985987as.jpg_960x960q80.jpg"
+    ],
+    specs: [
+      ["جنس", "برنج"], ["نوع شیر", "روکار"], ["نوع نصب", "روکار"],
+      ["سبک", "مدرن"], ["سوراخ نصب", "تک‌سوراخ"], ["ویژگی", "شیر روشویی برنجی"]
+    ],
+    desc: "شیر روشویی آبشاری با خروجی نورانی LED و نور نشانگر دمای آب؛ بدنهٔ برنجی در رنگ‌های طلایی، مشکی، سفید و نقره‌ای.",
+    supplier: "Xiamen Wenxingshang Technology Co., Ltd.",
+    ship: "ارسال تا درب فروشگاه • دریایی ۷۰–۱۲۰ روز • زمینی ۴۵–۶۰ روز",
+    url: "https://www.alibaba.com/product-detail/subject_1601740524555.html"
+  },
+  117: {
+    cat: "valve", catLabel: "شیرالات",
+    fa: "شیر روشویی رزگلد با نمایشگر دیجیتال — کنترل LED دما",
+    en: "Rose Gold Digital Display Basin Faucet Luxury Bathroom Vanity Sink Mixer Tap Hot and Cold Mixer LED Temperature Control",
+    badge: "رزگلد دیجیتال",
+    price: "از $44.77", unit: "قیمت هر عدد (بسته به رنگ: $44.77 تا $53.60)",
+    tiers: [["سفارش عمده", "$44.77 – $53.60 / عدد"]],
+    moq: "۲ عدد",
+    chips: ["بدنه برنجی", "نمایشگر دیجیتال دما", "میکسر سرد و گرم", "تک‌دسته"],
+    imgs: [
+      "https://s.alicdn.com/@sc04/kf/H296a42edc8054931b97f50aea51da7b1D.jpg_960x960q80.jpg",
+      "https://s.alicdn.com/@sc04/kf/H4dda9042de6042fdad4468005ee8b0aax.jpg_960x960q80.jpg",
+      "https://s.alicdn.com/@sc04/kf/H10360a7c7fb54cd2a7f3b646021e6bc9S.jpg_960x960q80.jpg"
+    ],
+    specs: [
+      ["جنس", "برنج"], ["نوع شیر", "میکسر روشویی"], ["نوع نصب", "روکار"],
+      ["سبک", "معاصر"], ["سوراخ نصب", "تک‌سوراخ"], ["ویژگی", "نمایشگر LED دما، کنترل تک‌دسته"]
+    ],
+    desc: "شیر روشویی لوکس رزگلد با نمایشگر دیجیتال دمای آب و کنترل تک‌دسته؛ بدنهٔ برنجی در ۶ رنگ شامل رزگلد، طلایی و کروم.",
+    supplier: "Xiamen Wenxingshang Technology Co., Ltd.",
+    ship: "ارسال تا درب فروشگاه • دریایی ۷۰–۱۲۰ روز • زمینی ۴۵–۶۰ روز",
+    url: "https://www.alibaba.com/product-detail/subject_1601749103729.html"
+  },
+  118: {
+    cat: "valve", catLabel: "شیرالات",
+    fa: "شیر روشویی توکار برنجی کروم با نمایشگر LED — ویلایی",
+    en: "LED Digital Display Basin Faucet Brass Chrome Concealed Wall Mounted Single Handle Hot Cold Washbasin Faucet for Villa Bathroom",
+    badge: "توکار LED",
+    price: "$98", unit: "قیمت هر عدد",
+    tiers: [[2, "$98"]],
+    moq: "۲ عدد",
+    chips: ["بدنه برنجی", "توکار دیواری", "نمایشگر LED", "تک‌دسته"],
+    imgs: [
+      "https://s.alicdn.com/@sc04/kf/H99f788539a7b43b88e1abf332950cb7eN.jpg_960x960q80.jpg",
+      "https://s.alicdn.com/@sc04/kf/Hd6599b08825b4d73885530e86cee8c9cf.jpg_960x960q80.jpg",
+      "https://s.alicdn.com/@sc04/kf/Hc002bd7488b949aabfb35b662a6c874bQ.jpg_960x960q80.jpg"
+    ],
+    specs: [
+      ["جنس", "برنج"], ["نوع شیر", "روشویی"], ["نوع نصب", "دیواری توکار"],
+      ["سبک", "مدرن و ساده"], ["ویژگی", "شیر روشویی برنجی، نمایشگر LED"]
+    ],
+    desc: "شیر روشویی توکار دیواری با بدنهٔ برنجی و روکش کروم، نمایشگر LED دما و کنترل تک‌دسته؛ مناسب ویلا و سرویس‌های لوکس.",
+    supplier: "Kaiping Jieshi Hardware Technology Co., Ltd.",
+    ship: "ارسال تا درب فروشگاه • دریایی ۷۰–۱۲۰ روز • زمینی ۴۵–۶۰ روز",
+    url: "https://www.alibaba.com/product-detail/subject_1601987511372.html"
+  },
+  119: {
+    cat: "valve", catLabel: "شیرالات",
+    fa: "شیر روشویی حسگری بدون لمس با جاصابونی — برنج جامد",
+    en: "Touchless Induction Sensor Basin Faucet Deck Mounted Bathroom Sink Water Tap with Soap Dispenser",
+    badge: "حسگری بدون لمس",
+    price: "$225", unit: "قیمت هر ست",
+    tiers: [[5, "$225"], [100, "$207"], [300, "$198"]],
+    moq: "۵ ست",
+    chips: ["بدون لمس حسگری", "جاصابونی یکپارچه", "برنج جامد", "شلنگ کششی"],
+    imgs: [
+      "https://s.alicdn.com/@sc04/kf/H88462a064c694f1f85b6b4a699bedf960.jpg_960x960q80.jpg",
+      "https://s.alicdn.com/@sc04/kf/He91c93ffbd5645dea21917db11b2d847U.jpg_960x960q80.jpg",
+      "https://s.alicdn.com/@sc04/kf/Hfeb5efa2a03b4834855abc161feee73ae.jpg_960x960q80.jpg"
+    ],
+    specs: [
+      ["جنس", "برنج جامد"], ["نوع سوراخ", "تک‌سوراخ"], ["نوع نصب", "روکار"],
+      ["سبک", "معاصر"], ["ویژگی", "شلنگ کششی، شیر حسگری"]
+    ],
+    desc: "شیر روشویی حسگری بدون لمس با جاصابونی یکپارچه و شلنگ کششی؛ بدنهٔ برنج جامد مناسب هتل‌ها و اماکن پرتردد.",
+    supplier: "Foshan Coobath Sanitary Ware Co., Ltd.",
+    ship: "ارسال تا درب فروشگاه • دریایی ۷۰–۱۲۰ روز • زمینی ۴۵–۶۰ روز",
+    url: "https://www.alibaba.com/product-detail/subject_1600843307828.html"
+  },
+  113: {
+    cat: "valve", catLabel: "شیرالات",
+    fa: "شطاف شاور توالت پرفشار — تفنگ آب‌پاش و نازل بیدت",
+    en: "Factory Direct Bathroom Attachment Hand Held Muslim Shower Shattaf Pressure-Boosting Flush Spray Gun and Bidet Nozzle Faucet",
+    badge: "شطاف پرفشار",
+    price: "از $1.86", unit: "قیمت هر عدد (بسته به رنگ: $1.86 تا $2.60)",
+    tiers: [["سفارش عمده", "$1.86 – $2.60 / عدد"]],
+    moq: "۶۰ عدد",
+    chips: ["استیل و ABS", "پرفشار", "نصب دیواری", "کنترل مصرف"],
+    imgs: [
+      "https://s.alicdn.com/@sc04/kf/H581eba09fb3d4dc29d950c640b6c8f643.jpg_960x960q80.jpg",
+      "https://s.alicdn.com/@sc04/kf/H6b3ca0f5edbf4036861ef0ef753a7ab28.jpg_960x960q80.jpg",
+      "https://s.alicdn.com/@sc04/kf/H2148399d6fa240e8b83d34686784b1b4c.jpg_960x960q80.jpg"
+    ],
+    specs: [
+      ["جنس", "استیل ضدزنگ و ABS"], ["نوع نصب", "دیواری"], ["نوع", "سردوش دستی"],
+      ["شکل", "گرد"], ["ویژگی", "کنترل مصرف، پرفشار"]
+    ],
+    desc: "شطاف شاور توالت پرفشار با تفنگ آب‌پاش و نازل بیدت؛ بدنهٔ استیل/ABS، نصب دیواری، مناسب منازل، هتل‌ها و پروژه‌های عمده.",
+    supplier: "Yiwu Leto Hardware Co., Ltd.",
+    ship: "ارسال تا درب فروشگاه • دریایی ۷۰–۱۲۰ روز • زمینی ۴۵–۶۰ روز",
+    url: "https://www.alibaba.com/product-detail/subject_1601709939683.html"
+  },
+  120: {
+    cat: "valve", catLabel: "شیرالات",
+    fa: "سیستم دوش توکار سقفی لوکس ترموستاتیک — بارانی، آبشاری و نور LED",
+    en: "Luxurious Rainfall Concealed Shower System Thermostatic for Bathroom Ceiling Waterfall Jet Massage In-wall Embedded Led Light",
+    badge: "توکار سقفی LED",
+    price: "$599", unit: "قیمت هر ست",
+    tiers: [[2, "$599"], [100, "$500"], [500, "$400"]],
+    moq: "۲ ست",
+    chips: ["توکار سقفی", "ترموستاتیک", "جت ماساژ", "نور LED"],
+    imgs: [
+      "https://s.alicdn.com/@sc04/kf/H77bf48159dc0484681159c196bf1a59eh.jpg_960x960q80.jpg",
+      "https://s.alicdn.com/@sc04/kf/H70e34c37433c48d297b849692da9b398z.jpg_960x960q80.jpg",
+      "https://s.alicdn.com/@sc04/kf/Ha917f95e1a244db4ac9650bc040e4358b.jpg_960x960q80.jpg"
+    ],
+    specs: [
+      ["جنس", "برنج"], ["شکل سردوش", "مربع"], ["پرداخت سطح", "برنجی"],
+      ["نوع نصب", "دیواری توکار"], ["ویژگی", "ترموستاتیک، نمایشگر LED، آبشاری، جت ماساژ"], ["گارانتی", "۵ ساله"]
+    ],
+    desc: "سیستم دوش توکار سقفی لوکس با سردوش بارانی، خروجی آبشاری، جت‌های ماساژ و نور LED توکار؛ شیر ترموستاتیک برنجی مناسب ویلا و هتل‌های لوکس.",
+    supplier: "Foshan Coobath Sanitary Ware Co., Ltd.",
+    ship: "ارسال تا درب فروشگاه • دریایی ۷۰–۱۲۰ روز • زمینی ۴۵–۶۰ روز",
+    url: "https://www.alibaba.com/product-detail/subject_1601583986726.html"
+  },
+  121: {
+    cat: "kitchen", catLabel: "آشپزخانه",
+    fa: "هود برقی آشپزخانه COOKAT مدل T — ۷۵ سانتی‌متری با موتور مسی",
+    en: "COOKAT 75cm Electric Range Hood Copper Motor T-Shape Chimney Wall-Mounted Vented Exhaust 21m/min Touch Gesture Control",
+    badge: "موتور مسی لمسی",
+    price: "$53", unit: "قیمت هر عدد",
+    tiers: [[100, "$53"], [200, "$52"]],
+    moq: "۱۰۰ عدد",
+    chips: ["موتور مسی", "کنترل لمسی حرکتی", "مکش ۲۱ مترمکعب", "دیواری"],
+    imgs: [
+      "https://s.alicdn.com/@sc04/kf/Hb48ec41969514d5581ac6cc8612901cbC.png_960x960q80.jpg",
+      "https://s.alicdn.com/@sc04/kf/Hded12674a89849549fb4c2e9f4c9dc22o.png_960x960q80.jpg",
+      "https://s.alicdn.com/@sc04/kf/H5b784c80d6744de0803e6919195688d0V.png_960x960q80.jpg"
+    ],
+    specs: [
+      ["نرخ مکش", "≥ ۲۱ مترمکعب بر دقیقه"], ["نوع خروجی هوا", "اگزوزی"], ["منبع برق", "برقی"],
+      ["فیلتر", "بدون فیلتر"], ["نوع", "دیواری"], ["کاربرد", "خانگی، رستوران، تجاری"]
+    ],
+    desc: "هود برقی آشپزخانه مدل T با موتور مسی، کنترل لمسی حرکتی و مکش ۲۱ مترمکعب بر دقیقه؛ نصب دیواری ۷۵ سانتی‌متری برای منازل و رستوران‌ها.",
+    supplier: "Zhongshan Cookat Kitchen Appliance Co., Ltd.",
+    ship: "ارسال تا درب فروشگاه • دریایی ۷۰–۱۲۰ روز • زمینی ۴۵–۶۰ روز",
+    url: "https://www.alibaba.com/product-detail/subject_1601867652689.html"
+  },
+  122: {
+    cat: "kitchen", catLabel: "آشپزخانه",
+    fa: "هود هوشمند بلوتوثی ۹۰ سانتی‌متری — کنترل صوتی و سنسور حرکتی",
+    en: "Bluetooth Voice Control Smart Range Hood 90cm 1500m3/h Kitchen Chimney with Gesture Sensor Switch",
+    badge: "بلوتوث صوتی",
+    price: "$80", unit: "قیمت هر عدد",
+    tiers: [[100, "$80"], [420, "$75"], [2000, "$60"]],
+    moq: "۱۰۰ عدد",
+    chips: ["کنترل صوتی بلوتوث", "سنسور حرکتی", "فیلتر آلومینیومی", "رتبه انرژی A"],
+    imgs: [
+      "https://s.alicdn.com/@sc04/kf/H3eb6f1641ba64b569f47578324d8feb8W.jpg_960x960q80.jpg",
+      "https://s.alicdn.com/@sc04/kf/H620b05232f8a4293aac46330feb86bd0D.jpg_960x960q80.jpg",
+      "https://s.alicdn.com/@sc04/kf/H44eafe6064e5484fa0f6503f710ed5c4g.jpg_960x960q80.jpg"
+    ],
+    specs: [
+      ["نرخ مکش", "≥ ۲۱ مترمکعب بر دقیقه"], ["نوع خروجی هوا", "اگزوزی"], ["بدنه", "استیل ضدزنگ"],
+      ["فیلتر", "آلومینیومی"], ["رتبه انرژی", "A"], ["کاربرد", "خانگی"]
+    ],
+    desc: "هود هوشمند ۹۰ سانتی‌متری با کنترل صوتی بلوتوثی، سوئیچ سنسور حرکتی، فیلتر آلومینیومی و رتبهٔ انرژی A؛ مکش قوی ۱۵۰۰ مترمکعب بر ساعت.",
+    supplier: "Guangdong Puda Electrical Appliance Co., Ltd.",
+    ship: "ارسال تا درب فروشگاه • دریایی ۷۰–۱۲۰ روز • زمینی ۴۵–۶۰ روز",
+    url: "https://www.alibaba.com/product-detail/subject_1601844180119.html"
+  },
+  124: {
+    cat: "kitchen", catLabel: "آشپزخانه",
+    fa: "هود برقی دیواری با شیشهٔ سکوریت — ۱۱۰ ولت با یدکی رایگان",
+    en: "Customized 110v Electric Wall-Mounted Range Hoods Kitchen Extractor with Tempered Glass Kitchen Chimney Exhaust",
+    badge: "سکوریت ۱۱۰ ولت",
+    price: "$85.50", unit: "قیمت هر عدد",
+    tiers: [[10, "$85.50"], [100, "$76.50"], [275, "$67.50"]],
+    moq: "۱۰ عدد",
+    chips: ["شیشهٔ سکوریت", "مکش ۲۱ مترمکعب", "فیلتر آلومینیومی", "رتبه انرژی A"],
+    imgs: [
+      "https://s.alicdn.com/@sc04/kf/H00f3d7ec670b46a5ab0129dfc2bbfbc8T.jpg_960x960q80.jpg",
+      "https://s.alicdn.com/@sc04/kf/Heb50c902efed4881abcf434112dccb09I.jpg_960x960q80.jpg",
+      "https://s.alicdn.com/@sc04/kf/H2d7d748c39f743cf8bc2ac89994e53801.jpg_960x960q80.jpg"
+    ],
+    specs: [
+      ["نرخ مکش", "۲۱ مترمکعب بر دقیقه"], ["نوع خروجی هوا", "اگزوزی"], ["بدنه", "استیل ضدزنگ"],
+      ["منبع برق", "برقی ۱۱۰ ولت"], ["فیلتر", "آلومینیومی"], ["رتبه انرژی", "A"]
+    ],
+    desc: "هود برقی دیواری با نمای شیشهٔ سکوریت و بدنهٔ استیل؛ مکش ۲۱ مترمکعب بر دقیقه، فیلتر آلومینیومی و قطعات یدکی رایگان.",
+    supplier: "Guangdong Puda Electrical Appliance Co., Ltd.",
+    ship: "ارسال تا درب فروشگاه • دریایی ۷۰–۱۲۰ روز • زمینی ۴۵–۶۰ روز",
+    url: "https://www.alibaba.com/product-detail/subject_1601408020974.html"
+  },
+  126: {
+    cat: "kitchen", catLabel: "آشپزخانه",
+    fa: "هود زیرکابینتی باریک ۶۰ سانتی‌متری — فیلتر کربنی، بدون دودکش",
+    en: "Slim Under Cabinet Chimney Hood 60cm Stainless Steel Touch Control Ductless Range Hood with Carbon Filter",
+    badge: "فیلتر کربنی",
+    price: "$36", unit: "قیمت هر عدد",
+    tiers: [[100, "$36"], [1000, "$34"]],
+    moq: "۱۰۰ عدد",
+    chips: ["بدون دودکش", "فیلتر کربنی", "کنترل لمسی", "بدنه استیل"],
+    imgs: [
+      "https://s.alicdn.com/@sc04/kf/H18bf35f37c634aa6b4195b462ca84f34a.jpg_960x960q80.jpg",
+      "https://s.alicdn.com/@sc04/kf/Hf0eb6f45377f4270920023b5587fdb6fL.jpg_960x960q80.jpg",
+      "https://s.alicdn.com/@sc04/kf/H17915f3ae8c04c9887331cbea20506c7r.jpg_960x960q80.jpg"
+    ],
+    specs: [
+      ["نرخ مکش", "≤ ۱۰ مترمکعب بر دقیقه"], ["نوع خروجی هوا", "بدون دودکش"], ["بدنه", "استیل ضدزنگ"],
+      ["منبع برق", "برقی"], ["فیلتر", "کربنی"], ["نوع", "زیرکابینتی"]
+    ],
+    desc: "هود زیرکابینتی باریک ۶۰ سانتی‌متری با فیلتر کربنی و عملکرد بدون دودکش؛ مناسب آشپزخانه‌های کوچک، کنترل لمسی و گارانتی یک‌ساله.",
+    supplier: "Guangdong Puda Electrical Appliance Co., Ltd.",
+    ship: "ارسال تا درب فروشگاه • دریایی ۷۰–۱۲۰ روز • زمینی ۴۵–۶۰ روز",
+    url: "https://www.alibaba.com/product-detail/subject_1601863382647.html"
+  },
+  123: {
+    cat: "kitchen", catLabel: "آشپزخانه",
+    fa: "هود دیواری هوشمند با پنل شیشه‌ای LED — کنترل صوتی AI",
+    en: "Wall-Mounted Smart Chimney Range Hoods Smart Home Kitchen Extractor LED Vented Glass Panel AI Voice Control Copper Motors",
+    badge: "کنترل صوتی AI",
+    price: "از $65", unit: "قیمت هر عدد (بسته به پیکربندی: $65 تا $75)",
+    tiers: [["سفارش عمده", "$65 – $75 / عدد"]],
+    moq: "۱۰ عدد",
+    chips: ["موتور مسی", "کنترل صوتی AI", "پنل شیشه‌ای LED", "رتبه انرژی A"],
+    imgs: [
+      "https://s.alicdn.com/@sc04/kf/H33114fe2765c4208af0cf23a3b6ef886l.jpg_960x960q80.jpg",
+      "https://s.alicdn.com/@sc04/kf/Hbae70dc72592464b869584c9d8776705n.jpg_960x960q80.jpg",
+      "https://s.alicdn.com/@sc04/kf/H825499d6ad8e4dae91b1905cb32f4bf9g.jpg_960x960q80.jpg"
+    ],
+    specs: [
+      ["نرخ مکش", "≥ ۲۱ مترمکعب بر دقیقه"], ["نوع خروجی هوا", "اگزوزی"], ["بدنه", "شیشهٔ سکوریت"],
+      ["منبع برق", "برقی"], ["فیلتر", "آلومینیومی"], ["رتبه انرژی", "A"]
+    ],
+    desc: "هود دیواری هوشمند با پنل شیشه‌ای LED، کنترل صوتی AI و موتور مسی پرقدرت؛ مکش ۲۱ مترمکعب بر دقیقه با گارانتی یک‌ساله.",
+    supplier: "Guangdong Puda Electrical Appliance Co., Ltd.",
+    ship: "ارسال تا درب فروشگاه • دریایی ۷۰–۱۲۰ روز • زمینی ۴۵–۶۰ روز",
+    url: "https://www.alibaba.com/product-detail/subject_1601276481055.html"
+  },
+  127: {
+    cat: "kitchen", catLabel: "آشپزخانه",
+    fa: "مایکروویو توکار ۶۰ سانتی‌متری ۲۵ لیتری — استیل مشکی با گریل",
+    en: "Durable 60cm Built in Microwave Oven Black Stainless Steel 25L Integrated Kitchen Cooking Appliance",
+    badge: "توکار ۲۵ لیتری",
+    price: "$180", unit: "قیمت هر عدد",
+    tiers: [[1, "$180"], [10, "$135"], [100, "$108"]],
+    moq: "۱ عدد",
+    chips: ["توکار", "گریل و بخارپز", "تایمر دیجیتال", "استیل مشکی"],
+    imgs: [
+      "https://s.alicdn.com/@sc04/kf/Hf72ebde7136e4b34bbe59878d90350ccF.png_960x960q80.jpg",
+      "https://s.alicdn.com/@sc04/kf/He7b8f1502cc44413bfdfdcd458ceddc3T.jpg_960x960q80.jpg",
+      "https://s.alicdn.com/@sc04/kf/H054fd1cf5a884f0f84c7bc4c6592600cj.jpg_960x960q80.jpg"
+    ],
+    specs: [
+      ["توان", "۹۰۰ وات"], ["ظرفیت", "۲۵ لیتر"], ["عملکرد", "گریل، بخارپز، پخت سریع"],
+      ["نوع نصب", "توکار"], ["کنترل", "تایمر دیجیتال"], ["منبع برق", "برقی"]
+    ],
+    desc: "مایکروویو توکار ۶۰ سانتی‌متری با ظرفیت ۲۵ لیتر، توان ۹۰۰ وات و عملکردهای گریل، بخارپز و پخت سریع؛ مناسب بازسازی آشپزخانه‌های مدرن.",
+    supplier: "Guangdong Puda Electrical Appliance Co., Ltd.",
+    ship: "ارسال تا درب فروشگاه • دریایی ۷۰–۱۲۰ روز • زمینی ۴۵–۶۰ روز",
+    url: "https://www.alibaba.com/product-detail/subject_1601984485303.html"
+  },
+  129: {
+    cat: "kitchen", catLabel: "آشپزخانه",
+    fa: "فر برقی توکار ۸۰ لیتری — پخت پیتزا، گریل و تایمر",
+    en: "80L Electric Built-In Oven Mechanical Knob Control Pizza Baking Timer Oven with Grill Kitchen Appliance",
+    badge: "توکار ۸۰ لیتری",
+    price: "$250", unit: "قیمت هر عدد",
+    tiers: [[1, "$250"], [10, "$200"], [300, "$150"]],
+    moq: "۱ عدد",
+    chips: ["ظرفیت ۸۰ لیتر", "پخت پیتزا و گریل", "تایمر", "کنترل پیچ مکانیکی"],
+    imgs: [
+      "https://s.alicdn.com/@sc04/kf/Hb6d8042fe9934c899bbb564cd9dd1c0aO.png_960x960q80.jpg",
+      "https://s.alicdn.com/@sc04/kf/H996f69ed2d28445cb9c48fdad472fd9cH.png_960x960q80.jpg",
+      "https://s.alicdn.com/@sc04/kf/H6d0e3c0b5d5c485dbfc9e545420865bfU.png_960x960q80.jpg"
+    ],
+    specs: [
+      ["ظرفیت", "۸۰ لیتر"], ["منبع برق", "برقی"], ["کنترل", "پیچ مکانیکی"],
+      ["نوع نصب", "توکار"], ["عملکرد", "پخت پیتزا، گریل، تایمر"]
+    ],
+    desc: "فر برقی توکار ۸۰ لیتری با کنترل پیچ مکانیکی، تایمر و عملکرد گریل و پخت پیتزا؛ مناسب آشپزخانه‌های خانگی و حرفه‌ای.",
+    supplier: "Guangdong Puda Electrical Appliance Co., Ltd.",
+    ship: "ارسال تا درب فروشگاه • دریایی ۷۰–۱۲۰ روز • زمینی ۴۵–۶۰ روز",
+    url: "https://www.alibaba.com/product-detail/subject_1602003202528.html"
+  },
+  130: {
+    cat: "kitchen", catLabel: "آشپزخانه",
+    fa: "اجاق گاز صفحه‌ای دو شعله توکار — جرقهٔ الکترونیکی و سطح سکوریت",
+    en: "Built-in LPG & Gas Dual Burner Electronic Ignition Cooktop with Tempered Glass Surface Energy-Saving Class A",
+    badge: "دو شعله سکوریت",
+    price: "$65", unit: "قیمت هر عدد",
+    tiers: [[12, "$65"], [375, "$60"], [820, "$55"]],
+    moq: "۱۲ عدد",
+    chips: ["دو شعله", "جرقهٔ الکترونیکی", "سطح سکوریت", "نصب رومیزی و توکار"],
+    imgs: [
+      "https://s.alicdn.com/@sc04/kf/Hfe6d45b97e25476e8edc07660c403ce6v.jpg_960x960q80.jpg",
+      "https://s.alicdn.com/@sc04/kf/H8f642ff7433c436e94d995cecf3c6264Z.jpg_960x960q80.jpg",
+      "https://s.alicdn.com/@sc04/kf/H9a92b7e4390248aebb3b4df08b4cc09cC.jpg_960x960q80.jpg"
+    ],
+    specs: [
+      ["منبع انرژی", "برق و گاز (LPG/شهری)"], ["تعداد شعله", "دو شعله"], ["سطح", "شیشهٔ سکوریت"],
+      ["اندازه", "۳۰ اینچ"], ["نوع نصب", "رومیزی و توکار"], ["جرقه", "الکترونیکی"]
+    ],
+    desc: "اجاق گاز صفحه‌ای دو شعله با سطح شیشهٔ سکوریت، جرقهٔ الکترونیکی و قابلیت نصب رومیزی/توکار؛ سازگار با LPG و گاز شهری، رتبهٔ انرژی A.",
+    supplier: "Guangdong Puda Electrical Appliance Co., Ltd.",
+    ship: "ارسال تا درب فروشگاه • دریایی ۷۰–۱۲۰ روز • زمینی ۴۵–۶۰ روز",
+    url: "https://www.alibaba.com/product-detail/subject_1601231972183.html"
+  },
+  125: {
+    cat: "kitchen", catLabel: "آشپزخانه",
+    fa: "هود آشپزخانه ۶۰ سانتی‌متری دیواری — مکش ۲۱ مترمکعب",
+    en: "60CM Kitchen Range Hood Extractor Fan Smart Vent Cooker Hood Kitchen Chimney for Household Ventilation",
+    badge: "هوشمند ۶۰ سانتی",
+    price: "$70", unit: "قیمت هر عدد",
+    tiers: [[10, "$70"], [350, "$68"]],
+    moq: "۱۰ عدد",
+    chips: ["مکش ۲۱ مترمکعب", "فیلتر آلومینیومی", "بدنه استیل", "دیواری"],
+    imgs: [
+      "https://s.alicdn.com/@sc04/kf/H25cbfa009efb466fb86fbac4b8d033a5e.jpg_960x960q80.jpg",
+      "https://s.alicdn.com/@sc04/kf/H88ab3e124dfd4058a0c8f83a4c025220e.jpg_960x960q80.jpg",
+      "https://s.alicdn.com/@sc04/kf/H353a1e5055be445b9ba285b5a4b98af7e.jpg_960x960q80.jpg"
+    ],
+    specs: [
+      ["نرخ مکش", "≥ ۲۱ مترمکعب بر دقیقه"], ["نوع خروجی هوا", "اگزوزی"], ["بدنه", "استیل ضدزنگ"],
+      ["منبع برق", "برقی"], ["فیلتر", "آلومینیومی"], ["نوع", "دیواری"]
+    ],
+    desc: "هود آشپزخانه ۶۰ سانتی‌متری دیواری با مکش ۲۱ مترمکعب بر دقیقه، بدنهٔ استیل و فیلتر آلومینیومی؛ مناسب تهویهٔ خانگی.",
+    supplier: "Guangdong Puda Electrical Appliance Co., Ltd.",
+    ship: "ارسال تا درب فروشگاه • دریایی ۷۰–۱۲۰ روز • زمینی ۴۵–۶۰ روز",
+    url: "https://www.alibaba.com/product-detail/subject_1601158185149.html"
+  },
+  128: {
+    cat: "kitchen", catLabel: "آشپزخانه",
+    fa: "فر توکار ۶۰ سانتی‌متری با شیشهٔ دوجداره و تایمر — ۶۰ لیتری",
+    en: "Premium Built-in Oven 60cm with Double Glass Timer Black Baking Oven for Residential Kitchen Apartment",
+    badge: "شیشهٔ دوجداره",
+    price: "$200", unit: "قیمت هر عدد",
+    tiers: [[1, "$200"], [10, "$150"], [300, "$135"]],
+    moq: "۱ عدد",
+    chips: ["شیشهٔ دوجداره", "ظرفیت ۶۰ لیتر", "تایمر", "چراغ داخلی"],
+    imgs: [
+      "https://s.alicdn.com/@sc04/kf/H00f80cf9644e4f549805da53713149f0h.jpg_960x960q80.jpg",
+      "https://s.alicdn.com/@sc04/kf/Hec78e588e99a460db33afdb1810471c1H.jpg_960x960q80.jpg",
+      "https://s.alicdn.com/@sc04/kf/Haa4dc2d020734b83a47affa1cd4a733fG.jpg_960x960q80.jpg"
+    ],
+    specs: [
+      ["منبع برق", "برقی"], ["ظرفیت", "۶۰ لیتر"], ["نوع", "فر کانوکشن"],
+      ["کنترل", "مکانیکی"], ["عملکرد", "پخت، چراغ داخلی، تایمر"]
+    ],
+    desc: "فر توکار ۶۰ سانتی‌متری با در شیشه‌ای دوجداره، تایمر و چراغ داخلی؛ ظرفیت ۶۰ لیتر مناسب آپارتمان‌ها و آشپزخانه‌های مسکونی.",
+    supplier: "Guangdong Puda Electrical Appliance Co., Ltd.",
+    ship: "ارسال تا درب فروشگاه • دریایی ۷۰–۱۲۰ روز • زمینی ۴۵–۶۰ روز",
+    url: "https://www.alibaba.com/product-detail/subject_1601949766019.html"
+  },
+  131: {
+    cat: "kitchen", catLabel: "آشپزخانه",
+    fa: "اجاق توکار ۴ گازی و ۱ برقی با شعله‌های تاشو — سطح شیشه‌ای",
+    en: "Built-In 4 Gas & 1 Electric Glass Hob Stove 4 Flip-Up Burners Electronic Ignition Multifunctional Fast Heating",
+    badge: "۴ گاز و ۱ برقی",
+    price: "$65", unit: "قیمت هر عدد",
+    tiers: [[50, "$65"], [100, "$64"], [200, "$63"], [500, "$62"]],
+    moq: "۵۰ عدد",
+    chips: ["۴ شعله گاز و ۱ برقی", "شعله‌های تاشو", "گرمایش سریع", "سطح شیشه‌ای"],
+    imgs: [
+      "https://s.alicdn.com/@sc04/kf/H4d43d1e007be424e90fb70b6d2d19dcay.png_960x960q80.jpg",
+      "https://s.alicdn.com/@sc04/kf/H73ce278bb916478f8e884f4e74e628029.png_960x960q80.jpg",
+      "https://s.alicdn.com/@sc04/kf/H8e5009d1474249bd968fcb4c835f5b95T.png_960x960q80.jpg"
+    ],
+    specs: [
+      ["منبع انرژی", "برق و گاز"], ["تعداد شعله", "چندشعله (۴ گاز + ۱ برقی)"], ["سطح", "شیشه‌ای"],
+      ["نوع نصب", "توکار"], ["جرقه", "AC"], ["ویژگی", "چندکاره، پربازده، گرمایش سریع"]
+    ],
+    desc: "اجاق توکار ترکیبی با ۴ شعلهٔ گازی تاشو و ۱ صفحهٔ برقی، جرقهٔ الکترونیکی و گرمایش سریع؛ سطح شیشه‌ای مشکی.",
+    supplier: "Zhongshan Cookat Kitchen Appliance Co., Ltd.",
+    ship: "ارسال تا درب فروشگاه • دریایی ۷۰–۱۲۰ روز • زمینی ۴۵–۶۰ روز",
+    url: "https://www.alibaba.com/product-detail/subject_1601879304294.html"
+  },
+  132: {
+    cat: "kitchen", catLabel: "آشپزخانه",
+    fa: "اجاق گاز ۵ شعلهٔ سکوریت مشکی LPG — طراحی توکار",
+    en: "Black Tempered Glass 5-Burner LPG Gas Cooktop Efficient Flame Built-in Design for Home Hotel Outdoor Cooking",
+    badge: "۵ شعله سکوریت",
+    price: "$47", unit: "قیمت هر عدد",
+    tiers: [[1, "$47"], [100, "$45"], [500, "$44"]],
+    moq: "۱ عدد",
+    chips: ["۵ شعله", "سطح سکوریت", "شعلهٔ پربازده", "توکار"],
+    imgs: [
+      "https://s.alicdn.com/@sc04/kf/H724f157704cb4d89a4c70dd0e79c9e36r.png_960x960q80.jpg",
+      "https://s.alicdn.com/@sc04/kf/He181c3753cfe430dab35664310bd7a15G.png_960x960q80.jpg",
+      "https://s.alicdn.com/@sc04/kf/H08db4fce3fe4449f8ad3f8a14d0acbfaM.png_960x960q80.jpg"
+    ],
+    specs: [
+      ["منبع انرژی", "گاز (LPG)"], ["تعداد شعله", "چندشعله (۵)"], ["سطح", "شیشهٔ سکوریت"],
+      ["نوع نصب", "توکار"], ["جرقه", "AC/DC"], ["کاربرد", "خانگی، هتل، فضای باز، تجاری"]
+    ],
+    desc: "اجاق گاز ۵ شعلهٔ LPG با سطح سکوریت مشکی و شعله‌های پربازده؛ طراحی توکار مدرن برای منازل، هتل‌ها و آشپزخانه‌های صنعتی.",
+    supplier: "Zhongshan Cookat Kitchen Appliance Co., Ltd.",
+    ship: "ارسال تا درب فروشگاه • دریایی ۷۰–۱۲۰ روز • زمینی ۴۵–۶۰ روز",
+    url: "https://www.alibaba.com/product-detail/subject_1601893407923.html"
+  },
+  133: {
+    cat: "kitchen", catLabel: "آشپزخانه",
+    fa: "فر توکار دو محفظه‌ای بخارپز و پز — نمایشگر لمسی، ۷۰ لیتری",
+    en: "Built in Double Cavity Steam & Bake Oven Smart Touch Screen Household Multi Function Convection Electric Oven",
+    badge: "دو محفظه بخارپز",
+    price: "$158.80", unit: "قیمت هر عدد",
+    tiers: [[50, "$158.80"], [1000, "$150.86"], [10003, "$143.32"]],
+    moq: "۵۰ عدد",
+    chips: ["دو محفظه", "بخارپز و کانوکشن", "نمایشگر لمسی", "کنترل دما"],
+    imgs: [
+      "https://s.alicdn.com/@sc04/kf/H910102b8d07441498659ebd1ee9626d0e.jpg_960x960q80.jpg",
+      "https://s.alicdn.com/@sc04/kf/H9b315dd896184d76b26d1db80fd8f084C.png_960x960q80.jpg",
+      "https://s.alicdn.com/@sc04/kf/Hb301ccd333784c8bbf6797a2f67e40ed3.png_960x960q80.jpg"
+    ],
+    specs: [
+      ["ظرفیت", "۷۰ لیتر"], ["منبع برق", "برقی"], ["کنترل", "لمسی دیجیتال"],
+      ["نوع نصب", "توکار"], ["عملکرد", "کنترل دما، تایمر"], ["نوع", "فر بخار، کانوکشن، مایکروویو توکار"]
+    ],
+    desc: "فر توکار دو محفظه‌ای با قابلیت بخارپز و پز، نمایشگر لمسی هوشمند و ظرفیت ۷۰ لیتر؛ فر کانوکشن چندکاره مناسب آشپزخانه‌های مدرن با پذیرش OEM.",
+    supplier: "Zhongshan Idea Electric Appliances Co., Ltd.",
+    ship: "ارسال تا درب فروشگاه • دریایی ۷۰–۱۲۰ روز • زمینی ۴۵–۶۰ روز",
+    url: "https://www.alibaba.com/product-detail/subject_1601919079968.html"
+  },
+  134: {
+    cat: "panel", catLabel: "پنل‌های PVC",
+    fa: "ورق PVC طرح مرمر UV سبک — نصب آسان",
+    en: "Lightweight PVC Marble Sheets UV Marble Wall Panel Easy Installation and DIY Home Projects",
+    badge: "UV طرح مرمر",
+    price: "$2.30", unit: "قیمت هر مترمربع",
+    tiers: [[100, "$2.30"], [500, "$2.20"], [1000, "$1.90"]],
+    moq: "۲٬۰۰۰ مترمربع",
+    chips: ["ضدآب و ضد رطوبت", "روکش UV", "نصب آسان", "طرح مرمر"],
+    imgs: [
+      "https://s.alicdn.com/@sc04/kf/H0102babfe1c348768610e7081dd12cc5D.jpg_960x960q80.jpg",
+      "https://s.alicdn.com/@sc04/kf/H7e99a531275d414dbd4afd6971949ccau.jpg_960x960q80.jpg",
+      "https://s.alicdn.com/@sc04/kf/H05b6f185b0054e859ea248393c5c34cdB.jpg_960x960q80.jpg"
+    ],
+    specs: [
+      ["عملکرد", "ضد رطوبت، ضدآب"], ["جنس", "PVC"], ["خاستگاه", "شاندونگ چین"],
+      ["کاربرد", "ساختمان اداری و مسکونی"], ["گارانتی", "بیش از ۵ سال"], ["ترکیب", "۴۵٪ PVC و ۵۲٪ کربنات کلسیم"]
+    ],
+    desc: "ورق‌های سبک PVC طرح مرمر با روکش UV؛ ضدآب و ضد رطوبت با نصب آسان، مناسب دیوارپوش داخلی منازل و دفاتر — جایگزین اقتصادی سنگ مرمر.",
+    supplier: "Shandong Yulin New Decorative Materials Co., Ltd.",
+    ship: "ارسال تا درب فروشگاه • دریایی ۷۰–۱۲۰ روز • زمینی ۴۵–۶۰ روز",
+    url: "https://www.alibaba.com/product-detail/subject_1601153946215.html"
+  },
+  135: {
+    cat: "panel", catLabel: "پنل‌های PVC",
+    fa: "ورق PVC طرح مرمر UV سه‌میل — جایگزین تختهٔ مرمری",
+    en: "UV PVC Marble Sheet Marble Board Wall Panel Alternative 3mm for Wall Decoration",
+    badge: "سه‌میل UV",
+    price: "$2.70", unit: "قیمت هر مترمربع",
+    tiers: [[100, "$2.70"], [500, "$2.65"], [1000, "$2.60"]],
+    moq: "۲٬۰۰۰ مترمربع",
+    chips: ["ضدآب", "روکش UV", "ضخامت ۳ میل", "قابل سفارشی‌سازی"],
+    imgs: [
+      "https://s.alicdn.com/@sc04/kf/H4ccf7baa853f4b11a4b45055facea115G.jpg_960x960q80.jpg",
+      "https://s.alicdn.com/@sc04/kf/He1237234e9b3440fa33c1137cab134e3j.jpg_960x960q80.jpg",
+      "https://s.alicdn.com/@sc04/kf/Hc0ca771203ce48afa427761bb66fa7baz.jpg_960x960q80.jpg"
+    ],
+    specs: [
+      ["عملکرد", "ضد رطوبت، ضدآب"], ["جنس", "PVC"], ["خاستگاه", "شاندونگ چین"],
+      ["کاربرد", "ساختمان اداری و مسکونی"], ["گارانتی", "بیش از ۵ سال"], ["ضخامت", "۳ میلی‌متر"]
+    ],
+    desc: "ورق PVC طرح مرمر با روکش UV و ضخامت ۳ میلی‌متر؛ جایگزین اقتصادی تخته‌های مرمری با قابلیت سفارشی‌سازی ابعاد و طرح.",
+    supplier: "Shandong Yulin New Decorative Materials Co., Ltd.",
+    ship: "ارسال تا درب فروشگاه • دریایی ۷۰–۱۲۰ روز • زمینی ۴۵–۶۰ روز",
+    url: "https://www.alibaba.com/product-detail/subject_1601170536944.html"
+  },
+  136: {
+    cat: "panel", catLabel: "پنل‌های PVC",
+    fa: "پنل PU طرح سنگ قارچی — سنگ مصنوعی دیواری",
+    en: "Brand New PU Stone Panel Wholesale Mushroom Stone Wall Panel PU Wall Panels",
+    badge: "PU طرح سنگ قارچی",
+    price: "$7", unit: "قیمت هر عدد",
+    tiers: [[16, "$7"], [160, "$6.80"], [800, "$6.50"]],
+    moq: "۱۶ عدد",
+    chips: ["PU سنگ مصنوعی", "طرح سنگ قارچی", "وزن سبک", "گارانتی ۵ ساله"],
+    imgs: [
+      "https://s.alicdn.com/@sc04/kf/H623cb046cc2a4594ad4886209e53c018M.jpg_960x960q80.jpg",
+      "https://s.alicdn.com/@sc04/kf/H311d30eadf75467aa0c5aadd3057aeffR.jpg_960x960q80.jpg",
+      "https://s.alicdn.com/@sc04/kf/H5c11cfbbbdff4b989b8e65d8609c62bfX.jpg_960x960q80.jpg"
+    ],
+    specs: [
+      ["فرم سنگ", "اسلب بزرگ"], ["سبک", "مدرن"], ["کاربرد", "آشپزخانه و دیوارپوش"],
+      ["گارانتی", "۵ ساله"], ["خاستگاه", "شاندونگ چین"]
+    ],
+    desc: "پنل سنگ مصنوعی PU با طرح سنگ قارچی؛ سبک، نصب سریع و مناسب دیوارپوش داخلی و خارجی — جایگزین اقتصادی سنگ طبیعی.",
+    supplier: "Shandong Yulin New Decorative Materials Co., Ltd.",
+    ship: "ارسال تا درب فروشگاه • دریایی ۷۰–۱۲۰ روز • زمینی ۴۵–۶۰ روز",
+    url: "https://www.alibaba.com/product-detail/subject_1601097518480.html"
+  },
+  139: {
+    cat: "panel", catLabel: "پنل‌های PVC",
+    fa: "پنل PU سنگی با گواهی CE — روکش سنگ مصنوعی دیواری",
+    en: "Brand New PU Stone Panel With CE Certificate PU Stone Skin PU Stone Wall",
+    badge: "گواهی CE",
+    price: "$7", unit: "قیمت هر عدد",
+    tiers: [[16, "$7"], [160, "$6.80"], [800, "$6.50"]],
+    moq: "۱۶ عدد",
+    chips: ["PU سنگ مصنوعی", "گواهی CE", "وزن سبک", "گارانتی ۵ ساله"],
+    imgs: [
+      "https://s.alicdn.com/@sc04/kf/H27fed85f791342bdbe5b1ebf4c514e1eX.jpg_960x960q80.jpg",
+      "https://s.alicdn.com/@sc04/kf/H4b3856de69bc45158c24e9ae75b1293bo.jpg_960x960q80.jpg",
+      "https://s.alicdn.com/@sc04/kf/H66c0d76fce1946a18d6f627e116d75192.jpg_960x960q80.jpg"
+    ],
+    specs: [
+      ["فرم سنگ", "اسلب بزرگ"], ["سبک", "مدرن"], ["کاربرد", "آشپزخانه و دیوارپوش"],
+      ["گارانتی", "۵ ساله"], ["خاستگاه", "شاندونگ چین"]
+    ],
+    desc: "پنل سنگ مصنوعی PU با گواهی CE؛ روکش دیواری با طرح سنگ طبیعی، سبک و سریع‌النصب برای دیوارهای داخلی و خارجی.",
+    supplier: "Shandong Yulin New Decorative Materials Co., Ltd.",
+    ship: "ارسال تا درب فروشگاه • دریایی ۷۰–۱۲۰ روز • زمینی ۴۵–۶۰ روز",
+    url: "https://www.alibaba.com/product-detail/subject_1601097196228.html"
+  },
+  140: {
+    cat: "hvac", catLabel: "گرمایش و سرمایش",
+    fa: "بویلر برقی سه‌فاز ۴۰۰ ولت گرمایش مرکزی — آبگرم بهداشتی",
+    en: "Home Heating and Domestic Hot Water 400v 3 Phase Electric Boiler for Central Heating",
+    badge: "سه‌فاز ۴۰۰ ولت",
+    price: "$239", unit: "قیمت هر عدد",
+    tiers: [[5, "$239"], [100, "$229"], [1000, "$219"], [3000, "$199"]],
+    moq: "۵ عدد",
+    chips: ["گرمایش مرکزی", "کنترل از راه دور", "IPX4", "المنت آلومینیومی"],
+    imgs: [
+      "https://s.alicdn.com/@sc04/kf/H0ff696718e234565a688d5e1fa40aa39Y.jpg_960x960q80.jpg",
+      "https://s.alicdn.com/@sc04/kf/H95c57077c20640478476810232972921q.jpg_960x960q80.jpg",
+      "https://s.alicdn.com/@sc04/kf/H717c4f2fee1d4491b32c780abdadca5cE.jpg_960x960q80.jpg"
+    ],
+    specs: [
+      ["منبع انرژی", "برقی"], ["نوع نصب", "دیواری"], ["کنترل از راه دور", "دارد"],
+      ["مساحت گرمایش", "۲۰۰ مترمربع"], ["بازهٔ دما", "۲۵ تا ۷۵ درجه"], ["درجهٔ حفاظت", "IPX4"]
+    ],
+    desc: "بویلر برقی سه‌فاز ۴۰۰ ولت برای گرمایش مرکزی و تأمین آبگرم بهداشتی؛ نصب دیواری، کنترل از راه دور و پوشش گرمایشی تا ۲۰۰ مترمربع با گواهی CE.",
+    supplier: "Zhongshan Chongde Electric Co., Ltd.",
+    ship: "ارسال تا درب فروشگاه • دریایی ۷۰–۱۲۰ روز • زمینی ۴۵–۶۰ روز",
+    url: "https://www.alibaba.com/product-detail/subject_1600471730718.html"
+  },
+  138: {
+    cat: "panel", catLabel: "پنل‌های PVC",
+    fa: "ورق UV طرح مرمر با روکش تزئینی — نصب آسان",
+    en: "Yulin Best Selling Quality UV Marble Sheet Alternative UV Coating Decorative Sheet Easy to Install",
+    badge: "UV پرفروش",
+    price: "$2.70", unit: "قیمت هر مترمربع",
+    tiers: [[100, "$2.70"], [500, "$2.65"], [1000, "$2.60"]],
+    moq: "۲٬۰۰۰ مترمربع",
+    chips: ["ضدآب و ضد رطوبت", "روکش UV", "نصب آسان", "طرح مرمر"],
+    imgs: [
+      "https://s.alicdn.com/@sc04/kf/H19361a378edb410197dfa20ba7ced3a4t.jpg_960x960q80.jpg",
+      "https://s.alicdn.com/@sc04/kf/H240d2d6c60f2487c94153e1b3d6fe7c5u.jpg_960x960q80.jpg",
+      "https://s.alicdn.com/@sc04/kf/Hef7b43144fc1423c9c8b6eb1a1538364d.jpg_960x960q80.jpg"
+    ],
+    specs: [
+      ["عملکرد", "ضد رطوبت، ضدآب"], ["جنس", "PVC"], ["خاستگاه", "شاندونگ چین"],
+      ["کاربرد", "ساختمان اداری و مسکونی"], ["گارانتی", "بیش از ۵ سال"], ["روکش", "UV"]
+    ],
+    desc: "ورق تزئینی UV طرح مرمر با روکش براق و نصب آسان؛ جایگزین اقتصادی سنگ مرمر برای دیوارپوش داخلی با قابلیت سفارشی‌سازی.",
+    supplier: "Shandong Yulin New Decorative Materials Co., Ltd.",
+    ship: "ارسال تا درب فروشگاه • دریایی ۷۰–۱۲۰ روز • زمینی ۴۵–۶۰ روز",
+    url: "https://www.alibaba.com/product-detail/subject_1601151493707.html"
+  },
+  137: {
+    cat: "panel", catLabel: "پنل‌های PVC",
+    fa: "کاشی PU سنگ مصنوعی ضدحریق — طرح سنگ قارچی",
+    en: "Fireproof Polyurethane Mushroom Face PU Faux Stone Tile Exterior Wall Panels Artificial Lightweight Brick",
+    badge: "ضدحریق",
+    price: "$7", unit: "قیمت هر عدد",
+    tiers: [[16, "$7"], [160, "$6.80"], [800, "$6.50"]],
+    moq: "۱۶ عدد",
+    chips: ["ضدحریق", "PU سبک‌وزن", "طرح سنگ قارچی", "داخلی و خارجی"],
+    imgs: [
+      "https://s.alicdn.com/@sc04/kf/Hc946bc318c0e4f1bae407c813ab502d4s.jpg_960x960q80.jpg",
+      "https://s.alicdn.com/@sc04/kf/H491f0bd88d3441f39d8a32aaeb779ebb7.jpg_960x960q80.jpg",
+      "https://s.alicdn.com/@sc04/kf/Hda2b564a8a574f72af0e8d6f74ff9072f.jpg_960x960q80.jpg"
+    ],
+    specs: [
+      ["فرم سنگ", "اسلب بزرگ"], ["سبک", "مدرن"], ["کاربرد", "دیوار داخلی و خارجی"],
+      ["گارانتی", "۵ ساله"], ["خدمات پس از فروش", "بازرسی در محل"], ["خاستگاه", "شاندونگ چین"]
+    ],
+    desc: "کاشی سنگ مصنوعی PU با طرح سنگ قارچی و قابلیت ضدحریق؛ سبک‌وزن با نصب آسان برای نمای داخلی و خارجی ساختمان.",
+    supplier: "Shandong Yulin New Decorative Materials Co., Ltd.",
+    ship: "ارسال تا درب فروشگاه • دریایی ۷۰–۱۲۰ روز • زمینی ۴۵–۶۰ روز",
+    url: "https://www.alibaba.com/product-detail/subject_1601137273703.html"
+  },
+  141: {
+    cat: "hvac", catLabel: "گرمایش و سرمایش",
+    fa: "آبگرمکن برقی فوری بدون مخزن ۶۰۰۰ وات — لمسی، IPX4",
+    en: "Whole House CE CB 6000W Tankless Instant Electric Water Heater Touch Control",
+    badge: "فوری ۶۰۰۰ وات",
+    price: "$22.50", unit: "قیمت هر عدد",
+    tiers: [[10, "$22.50"], [1000, "$21.90"], [5000, "$21.40"], [10000, "$19.90"]],
+    moq: "۱۰ عدد",
+    chips: ["بدون مخزن", "کنترل لمسی", "IPX4", "گرمایش سریع"],
+    imgs: [
+      "https://s.alicdn.com/@sc04/kf/H3a6c0bc6a9c646339cf01a8dbe0f24b2y.jpg_960x960q80.jpg",
+      "https://s.alicdn.com/@sc04/kf/Hc4e98a15be6540db9943075d31805800E.jpg_960x960q80.jpg",
+      "https://s.alicdn.com/@sc04/kf/H425ef73a1d064dfdb4906eebcc3b4b2fG.jpg_960x960q80.jpg"
+    ],
+    specs: [
+      ["منبع انرژی", "برقی"], ["توان", "۶۰۰۰ تا ۶۹۹۹ وات"], ["کنترل", "لمسی"],
+      ["ویژگی", "گرمایش سریع، کم‌مصرف"], ["درجهٔ حفاظت", "IPX4"], ["بازهٔ دما", "۲۵ تا ۵۵ درجه"]
+    ],
+    desc: "آبگرمکن برقی فوری بدون مخزن ۶۰۰۰ وات با کنترل لمسی و المنت استیل؛ مناسب حمام و آشپزخانه، گواهی CE/CB و ضدآب IPX4.",
+    supplier: "Zhongshan Chongde Electric Co., Ltd.",
+    ship: "ارسال تا درب فروشگاه • دریایی ۷۰–۱۲۰ روز • زمینی ۴۵–۶۰ روز",
+    url: "https://www.alibaba.com/product-detail/subject_1601384185902.html"
+  },
+  145: {
+    cat: "hvac", catLabel: "گرمایش و سرمایش",
+    fa: "آبگرمکن برقی مخزنی کوچک با مخزن لعابی — ۶ تا ۳۰ لیتر",
+    en: "Small Size Electric Storage Geyser Enamel Tank 6L to 30L Optional Capacity Fast Heating Flexible Installation",
+    badge: "مخزن لعابی",
+    price: "$38", unit: "قیمت هر عدد",
+    tiers: [[10, "$38"], [100, "$35"], [1000, "$33"], [10000, "$29"]],
+    moq: "۱۰ عدد",
+    chips: ["مخزن لعابی", "گرمایش سریع", "نصب دیواری", "رتبه انرژی A"],
+    imgs: [
+      "https://s.alicdn.com/@sc04/kf/H9a6e357378bb4838978a8d78669ab9dcd.jpg_960x960q80.jpg",
+      "https://s.alicdn.com/@sc04/kf/H94d9e84dcd9b4f42909e3df9d06b4c11k.jpg_960x960q80.jpg",
+      "https://s.alicdn.com/@sc04/kf/Heec288adeace4987a4c20a9c8ad0d3caL.png_960x960q80.jpg"
+    ],
+    specs: [
+      ["ظرفیت", "۱۵ لیتر (۶ تا ۳۰ قابل سفارش)"], ["جنس مخزن", "لعابی"], ["توان", "۱۶۰۰ وات"],
+      ["رتبه انرژی", "A"], ["نوع نصب", "دیواری"], ["منبع انرژی", "برقی"]
+    ],
+    desc: "آبگرمکن برقی مخزنی کوچک با مخزن لعابی و گرمایش سریع؛ ظرفیت ۶ تا ۳۰ لیتر، نصب دیواری منعطف و گواهی CE.",
+    supplier: "Zhongshan Chongde Electric Co., Ltd.",
+    ship: "ارسال تا درب فروشگاه • دریایی ۷۰–۱۲۰ روز • زمینی ۴۵–۶۰ روز",
+    url: "https://www.alibaba.com/product-detail/subject_1601819035792.html"
+  },
+  144: {
+    cat: "hvac", catLabel: "گرمایش و سرمایش",
+    fa: "آبگرمکن برقی فوری نقطهٔ مصرف ۲۲۰ ولت — دمای ثابت",
+    en: "Instant Electric Water Heater Point-of-Use 220V IPX4 Wall-Mounted Constant Temperature Fast Heating",
+    badge: "دمای ثابت",
+    price: "$16.80", unit: "قیمت هر عدد",
+    tiers: [[10, "$16.80"], [1000, "$15.80"], [5000, "$15.30"], [10000, "$14.80"]],
+    moq: "۱۰ عدد",
+    chips: ["دمای ثابت", "حفاظت گرمایی", "نصب آسان", "IPX4"],
+    imgs: [
+      "https://s.alicdn.com/@sc04/kf/H2b60f2f8276042ad96e5397a55272e4bQ.png_960x960q80.jpg",
+      "https://s.alicdn.com/@sc04/kf/Hf2bd2a328bf7494780edebc3772631208.png_960x960q80.jpg",
+      "https://s.alicdn.com/@sc04/kf/H8583ad677ba74756ba2c7aec156f4209m.png_960x960q80.jpg"
+    ],
+    specs: [
+      ["منبع انرژی", "برقی"], ["توان", "۱۰۰۰ تا ۵۵۰۰ وات"], ["کنترل", "دستی"],
+      ["ویژگی", "حفاظت از گرمای بیش از حد، کم‌مصرف، گرمایش سریع، دمای ثابت"], ["درجهٔ حفاظت", "IPX4"]
+    ],
+    desc: "آبگرمکن برقی فوری نقطهٔ مصرف ۲۲۰ ولت با کنترل دمای ثابت و حفاظت از گرمای بیش از حد؛ نصب دیواری برای آشپزخانه و حمام.",
+    supplier: "Zhongshan Chongde Electric Co., Ltd.",
+    ship: "ارسال تا درب فروشگاه • دریایی ۷۰–۱۲۰ روز • زمینی ۴۵–۶۰ روز",
+    url: "https://www.alibaba.com/product-detail/subject_1601962349183.html"
+  },
+  146: {
+    cat: "hvac", catLabel: "گرمایش و سرمایش",
+    fa: "آبگرمکن برقی فوری بدون مخزن ۶ تا ۲۱ کیلووات — وای‌فای هوشمند",
+    en: "6KW to 21KW Instant Tankless Electric Water Heater WiFi Smart Wall Mounted Celsius Fahrenheit Switch",
+    badge: "وای‌فای ۲۱ کیلووات",
+    price: "$79.90", unit: "قیمت هر عدد",
+    tiers: [[10, "$79.90"], [1000, "$78.90"], [3000, "$77.50"], [5000, "$75.50"]],
+    moq: "۱۰ عدد",
+    chips: ["وای‌فای هوشمند", "کنترل از راه دور", "دمای ثابت", "IPX4"],
+    imgs: [
+      "https://s.alicdn.com/@sc04/kf/Hc9120e0c12c746009a5dd984797fcf9fr.jpg_960x960q80.jpg",
+      "https://s.alicdn.com/@sc04/kf/H9455ea24c85c4346a18f60e6b8e3c450W.jpg_960x960q80.jpg",
+      "https://s.alicdn.com/@sc04/kf/H41bc9020ef3f479fa44a1c34e05fe752D.jpg_960x960q80.jpg"
+    ],
+    specs: [
+      ["منبع انرژی", "برقی"], ["توان", "≥ ۸۰۰۰ وات (۶ تا ۲۱ کیلووات)"], ["کنترل", "لمسی"],
+      ["ویژگی", "WiFi، هوشمند، حفاظت گرمایی، دمای ثابت، کنترل از راه دور"], ["درجهٔ حفاظت", "IPX4"]
+    ],
+    desc: "آبگرمکن برقی فوری بدون مخزن ۶ تا ۲۱ کیلووات با اتصال وای‌فای، کنترل لمسی و کلید تبدیل سانتی‌گراد/فارنهایت؛ نصب دیواری آسان.",
+    supplier: "Zhongshan Chongde Electric Co., Ltd.",
+    ship: "ارسال تا درب فروشگاه • دریایی ۷۰–۱۲۰ روز • زمینی ۴۵–۶۰ روز",
+    url: "https://www.alibaba.com/product-detail/subject_1601735491606.html"
+  },
+  147: {
+    cat: "hvac", catLabel: "گرمایش و سرمایش",
+    fa: "کولر گازی هوشمند هایسنس — فقط سرمایشی، اینورتر، ۹۰۰۰ تا ۲۴۰۰۰ BTU",
+    en: "Hisense Hot Selling Smart Air Conditioners Cooling Only R410a R454b Split Wall Mounted Inverter",
+    badge: "اینورتر هایسنس",
+    price: "از $129", unit: "قیمت هر دستگاه (بسته به ظرفیت: $129 تا $189)",
+    tiers: [["سفارش عمده", "$129 – $189 / دستگاه"]],
+    moq: "۵ دستگاه",
+    chips: ["فقط سرمایشی", "اینورتر", "رتبه انرژی A", "هوشمند"],
+    imgs: [
+      "https://s.alicdn.com/@sc04/kf/H4f04e11e2e5145c290d62b8ae039b3b7h.png_960x960q80.jpg",
+      "https://s.alicdn.com/@sc04/kf/Hdf490bb83e8441c189c42e26d8a6112ev.jpg_960x960q80.jpg",
+      "https://s.alicdn.com/@sc04/kf/Hf7533b9455dc4e43ae214601e83b72e1n.jpg_960x960q80.jpg"
+    ],
+    specs: [
+      ["سرمایش/گرمایش", "فقط سرمایش"], ["ظرفیت", "۹۰۰۰ تا ۲۴۰۰۰ BTU"], ["نوع", "اسپلیت دیواری"],
+      ["EER", "۲ تا ۴"], ["رتبه انرژی", "A"], ["توان", "۲۲۵۰ وات"]
+    ],
+    desc: "کولر گازی هوشمند هایسنس فقط سرمایشی با کمپرسور اینورتر، رتبهٔ انرژی A و ظرفیت ۹۰۰۰ تا ۲۴۰۰۰ BTU؛ مناسب منازل و دفاتر.",
+    supplier: "Poseidon Intelligent Technology Co., Ltd. Zhuhai",
+    ship: "ارسال تا درب فروشگاه • دریایی ۷۰–۱۲۰ روز • زمینی ۴۵–۶۰ روز",
+    url: "https://www.alibaba.com/product-detail/subject_1601076341935.html"
+  },
+  142: {
+    cat: "hvac", catLabel: "گرمایش و سرمایش",
+    fa: "سیستم آبگرم فوری برقی چندنقطه‌ای ۲۲۰-۲۴۰ ولت — مناسب هتل",
+    en: "Speed Heat Safety 220v 240v More Point Instant Electric Hot Water System for Hotel Commercial Use",
+    badge: "چندنقطه‌ای ایمن",
+    price: "$23.31", unit: "قیمت هر عدد",
+    tiers: [[10, "$23.31"], [1000, "$21.51"], [5000, "$20.61"], [10000, "$17.91"]],
+    moq: "۱۰ عدد",
+    chips: ["چندنقطه‌ای", "کنترل از راه دور", "گرمایش سریع", "IPX4"],
+    imgs: [
+      "https://s.alicdn.com/@sc04/kf/H0b77a02080324b76aef72ce406561849S.jpg_960x960q80.jpg",
+      "https://s.alicdn.com/@sc04/kf/H8e356a1a6caa4c84bfb5ba071b3578c1z.jpg_960x960q80.jpg",
+      "https://s.alicdn.com/@sc04/kf/Hc5bfbe0bfebb43f98eb18b6f0ea80d1bx.jpg_960x960q80.jpg"
+    ],
+    specs: [
+      ["منبع انرژی", "برقی"], ["توان", "۶۰۰۰ تا ۶۹۹۹ وات"], ["کنترل", "لمسی"],
+      ["ویژگی", "کنترل از راه دور، نصب آسان، گرمایش سریع"], ["درجهٔ حفاظت", "IPX4"]
+    ],
+    desc: "سیستم آبگرم فوری برقی چندنقطه‌ای ۲۲۰-۲۴۰ ولت با کنترل لمسی و ریموت؛ مناسب هتل‌ها، مراکز تجاری و منازل با چند مصرف‌کننده.",
+    supplier: "Zhongshan Chongde Electric Co., Ltd.",
+    ship: "ارسال تا درب فروشگاه • دریایی ۷۰–۱۲۰ روز • زمینی ۴۵–۶۰ روز",
+    url: "https://www.alibaba.com/product-detail/subject_1601388783230.html"
+  },
+  143: {
+    cat: "hvac", catLabel: "گرمایش و سرمایش",
+    fa: "آبگرمکن برقی بدون مخزن ۳۵۰۰ وات — المنت آلومینیومی، قابل حمل",
+    en: "Tankless Electric Cast Aluminum Heating 220V 3500W Portable Hot Water Shower for Toilets and Sinks",
+    badge: "قابل حمل ۳۵۰۰ وات",
+    price: "$16.50", unit: "قیمت هر عدد",
+    tiers: [[10, "$16.50"], [1000, "$15.70"], [5000, "$15.40"], [10000, "$14.90"]],
+    moq: "۱۰ عدد",
+    chips: ["بدون مخزن", "المنت آلومینیومی", "دمای ثابت", "IPX4"],
+    imgs: [
+      "https://s.alicdn.com/@sc04/kf/Ha711c0f1e4b344db9a2b15a453fc5d2el.jpg_960x960q80.jpg",
+      "https://s.alicdn.com/@sc04/kf/Hcb8d15165e8948b4817b7cfc0b4df8b5g.jpg_960x960q80.jpg",
+      "https://s.alicdn.com/@sc04/kf/H1bec04ee48c141a4842c7545f1e6bfdfB.jpg_960x960q80.jpg"
+    ],
+    specs: [
+      ["منبع انرژی", "برقی"], ["توان", "۳۵۰۰ تا ۵۵۰۰ وات"], ["کنترل", "لمسی"],
+      ["ویژگی", "حفاظت گرمایی، کم‌مصرف، گرمایش سریع، دمای ثابت"], ["درجهٔ حفاظت", "IPX4"]
+    ],
+    desc: "آبگرمکن برقی بدون مخزن ۳۵۰۰ وات با المنت آلومینیوم ریخته‌گری؛ قابل نصب برای توالت، روشویی و دوش با گرمایش سریع و دمای ثابت.",
+    supplier: "Zhongshan Chongde Electric Co., Ltd.",
+    ship: "ارسال تا درب فروشگاه • دریایی ۷۰–۱۲۰ روز • زمینی ۴۵–۶۰ روز",
+    url: "https://www.alibaba.com/product-detail/subject_1601488864348.html"
+  },
+  148: {
+    cat: "hvac", catLabel: "گرمایش و سرمایش",
+    fa: "کولر گازی اسپلیت اینورتر هایسنس با وای‌فای — ۹۰۰۰ تا ۲۴۰۰۰ BTU",
+    en: "Hisense Inverter Split AC Unit WiFi 9000Btu to 24000Btu Wall Mounted Air Conditioner",
+    badge: "وای‌فای اینورتر",
+    price: "$178", unit: "قیمت هر دستگاه",
+    tiers: [[20, "$178"]],
+    moq: "۲۰ دستگاه",
+    chips: ["اینورتر فرکانس متغیر", "کنترل اپلیکیشن", "فقط سرمایش", "رتبه انرژی A"],
+    imgs: [
+      "https://s.alicdn.com/@sc04/kf/H8dd37b0bc8a74e9d91bd0e04dc393139S.png_960x960q80.jpg",
+      "https://s.alicdn.com/@sc04/kf/Hf7bef2da2c4f418db31efd03aec45628g.jpg_960x960q80.jpg",
+      "https://s.alicdn.com/@sc04/kf/H277e8425b31744758ae79a69bfcb6ec6M.png_960x960q80.jpg"
+    ],
+    specs: [
+      ["سرمایش/گرمایش", "فقط سرمایش"], ["ظرفیت", "۹۰۰۰ تا ۲۴۰۰۰ BTU"], ["نوع", "اسپلیت دیواری"],
+      ["EER", "۲ تا ۴"], ["رتبه انرژی", "A"], ["توان", "۲۲۵۰ وات"]
+    ],
+    desc: "کولر گازی اسپلیت اینورتر هایسنس با کنترل از طریق اپلیکیشن وای‌فای؛ ظرفیت ۹۰۰۰ تا ۲۴۰۰۰ BTU، کمپرسور فرکانس متغیر و رتبهٔ انرژی A.",
+    supplier: "Poseidon Intelligent Technology Co., Ltd. Zhuhai",
+    ship: "ارسال تا درب فروشگاه • دریایی ۷۰–۱۲۰ روز • زمینی ۴۵–۶۰ روز",
+    url: "https://www.alibaba.com/product-detail/subject_1601216781518.html"
+  },
+  149: {
+    cat: "hvac", catLabel: "گرمایش و سرمایش",
+    fa: "کولر گازی خورشیدی گری اینورتر آف‌گرید ۲-۳ اسب — وای‌فای",
+    en: "Gree 2HP 3HP Off Grid Inverter Solar Air Conditioner for Home Office WiFi",
+    badge: "خورشیدی آف‌گرید",
+    price: "از $749", unit: "قیمت هر دستگاه (بسته به ظرفیت: $749 تا $789)",
+    tiers: [["سفارش عمده", "$749 – $789 / دستگاه"]],
+    moq: "۱ دستگاه",
+    chips: ["انرژی خورشیدی", "اینورتر", "سرمایش و گرمایش", "وای‌فای"],
+    imgs: [
+      "https://s.alicdn.com/@sc04/kf/Hc06bc92463f24321b5f81cc04d220336A.jpg_960x960q80.jpg",
+      "https://s.alicdn.com/@sc04/kf/H4c13e0b074284601ac02760cd6927198G.jpg_960x960q80.jpg",
+      "https://s.alicdn.com/@sc04/kf/Ha4d5234f11eb4aca9c849cb1e5e766f97.jpg_960x960q80.jpg"
+    ],
+    specs: [
+      ["خاستگاه", "گوانگ‌دونگ چین"], ["برند", "Gree / Puremind / OEM"], ["کاربرد", "تجاری و اداری"],
+      ["سرمایش/گرمایش", "هر دو"], ["ظرفیت", "۱۸۰۰۰ تا ۲۴۰۰۰ BTU"], ["EER", "≥ ۳.۵"]
+    ],
+    desc: "کولر گازی خورشیدی گری با کمپرسور اینورتر پربازده و تغذیهٔ هیبریدی AC/DC؛ سرمایش و گرمایش با ظرفیت ۱۸۰۰۰ تا ۲۴۰۰۰ BTU و کنترل وای‌فای.",
+    supplier: "Poseidon Intelligent Technology Co., Ltd. Zhuhai",
+    ship: "ارسال تا درب فروشگاه • دریایی ۷۰–۱۲۰ روز • زمینی ۴۵–۶۰ روز",
+    url: "https://www.alibaba.com/product-detail/subject_1601445428367.html"
+  },
+  151: {
+    cat: "hvac", catLabel: "گرمایش و سرمایش",
+    fa: "پنکهٔ برجی هوشمند بدون تیغه — چرخش ۱۲۰ درجه با ریموت",
+    en: "120 Oscillation Rotating Tower Fan Intelligent Remote Control Bladeless Tower Fan with Air Cooler",
+    badge: "برجی بدون تیغه",
+    price: "$7.79", unit: "قیمت هر عدد",
+    tiers: [[20, "$7.79"], [300, "$7.64"], [1000, "$7.50"], [5000, "$7.42"]],
+    moq: "۲۰ عدد",
+    chips: ["بدون تیغه", "کنترل از راه دور", "۳۰-۳۴ دسی‌بل", "USB و باتری"],
+    imgs: [
+      "https://s.alicdn.com/@sc04/kf/Hc2b1073c88ff4948b67007d00d2969e1R.jpg_960x960q80.jpg",
+      "https://s.alicdn.com/@sc04/kf/H59e4427f4ebe4e79ace4457ddfe44913c.jpg_960x960q80.jpg",
+      "https://s.alicdn.com/@sc04/kf/Hc8e6b68d130d4d3f8cfc178a956df9398.jpg_960x960q80.jpg"
+    ],
+    specs: [
+      ["منبع انرژی", "باتری، USB، برقی"], ["نوع", "فن خنک‌کننده"], ["کنترل", "از راه دور"],
+      ["توان", "۴۵ وات"], ["کاربرد", "خانگی"], ["نویز", "۳۰ تا ۳۴ دسی‌بل"]
+    ],
+    desc: "پنکهٔ برجی هوشمند بدون تیغه با چرخش ۱۲۰ درجه و کنترل از راه دور؛ بسیار کم‌صدا، مناسب اتاق خواب و دفتر با تغذیهٔ باتری/USB.",
+    supplier: "Shenzhen City Gaowangfei Technology Company Limited",
+    ship: "ارسال تا درب فروشگاه • دریایی ۷۰–۱۲۰ روز • زمینی ۴۵–۶۰ روز",
+    url: "https://www.alibaba.com/product-detail/subject_1601364027914.html"
+  },
+  153: {
+    cat: "hvac", catLabel: "گرمایش و سرمایش",
+    fa: "فن گردش هوای قابل تنظیم با پایه — USB، تایمر ۸ ساعته",
+    en: "Floor Fan Air Circulation Pedestal Fan Adjustable Table Tower USB 8h Timing Portable with Remote",
+    badge: "USB تایمردار",
+    price: "$11.47", unit: "قیمت هر عدد",
+    tiers: [[10, "$11.47"], [500, "$11.17"], [1000, "$10.99"]],
+    moq: "۱۰ عدد",
+    chips: ["تایمر ۸ ساعته", "کنترل دیجیتال", "USB و باتری", "قابل حمل"],
+    imgs: [
+      "https://s.alicdn.com/@sc04/kf/H0beb401095574f819bdbf34f99fa3680X.jpg_960x960q80.jpg",
+      "https://s.alicdn.com/@sc04/kf/H769d8660a2f4492088a425febbdc66bea.jpg_960x960q80.jpg",
+      "https://s.alicdn.com/@sc04/kf/H2ecf27e36fd24deab131a84ee421a245y.jpg_960x960q80.jpg"
+    ],
+    specs: [
+      ["منبع انرژی", "باتری، USB"], ["کنترل", "دیجیتال"], ["توان", "۶۰ وات"],
+      ["کاربرد", "هتل و منزل"], ["تایمر", "۸ ساعته"], ["خاستگاه", "گوانگ‌دونگ چین"]
+    ],
+    desc: "فن گردش هوای قابل تنظیم (رومیزی/ایستاده/برجی) با تغذیهٔ USB و باتری، تایمر ۸ ساعته و ریموت کنترل؛ قابل حمل و کم‌مصرف.",
+    supplier: "Shenzhen City Gaowangfei Technology Company Limited",
+    ship: "ارسال تا درب فروشگاه • دریایی ۷۰–۱۲۰ روز • زمینی ۴۵–۶۰ روز",
+    url: "https://www.alibaba.com/product-detail/subject_1601374352343.html"
+  },
+  152: {
+    cat: "hvac", catLabel: "گرمایش و سرمایش",
+    fa: "پنکهٔ مه‌پاش ۱۶ اینچی ایستاده — مرطوب‌کننده با ریموت",
+    en: "16 Inch Cooling Mist Fan Domestic Standing Humidifier Misting Fan Water Spray with Remote Control",
+    badge: "مه‌پاش ۳.۲ لیتری",
+    price: "$31", unit: "قیمت هر عدد",
+    tiers: [[10, "$31"], [1000, "$28"], [5000, "$26"], [10000, "$24"]],
+    moq: "۱۰ عدد",
+    chips: ["مه‌پاش", "مخزن ۳.۲ لیتری", "ارتفاع قابل تنظیم", "۳ سرعته"],
+    imgs: [
+      "https://s.alicdn.com/@sc04/kf/H12fa5668ba584d9e807750391ec5df6eV.jpg_960x960q80.jpg",
+      "https://s.alicdn.com/@sc04/kf/H55a0eded645347ed8e9697cc7d54593fC.jpg_960x960q80.jpg",
+      "https://s.alicdn.com/@sc04/kf/Hd5d2d3519fda4577a19ec3c6ccc3de2cH.jpg_960x960q80.jpg"
+    ],
+    specs: [
+      ["منبع انرژی", "باتری، USB، برقی"], ["نوع", "فن مه‌پاش"], ["کنترل", "دیجیتال / ریموت"],
+      ["توان", "۷۵ وات"], ["کاربرد", "هتل، فضای باز، خانگی"], ["مخزن آب", "۳.۲ لیتر"]
+    ],
+    desc: "پنکهٔ مه‌پاش ۱۶ اینچی ایستاده با مخزن ۳.۲ لیتری، سه سرعت و ارتفاع قابل تنظیم؛ خنک‌کننده و مرطوب‌کننده با ریموت کنترل.",
+    supplier: "Shenzhen City Gaowangfei Technology Company Limited",
+    ship: "ارسال تا درب فروشگاه • دریایی ۷۰–۱۲۰ روز • زمینی ۴۵–۶۰ روز",
+    url: "https://www.alibaba.com/product-detail/subject_1601142660347.html"
+  },
+  155: {
+    cat: "hvac", catLabel: "گرمایش و سرمایش",
+    fa: "فن-کولر دومنظورهٔ قابل حمل — بدون تیغه با ریموت",
+    en: "2025 New Portable Dual-purpose Air Conditioning Fan Vertical Air Cooler Remote Control Indoor Bladeless Fan",
+    badge: "دومنظوره بدون تیغه",
+    price: "$14.99", unit: "قیمت هر عدد",
+    tiers: [[1, "$14.99"], [100, "$13.99"], [1000, "$12.85"], [5000, "$11.99"]],
+    moq: "۱ عدد",
+    chips: ["بدون تیغه", "کنترل از راه دور", "رتبه انرژی A+++", "حفاظت گرمایی"],
+    imgs: [
+      "https://s.alicdn.com/@sc04/kf/H859f4ac1c88d4054aef7b0597f987a390.jpg_960x960q80.jpg",
+      "https://s.alicdn.com/@sc04/kf/Hc66502cd752c48a8bd50a5813332ba32l.jpg_960x960q80.jpg",
+      "https://s.alicdn.com/@sc04/kf/Hc1268db934ae4797aca3410d7a2d79bb2.jpg_960x960q80.jpg"
+    ],
+    specs: [
+      ["نوع نصب", "رومیزی"], ["کاربرد", "خانگی"], ["عملکرد", "دومنظوره (خنک‌کننده/بخاری فنی)"],
+      ["المنت", "PTC"], ["ویژگی", "کنترل از راه دور، حفاظت گرمایی"], ["رتبه انرژی", "A+++"]
+    ],
+    desc: "فن-کولر دومنظورهٔ قابل حمل ۲۰۲۵ با طراحی بدون تیغه و کنترل از راه دور؛ رتبهٔ انرژی A+++ و حفاظت گرمایی برای استفادهٔ داخلی.",
+    supplier: "Shenzhen City Gaowangfei Technology Company Limited",
+    ship: "ارسال تا درب فروشگاه • دریایی ۷۰–۱۲۰ روز • زمینی ۴۵–۶۰ روز",
+    url: "https://www.alibaba.com/product-detail/subject_1601453916289.html"
+  },
+  150: {
+    cat: "hvac", catLabel: "گرمایش و سرمایش",
+    fa: "کولر گازی اسپلیت اینورتر TCL — سرمایش و گرمایش ۹۰۰۰ تا ۲۴۰۰۰",
+    en: "TCL Inverter Split AC Series 9000 12000 18000 24000 BTU Quiet Cooling and Heating",
+    badge: "اینورتر TCL",
+    price: "$219", unit: "قیمت هر دستگاه",
+    tiers: [[2, "$219"]],
+    moq: "۲ دستگاه",
+    chips: ["اینورتر", "سرمایش و گرمایش", "کنترل اپلیکیشن", "رتبه انرژی A"],
+    imgs: [
+      "https://s.alicdn.com/@sc04/kf/H930604542c2341de9a3384c496f31585p.jpg_960x960q80.jpg",
+      "https://s.alicdn.com/@sc04/kf/H6f93c3f40e694784ac88dbab14254726Z.jpg_960x960q80.jpg",
+      "https://s.alicdn.com/@sc04/kf/H74896469d1fc4014ba70a307319f3d88k.jpg_960x960q80.jpg"
+    ],
+    specs: [
+      ["ظرفیت", "۹۰۰۰ تا ۲۴۰۰۰ BTU/h"], ["نوع", "اسپلیت دیواری"], ["رتبه انرژی", "A"],
+      ["منبع انرژی", "برقی"], ["کنترل اپلیکیشن", "دارد"], ["سرمایش/گرمایش", "هر دو"]
+    ],
+    desc: "کولر گازی اسپلیت اینورتر TCL با سرمایش و گرمایش کم‌صدا، ظرفیت ۹۰۰۰ تا ۲۴۰۰۰ BTU و کنترل از طریق اپلیکیشن؛ مناسب منزل و دفتر.",
+    supplier: "Poseidon Intelligent Technology Co., Ltd. Zhuhai",
+    ship: "ارسال تا درب فروشگاه • دریایی ۷۰–۱۲۰ روز • زمینی ۴۵–۶۰ روز",
+    url: "https://www.alibaba.com/product-detail/subject_1601641379288.html"
+  },
+  156: {
+    cat: "hvac", catLabel: "گرمایش و سرمایش",
+    fa: "فن-بخاری برجی بدون تیغه ۲۰۰۰ وات گرم و سرد — ترموستات ۵-۳۵ درجه",
+    en: "2000W Bladeless Hot and Cold Tower Fan Heater PTC Thermostat App Remote 1-9H Timer LED Light",
+    badge: "گرم و سرد ۲۰۰۰ وات",
+    price: "$56", unit: "قیمت هر عدد",
+    tiers: [[2, "$56"]],
+    moq: "۲ عدد",
+    chips: ["بدون تیغه", "PTC گرمایشی", "ترموستات ۵-۳۵ درجه", "تایمر ۱-۹ ساعته"],
+    imgs: [
+      "https://s.alicdn.com/@sc04/kf/H8e2b862328774026829a59c878dd26fcX.png_960x960q80.jpg",
+      "https://s.alicdn.com/@sc04/kf/H9d6839a8448e4c28b180b1af95837f64I.png_960x960q80.jpg",
+      "https://s.alicdn.com/@sc04/kf/H417e720cb27c4d1a9b567ebd8038c108c.png_960x960q80.jpg"
+    ],
+    specs: [
+      ["منبع انرژی", "برقی"], ["نوع", "فن برجی/ایستاده"], ["کاربرد", "تجاری، گاراژ، هتل، خانگی"],
+      ["کنترل اپلیکیشن", "دارد"], ["المنت", "PTC"], ["برند", "OEM/ODM"]
+    ],
+    desc: "فن-بخاری برجی بدون تیغه ۲۰۰۰ وات با قابلیت گرم و سرد، ترموستات ۵ تا ۳۵ درجه، تایمر ۱-۹ ساعته، نمایشگر LED و کنترل اپلیکیشن.",
+    supplier: "Hangzhou Crossbow Brand Electric Appliance Co., Ltd.",
+    ship: "ارسال تا درب فروشگاه • دریایی ۷۰–۱۲۰ روز • زمینی ۴۵–۶۰ روز",
+    url: "https://www.alibaba.com/product-detail/subject_1602009824800.html"
+  },
+  157: {
+    cat: "hvac", catLabel: "گرمایش و سرمایش",
+    fa: "فن-بخاری-تصفیه‌کنندهٔ سه‌کارهٔ بدون تیغه — ۲۰۰۰ وات گرمایش",
+    en: "Bladeless Tower Fan Heater Air Purifier 3 in 1 Touch Control 2000W Heating 35W Cooling",
+    badge: "سه‌کاره با تصفیهٔ هوا",
+    price: "$64.75", unit: "قیمت هر عدد",
+    tiers: [[500, "$64.75"], [5000, "$61.86"], [50000, "$48.60"]],
+    moq: "۵۰۰ عدد",
+    chips: ["سه‌کاره", "بدون تیغه", "کنترل لمسی", "تصفیهٔ هوا"],
+    imgs: [
+      "https://s.alicdn.com/@sc04/kf/H434c50f68d284c8b83899eff67bfc3edw.jpg_960x960q80.jpg",
+      "https://s.alicdn.com/@sc04/kf/H166dbbdc58e34476a95b974adbeb8a710.jpg_960x960q80.jpg",
+      "https://s.alicdn.com/@sc04/kf/H5f85f5f2b32b4dd6b0dbae28d5085ae9X.jpg_960x960q80.jpg"
+    ],
+    specs: [
+      ["کنترل", "لمسی"], ["کاربرد", "هتل، گاراژ، RV، تجاری، خانگی"], ["تیغه", "بدون تیغه"],
+      ["گرمایش", "۲۰۰۰ وات"], ["سرمایش", "۳۵ وات"]
+    ],
+    desc: "دستگاه سه‌کارهٔ بدون تیغه: فن برجی، بخاری ۲۰۰۰ وات PTC و تصفیه‌کنندهٔ هوا با کنترل لمسی؛ مناسب هتل‌ها و منازل.",
+    supplier: "Xiamen Beiruikang Technology Co., Ltd.",
+    ship: "ارسال تا درب فروشگاه • دریایی ۷۰–۱۲۰ روز • زمینی ۴۵–۶۰ روز",
+    url: "https://www.alibaba.com/product-detail/subject_1601974101794.html"
+  },
+  158: {
+    cat: "hvac", catLabel: "گرمایش و سرمایش",
+    fa: "بخاری برقی قابل حمل ۱۰۰۰/۲۰۰۰ وات — فن‌بخاری خانگی",
+    en: "1000W/2000W Home Heater Portable Electric Handy Fan Heater",
+    badge: "قابل حمل ۲۰۰۰ وات",
+    price: "$5.50", unit: "قیمت هر عدد",
+    tiers: [[1000, "$5.50"], [3000, "$5.20"], [10000, "$5"]],
+    moq: "۱٬۰۰۰ عدد",
+    chips: ["قابل حمل", "حفاظت گرمایی", "حفاظت واژگونی", "المنت سیمی"],
+    imgs: [
+      "https://s.alicdn.com/@sc04/kf/H53b38aa813744328825a8041e9f799b4X.png_960x960q80.jpg",
+      "https://s.alicdn.com/@sc04/kf/H8108854e05f849c1937fdc74eb5c0659k.png_960x960q80.jpg",
+      "https://s.alicdn.com/@sc04/kf/H7aedd8ad869b4f309feb8f5126a6a0ffy.png_960x960q80.jpg"
+    ],
+    specs: [
+      ["برند", "OEM"], ["نوع نصب", "رومیزی، ایستاده، قابل حمل"], ["کاربرد", "هتل، تجاری، خانگی"],
+      ["عملکرد", "بوگیری، حفاظت گرمایی، حفاظت از واژگونی"], ["المنت", "سیم گرمایشی"], ["خاستگاه", "ژجیانگ چین"]
+    ],
+    desc: "بخاری برقی قابل حمل ۱۰۰۰/۲۰۰۰ وات با حفاظت گرمایی و حفاظت از واژگونی؛ فن‌بخاری جمع‌وجور مناسب هتل‌ها، دفاتر و منازل.",
+    supplier: "Ningbo Yuanming Electrical Appliance Co., Ltd.",
+    ship: "ارسال تا درب فروشگاه • دریایی ۷۰–۱۲۰ روز • زمینی ۴۵–۶۰ روز",
+    url: "https://www.alibaba.com/product-detail/subject_60787185893.html"
+  },
+  159: {
+    cat: "hvac", catLabel: "گرمایش و سرمایش",
+    fa: "بخاری برجی PTC مادون‌قرمز ۲۰۰۰ وات — کنترل دیجیتال با نورپردازی",
+    en: "High Power 2000W PTC Infrared Electric Tower Heater Digital Control Lighting Function",
+    badge: "PTC مادون‌قرمز",
+    price: "$13", unit: "قیمت هر عدد",
+    tiers: [[1000, "$13"]],
+    moq: "۱٬۰۰۰ عدد",
+    chips: ["PTC مادون‌قرمز", "کنترل دیجیتال", "عملکرد روشنایی", "ایستاده"],
+    imgs: [
+      "https://s.alicdn.com/@sc04/kf/H3bdb610f8850444a9fd159ecd5aaef2dy.jpg_960x960q80.jpg",
+      "https://s.alicdn.com/@sc04/kf/H47fc0df4c0124091b2f91c97fd770160m.jpg_960x960q80.jpg",
+      "https://s.alicdn.com/@sc04/kf/H3c2d2dcd0b9144eca6aa15116211aa97w.jpg_960x960q80.jpg"
+    ],
+    specs: [
+      ["نوع نصب", "ایستاده"], ["کاربرد", "تجاری، گاراژ، باغ، هتل، خانگی"], ["نوع بخاری", "PTC مادون‌قرمز"],
+      ["المنت", "PTC"], ["عملکرد ویژه", "روشنایی"]
+    ],
+    desc: "بخاری برجی پرقدرت ۲۰۰۰ وات PTC مادون‌قرمز با کنترل دیجیتال دما و عملکرد نورپردازی؛ مناسب فضاهای تجاری و خانگی.",
+    supplier: "Cixi Rongzhi Electric Appliance Co., Ltd.",
+    ship: "ارسال تا درب فروشگاه • دریایی ۷۰–۱۲۰ روز • زمینی ۴۵–۶۰ روز",
+    url: "https://www.alibaba.com/product-detail/subject_1601709223898.html"
+  },
+  160: {
+    cat: "hvac", catLabel: "گرمایش و سرمایش",
+    fa: "بخاری سرامیکی PTC ۱۵۰۰ وات خانگی — مدل PTC-906",
+    en: "PTC Ceramic Heater 1500W PTC-906 Household Fan Heater",
+    badge: "سرامیکی ۱۵۰۰ وات",
+    price: "$7.70", unit: "قیمت هر عدد",
+    tiers: [[1000, "$7.70"]],
+    moq: "۱٬۰۰۰ عدد",
+    chips: ["المنت سرامیکی", "ترموستات قابل تنظیم", "حفاظت گرمایی", "حفاظت واژگونی"],
+    imgs: [
+      "https://s.alicdn.com/@sc04/kf/H0458c76dfe8a455aadb8e3dc935d8bb1q.jpg_960x960q80.jpg",
+      "https://s.alicdn.com/@sc04/kf/H0e5e42861ac84efd8d4f871d401da989v.jpg_960x960q80.jpg",
+      "https://s.alicdn.com/@sc04/kf/Hf748b692bc9e499a8e996c2d02fcf6b0a.jpg_960x960q80.jpg"
+    ],
+    specs: [
+      ["نوع نصب", "ایستاده"], ["کاربرد", "خانگی"], ["نوع بخاری", "PTC"],
+      ["المنت", "سرامیکی"], ["کنترل", "دستی با ترموستات"], ["گارانتی", "۱ ساله"]
+    ],
+    desc: "بخاری فن‌دار سرامیکی PTC مدل PTC-906 با توان ۱۵۰۰ وات، ترموستات قابل تنظیم، حفاظت گرمایی و حفاظت از واژگونی؛ مناسب منازل.",
+    supplier: "Cixi Langwen Electric Appliance Co., Ltd.",
+    ship: "ارسال تا درب فروشگاه • دریایی ۷۰–۱۲۰ روز • زمینی ۴۵–۶۰ روز",
+    url: "https://www.alibaba.com/product-detail/subject_1601345033541.html"
+  },
+  161: {
+    cat: "hvac", catLabel: "گرمایش و سرمایش",
+    fa: "بخاری سرامیکی PTC دیواری ۲۰۰۰ وات — نقره‌ای با ریموت",
+    en: "PTC Ceramic Heater 2000W PTC-61 Wall Mounted Silvery with Remote Control",
+    badge: "دیواری با ریموت",
+    price: "$10.50", unit: "قیمت هر عدد",
+    tiers: [[1000, "$10.50"]],
+    moq: "۱٬۰۰۰ عدد",
+    chips: ["نصب دیواری", "کنترل از راه دور", "ترموستات قابل تنظیm", "حفاظت گرمایی"],
+    imgs: [
+      "https://s.alicdn.com/@sc04/kf/Hb68e90f20ea049d3bdd35fa1c7981d110.jpg_960x960q80.jpg",
+      "https://s.alicdn.com/@sc04/kf/He5f6927c13c341a7b44dc2116eb89b1a4.jpg_960x960q80.jpg",
+      "https://s.alicdn.com/@sc04/kf/Hf98ccdf7b2a549cc849a72cdd6145b030.jpg_960x960q80.jpg"
+    ],
+    specs: [
+      ["نوع نصب", "دیواری"], ["کاربرد", "خانگی"], ["نوع بخاری", "PTC"],
+      ["المنت", "سرامیکی"], ["کنترل", "ریموت"], ["مساحت گرمایش", "۹ تا ۱۸ مترمربع"]
+    ],
+    desc: "بخاری سرامیکی PTC دیواری ۲۰۰۰ وات مدل PTC-61 با ریموت کنترل، ترموستات قابل تنظیم و حفاظت‌های گرمایی و واژگونی.",
+    supplier: "Cixi Langwen Electric Appliance Co., Ltd.",
+    ship: "ارسال تا درب فروشگاه • دریایی ۷۰–۱۲۰ روز • زمینی ۴۵–۶۰ روز",
+    url: "https://www.alibaba.com/product-detail/subject_1601393242470.html"
+  },
+  154: {
+    cat: "hvac", catLabel: "گرمایش و سرمایش",
+    fa: "کولر آبی قابل حمل ۴ لیتری بدون تیغه — ریموت‌دار",
+    en: "Portable 4L Refrigeration Small Air Cooler Fan Remote Control Vertical Leafless Cooling Fan",
+    badge: "قابل حمل ۴ لیتری",
+    price: "$26.50", unit: "قیمت هر عدد",
+    tiers: [[2, "$26.50"], [500, "$25.50"], [1000, "$24.50"], [5000, "$23.50"]],
+    moq: "۲ عدد",
+    chips: ["بدون تیغه", "کنترل از راه دور", "کم‌مصرف", "مخزن ۴ لیتری"],
+    imgs: [
+      "https://s.alicdn.com/@sc04/kf/H25173214cda444959db626c8363c135c3.jpg_960x960q80.jpg",
+      "https://s.alicdn.com/@sc04/kf/H2d5116d472e8444aa73e415f57234839a.png_960x960q80.jpg",
+      "https://s.alicdn.com/@sc04/kf/H3f227d45cee24cefbc7da3e7afc4009dS.jpg_960x960q80.jpg"
+    ],
+    specs: [
+      ["نوع", "برجی"], ["ویژگی", "کم‌مصرف، دوستدار محیط زیست، بدون تیغه"], ["منبع انرژی", "برقی"],
+      ["کنترل", "از راه دور"], ["توان", "۷۰ وات"], ["خاستگاه", "گوانگ‌دونگ چین"]
+    ],
+    desc: "کولر آبی قابل حمل ۴ لیتری با طراحی بدون تیغه و ریموت کنترل؛ خنک‌کنندهٔ کم‌مصرف با گواهی CE مناسب اتاق خواب و دفتر.",
+    supplier: "Shenzhen City Gaowangfei Technology Company Limited",
+    ship: "ارسال تا درب فروشگاه • دریایی ۷۰–۱۲۰ روز • زمینی ۴۵–۶۰ روز",
+    url: "https://www.alibaba.com/product-detail/subject_1601384083130.html"
+  },
+  162: {
+    cat: "hvac", catLabel: "گرمایش و سرمایش",
+    fa: "کولر گازی اسپلیت هوشمند دواینورتر — سرمایش و گرمایش با وای‌فای",
+    en: "Smart Dual Inverter Split AC 9000-36000 BTU Cooling Heating WiFi",
+    badge: "دواینورتر هوشمند",
+    price: "$188", unit: "قیمت هر دستگاه",
+    tiers: [[100, "$188"], [1000, "$178"], [2000, "$168"]],
+    moq: "۱۰۰ دستگاه",
+    chips: ["دواینورتر", "سرمایش و گرمایش", "وای‌فای", "مبرد R410A/R32"],
+    imgs: [
+      "https://s.alicdn.com/@sc04/kf/H1ceecdb45d554d6ca85857d0636fc251U.png_960x960q80.jpg",
+      "https://s.alicdn.com/@sc04/kf/Hb99d788473b54569bd6ea6d2148baf837.jpg_960x960q80.jpg",
+      "https://s.alicdn.com/@sc04/kf/H61f6bde9197c4479b8424fee62dc7255N.png_960x960q80.jpg"
+    ],
+    specs: [
+      ["ظرفیت", "۹۰۰۰ تا ۲۴۰۰۰ BTU"], ["مبرد", "R410A / R32"], ["ریموت", "دارد"],
+      ["منبع انرژی", "برقی"], ["تایمر", "دارد"], ["خاستگاه", "گوانگ‌دونگ چین"]
+    ],
+    desc: "کولر گازی اسپلیت هوشمند با کمپرسور دواینورتر، سرمایش و گرمایش، کنترل وای‌فای و تایمر؛ ظرفیت ۹۰۰۰ تا ۳۶۰۰۰ BTU.",
+    supplier: "Zhengzhou Top Refrigeration Equipment Co., Ltd.",
+    ship: "ارسال تا درب فروشگاه • دریایی ۷۰–۱۲۰ روز • زمینی ۴۵–۶۰ روز",
+    url: "https://www.alibaba.com/product-detail/subject_1601918954995.html"
+  },
+  164: {
+    cat: "stone", catLabel: "صنعت سنگ و بتن",
+    fa: "دستگاه حکاکی ضربه‌ای سنگ قبر — حکاکی پرتره روی گرانیت",
+    en: "High Quality Tombstone Engraving Machine Granite Impact Engraver for Portrait",
+    badge: "حکاکی گرانیت",
+    price: "از $4,600", unit: "قیمت هر دستگاه (بسته به مدل: $4,600 تا $5,600)",
+    tiers: [["سفارش عمده", "$4,600 – $5,600 / دستگاه"]],
+    moq: "۱ دستگاه",
+    chips: ["حکاکی ضربه‌ای", "پرترهٔ سنگ قبر", "گرانیت", "گواهی CE"],
+    imgs: [
+      "https://s.alicdn.com/@sc04/kf/H579aef72675f444f85d2a78dd6304ee57.jpg_960x960q80.jpg",
+      "https://s.alicdn.com/@sc04/kf/Hade1df2355e64280b7f56e1cea6c8dc9p.jpg_960x960q80.jpg",
+      "https://s.alicdn.com/@sc04/kf/H34a16da31c7b4277ae57136d4de40070l.png_960x960q80.jpg"
+    ],
+    specs: [
+      ["نوع", "دستگاه حکاکی سنگ"], ["کاربرد", "گرانیت"], ["ولتاژ", "۲۲۰ تا ۳۸۰ ولت"],
+      ["خاستگاه", "پکن چین"], ["برند", "JCX"]
+    ],
+    desc: "دستگاه حکاکی ضربه‌ای باکیفیت برای حکاکی تصاویر و متون روی سنگ قبر، گرانیت و مرمر؛ مناسب ساخت پرترهٔ یادبود با گواهی اروپایی.",
+    supplier: "Beijing Yandiao CNC Machine Co., Ltd.",
+    ship: "ارسال تا درب فروشگاه • دریایی ۷۰–۱۲۰ روز • زمینی ۴۵–۶۰ روز",
+    url: "https://www.alibaba.com/product-detail/subject_1600565290400.html"
+  },
+  165: {
+    cat: "stone", catLabel: "صنعت سنگ و بتن",
+    fa: "دستگاه لیزر CO2 برش و حکاکی چندکاره — سنگ، چوب، پلاستیک",
+    en: "Zero Waste Maximum Precision CO2 Laser Cutting Engraving Etching Machine Multi Function for Stone Wood Plastic",
+    badge: "لیزر CO2 چندکاره",
+    price: "$1,630", unit: "قیمت هر دستگاه",
+    tiers: [[1, "$1,630"], [5, "$1,500"]],
+    moq: "۱ دستگاه",
+    chips: ["CO2 CNC", "چند ماده‌ای", "خنک‌کاری آبی", "دقت بالا"],
+    imgs: [
+      "https://s.alicdn.com/@sc04/kf/H124421b16d9b484f9f687f2bf94a8b282.jpg_960x960q80.jpg",
+      "https://s.alicdn.com/@sc04/kf/H72ce3e1e54574bde834bb07e48e5e551J.jpg_960x960q80.jpg",
+      "https://s.alicdn.com/@sc04/kf/H9e8687fed24841b09fc228b8072c1e7aB.jpg_960x960q80.jpg"
+    ],
+    specs: [
+      ["مواد قابل استفاده", "اکریلیک، کریستال، شیشه، چرم، MDF، فلز، کاغذ، پلاستیک، سنگ، چوب"],
+      ["نوع لیزر", "CO2"], ["عمق حکاکی", "کمتر از ۰.۱ میلی‌متر"], ["سرعت حکاکی", "۰ تا ۶۰۰۰۰ میلی‌متر بر دقیقه"],
+      ["خنک‌کاری", "آبی"], ["CNC", "دارد"]
+    ],
+    desc: "دستگاه برش، حکاکی و اچینگ لیزر CO2 چندکاره با حداکثر دقت و ضایعات صفر؛ مناسب سنگ، چوب، پلاستیک و پارچه با کنترل CNC.",
+    supplier: "Beijing Yandiao CNC Machine Co., Ltd.",
+    ship: "ارسال تا درب فروشگاه • دریایی ۷۰–۱۲۰ روز • زمینی ۴۵–۶۰ روز",
+    url: "https://www.alibaba.com/product-detail/subject_1601793106921.html"
+  },
+  166: {
+    cat: "stone", catLabel: "صنعت سنگ و بتن",
+    fa: "دستگاه حکاکی CNC سنگ قبر و یادبود — حکاکی ضربه‌ای دقیق",
+    en: "Efficient Tombstone Monument Engraving Machine Step Craft CNC Headstone Impact Engraving Machine",
+    badge: "CNC دقت ۰.۰۵",
+    price: "از $2,200", unit: "قیمت هر دستگاه (بسته به مدل: $2,200 تا $2,850)",
+    tiers: [["سفارش عمده", "$2,200 – $2,850 / دستگاه"]],
+    moq: "۱ دستگاه",
+    chips: ["حکاکی ضربه‌ای", "دقت ۰.۰۵ میلی‌متر", "مرمر و گرانیت", "گواهی CE"],
+    imgs: [
+      "https://s.alicdn.com/@sc04/kf/Hb3cbe97d38ed473da4024d8326d494f4c.jpg_960x960q80.jpg",
+      "https://s.alicdn.com/@sc04/kf/Hb7e14c0cedab4f28afb00a0541e2de12K.jpg_960x960q80.jpg",
+      "https://s.alicdn.com/@sc04/kf/H94fe405ecc9e4960bb394ead41866b42l.jpg_960x960q80.jpg"
+    ],
+    specs: [
+      ["نوع", "دستگاه حکاکی سنگ"], ["کاربرد", "مرمر، گرانیت، گابرو، بازالت، شیشه"], ["ولتاژ", "۲۲۰ تا ۳۸۰ ولت"],
+      ["توان", "۱.۸ کیلووات"], ["خاستگاه", "پکن چین"], ["برند", "JCX-Y"]
+    ],
+    desc: "دستگاه حکاکی ضربه‌ای CNC برای سنگ قبر و یادبود با دقت موقعیت‌یابی ۰.۰۵ میلی‌متر؛ حکاکی تصاویر و متون روی مرمر، گرانیت و شیشه.",
+    supplier: "Beijing Yandiao CNC Machine Co., Ltd.",
+    ship: "ارسال تا درب فروشگاه • دریایی ۷۰–۱۲۰ روز • زمینی ۴۵–۶۰ روز",
+    url: "https://www.alibaba.com/product-detail/subject_1600683621992.html"
+  },
+  163: {
+    cat: "hvac", catLabel: "گرمایش و سرمایش",
+    fa: "بخاری کانوکتور هوشمند شیشه‌ای — اپلیکیشن و لمسی",
+    en: "Smart Electric Glass Panel Convector Heater with App and Touch Controls Wall Mounting or Freestanding",
+    badge: "شیشه‌ای هوشمند",
+    price: "$37", unit: "قیمت هر عدد",
+    tiers: [[200, "$37"], [1000, "$35"], [2000, "$33"]],
+    moq: "۲۰۰ عدد",
+    chips: ["اپلیکیشن و لمسی", "ضدآب IP24", "قفل کودک", "المنت آلومینیومی"],
+    imgs: [
+      "https://s.alicdn.com/@sc04/kf/Hf25bad27e43b4fe281418805b07ad6b2U.png_960x960q80.jpg",
+      "https://s.alicdn.com/@sc04/kf/Hfe1fa89297cc4d7db59f273322380c8dw.jpg_960x960q80.jpg",
+      "https://s.alicdn.com/@sc04/kf/H5091c30d237a4c08842f3482bc9c65fbo.jpg_960x960q80.jpg"
+    ],
+    specs: [
+      ["برند", "OEM"], ["نوع نصب", "دیواری و ایستاده"], ["کاربرد", "هتل، تجاری، خانگی، حمام، اداری"],
+      ["نوع بخاری", "کانوکتور"], ["المنت", "آلومینیومی X شکل"], ["ویژگی‌ها", "ترموستات، ضدآب، حالت‌های راحت/اکو/ضدیخ، تایمر ۲۴ ساعته، قفل کودک، اپلیکیشن"]
+    ],
+    desc: "بخاری کانوکتور هوشمند با پنل شیشهٔ سکوریت، کنترل اپلیکیشن و لمسی، ضدآب IP24 و حالت‌های راحت/اکو/ضدیخ؛ قابل نصب دیواری یا ایستاده.",
+    supplier: "Ningbo Davos Electrical Appliance Co., Ltd.",
+    ship: "ارسال تا درب فروشگاه • دریایی ۷۰–۱۲۰ روز • زمینی ۴۵–۶۰ روز",
+    url: "https://www.alibaba.com/product-detail/subject_1601425800736.html"
+  },
+  167: {
+    cat: "stone", catLabel: "صنعت سنگ و بتن",
+    fa: "پرس هیدرولیک ۱۲۵ تنی کارگاهی — CNC",
+    en: "125 Ton Hydraulic Press for Factory Shops CNC Punching Machine",
+    badge: "پرس ۱۲۵ تن CNC",
+    price: "$13,590", unit: "قیمت هر دستگاه",
+    tiers: [[1, "$13,590"], [20, "$12,600"]],
+    moq: "۱ دستگاه",
+    chips: ["۱۲۵ تن", "CNC", "پانچ مکانیکی", "ولتاژ ۳۸۰/۲۲۰/۱۱۰"],
+    imgs: [
+      "https://s.alicdn.com/@sc04/kf/S3d1b1001774346deaa264597c53e2d8bs.jpg_960x960q80.jpg",
+      "https://s.alicdn.com/@sc04/kf/S4e7f180a8bd143bbb9fa40a148951af73.jpg_960x960q80.jpg",
+      "https://s.alicdn.com/@sc04/kf/H04c627c3dc5c4a9ab15d38c8f87c3aaew.png_960x960q80.jpg"
+    ],
+    specs: [
+      ["نوع دستگاه", "پرس پانچ"], ["منبع قدرت", "مکانیکی"], ["ولتاژ", "۳۸۰ / ۲۲۰ / ۱۱۰ ولت"],
+      ["کورس لغزنده", "۱۸۰ میلی‌متر"], ["خاستگاه", "شانگهای چین"], ["CNC", "دارد"]
+    ],
+    desc: "پرس هیدرولیک ۱۲۵ تنی مناسب کارگاه‌ها و کارخانه‌ها با کنترل CNC؛ مناسب پانچ ورق و عملیات پرسکاری با کورس ۱۸۰ میلی‌متر.",
+    supplier: "Shanghai Yiduan Machine Tool Manufacturing Co., Ltd.",
+    ship: "ارسال تا درب فروشگاه • دریایی ۷۰–۱۲۰ روز • زمینی ۴۵–۶۰ روز",
+    url: "https://www.alibaba.com/product-detail/subject_10000043543532.html"
+  },
+  168: {
+    cat: "stone", catLabel: "صنعت سنگ و بتن",
+    fa: "دستگاه بلوک‌زنی هیدرولیک خودکار QT4-16 — بلوک توخالی استاندارد",
+    en: "HF Machinery Hydraulic Press QT4-16 Automatic Hollow Block Making Machine",
+    badge: "بلوک‌زن QT4-16",
+    price: "$15,900", unit: "قیمت هر دستگاه",
+    tiers: [[1, "$15,900"], [3, "$12,500"]],
+    moq: "۱ دستگاه",
+    chips: ["هیدرولیک خودکار", "بلوک توخالی", "جدول و interlock", "ظرفیت ۵۷۶۰ قطعه"],
+    imgs: [
+      "https://s.alicdn.com/@sc04/kf/H9aaa6977025b402c9a7b54bce47a72739.jpg_960x960q80.jpg",
+      "https://s.alicdn.com/@sc04/kf/H6d721d0ea43f4c8e90e052869d1072f4B.jpg_960x960q80.jpg",
+      "https://s.alicdn.com/@sc04/kf/H07e47ee4f78247f58b3854e702cdbd2fx.jpg_960x960q80.jpg"
+    ],
+    specs: [
+      ["نوع", "بلوک‌زن توخالی، جدول‌زن، interlock"], ["مادهٔ اولیه", "بتن"], ["فرآیند", "خط تولید آجر"],
+      ["روش", "هیدرولیک"], ["خودکار", "بله"], ["ولتاژ", "مطابق شرایط محلی"]
+    ],
+    desc: "دستگاه بلوک‌زنی هیدرولیک خودکار QT4-16 برای تولید بلوک توخالی، جدول و آجر interlock؛ ظرفیت تا ۵٬۷۶۰ قطعه در ۸ ساعت با گارانتی یک‌ساله.",
+    supplier: "Qingdao HF Machinery Technology Co., LTD.",
+    ship: "ارسال تا درب فروشگاه • دریایی ۷۰–۱۲۰ روز • زمینی ۴۵–۶۰ روز",
+    url: "https://www.alibaba.com/product-detail/subject_1601701712835.html"
+  },
+  170: {
+    cat: "stone", catLabel: "صنعت سنگ و بتن",
+    fa: "دستگاه پرس و برش هیدرولیک سنگ HLSY-S81 — کوارتز، مرمر، گرانیت",
+    en: "Hualong Machinery HLSY-S81 Recycled Quartz Marble Slab Hydraulic Pressing Granite Paving Stone Stamping Machine",
+    badge: "پرس سنگ HLSY-S81",
+    price: "$4,300", unit: "قیمت هر دستگاه",
+    tiers: [[1, "$4,300"], [3, "$3,800"], [5, "$3,000"]],
+    moq: "۱ دستگاه",
+    chips: ["پرس هیدرولیک", "سنگ فرش", "کوارتز و مرمر", "گارانتی ۱ ساله"],
+    imgs: [
+      "https://s.alicdn.com/@sc04/kf/Hd33fe7231ce4480aab4ad01e2ab55f9bg.jpg_960x960q80.jpg",
+      "https://s.alicdn.com/@sc04/kf/H59f140c82eda4a508872108a9c8ac1cfe.jpg_960x960q80.jpg",
+      "https://s.alicdn.com/@sc04/kf/H4048cc79d505487097b31d6fa2fbea82A.jpg_960x960q80.jpg"
+    ],
+    specs: [
+      ["نوع", "دستگاه پرس سنگ"], ["کاربرد", "سنگ فرش"], ["خاستگاه", "فوجیان چین"],
+      ["توان", "۷.۵ کیلووات"], ["برند", "Hualong"], ["گارانتی", "۱ ساله"]
+    ],
+    desc: "دستگاه پرس و برش هیدرولیک Hualong مدل HLSY-S81 برای فرم‌دهی اسلاب‌های کوارتز، مرمر، گرانیت و سنگ فرش بازیافتی؛ توان ۷.۵ کیلووات.",
+    supplier: "Fujian Province Hualong Machinery Co., Ltd.",
+    ship: "ارسال تا درب فروشگاه • دریایی ۷۰–۱۲۰ روز • زمینی ۴۵–۶۰ روز",
+    url: "https://www.alibaba.com/product-detail/subject_1600726567117.html"
+  },
+  171: {
+    cat: "stone", catLabel: "صنعت سنگ و بتن",
+    fa: "سیستم بازیافت آب HLWR-4/500 — تصفیهٔ فاضلاب صنعت سنگ",
+    en: "HUALONG Machinery HLWR-4/500 Eco Water Recycling System Wastewater Treatment Filter Press for Stone Industry",
+    badge: "بازیافت آب صنعت سنگ",
+    price: "$11,000", unit: "قیمت هر دستگاه",
+    tiers: [[1, "$11,000"], [3, "$9,900"]],
+    moq: "۱ دستگاه",
+    chips: ["بازیافت آب", "فیلترپرس ۸ پلیتی", "بدنهٔ فولادی", "گارانتی ۱ ساله"],
+    imgs: [
+      "https://s.alicdn.com/@sc04/kf/H8034dedd0bbb445eaea03d1538f04035n.jpg_960x960q80.jpg",
+      "https://s.alicdn.com/@sc04/kf/H36fc60f226a94b3c896c7d834ff73ef4X.jpg_960x960q80.jpg",
+      "https://s.alicdn.com/@sc04/kf/Hf40c5ff60f284c8fa140f3cf2ede388an.jpg_960x960q80.jpg"
+    ],
+    specs: [
+      ["نوع", "تجهیزات زیست‌محیطی"], ["کاربرد", "بازیافت آب"], ["خاستگاه", "چین"],
+      ["توان", "۸ کیلووات"], ["برند", "Hualong"], ["گارانتی", "۱ ساله"]
+    ],
+    desc: "سیستم اکو بازیافت آب HLWR-4/500 با فیلترپرس ۸ پلیتی و بدنهٔ فولادی؛ تصفیهٔ پساب صنعت سنگ و بازگردانی آب تمیز به چرخهٔ تولید.",
+    supplier: "Fujian Province Hualong Machinery Co., Ltd.",
+    ship: "ارسال تا درب فروشگاه • دریایی ۷۰–۱۲۰ روز • زمینی ۴۵–۶۰ روز",
+    url: "https://www.alibaba.com/product-detail/subject_1601036097831.html"
+  },
+  172: {
+    cat: "stone", catLabel: "صنعت سنگ و بتن",
+    fa: "دستگاه حکاکی CNC دوکارهٔ سنگ — یادبود و پنل‌های برجسته",
+    en: "Dual-Spindle CNC Stone Engraving Machine for Granite, Marble Memorials and Relief Panels",
+    badge: "دوکارهٔ CNC",
+    price: "$7,070", unit: "قیمت هر دستگاه",
+    tiers: [[1, "$7,070"], [10, "$6,060"]],
+    moq: "۱ دستگاه",
+    chips: ["دو محور CNC", "گرانیت و مرمر", "پنل برجسته", "گواهی CE"],
+    imgs: [
+      "https://s.alicdn.com/@sc04/kf/H600960e606434ed3a467a659fea2cebfh.jpg_960x960q80.jpg",
+      "https://s.alicdn.com/@sc04/kf/H243ccae9a89d48b68b929df41dfedf460.jpg_960x960q80.jpg",
+      "https://s.alicdn.com/@sc04/kf/H5015b9b7bd094143ac16da99054e710ex.jpg_960x960q80.jpg"
+    ],
+    specs: [
+      ["وزن", "۱۰۰۰ کیلوگرم"], ["برند", "JD"], ["ولتاژ", "۳۸۰ ولت"],
+      ["توان", "۹ کیلووات"], ["اجزای اصلی", "بلبرینگ، گیربکس، دنده، موتور"]
+    ],
+    desc: "دستگاه حکاکی CNC دو محوره برای حکاکی روی گرانیت، مرمر، سنگ‌های یادبود و پنل‌های برجسته؛ توان ۹ کیلووات با گواهی CE.",
+    supplier: "DONGGUAN DIAOBAO AUTOMATION EQUIPMENT CO., LTD.",
+    ship: "ارسال تا درب فروشگاه • دریایی ۷۰–۱۲۰ روز • زمینی ۴۵–۶۰ روز",
+    url: "https://www.alibaba.com/product-detail/subject_1601995149585.html"
+  },
+  173: {
+    cat: "stone", catLabel: "صنعت سنگ و بتن",
+    fa: "پرس هیدرولیک ساخت آجر و کاشی رسی — خط تولید آجر",
+    en: "Clay Bricks Tiles Making Machinery Hydraulic Press for Brick and Tile Plant",
+    badge: "پرس آجر و کاشی",
+    price: "$1,690", unit: "قیمت هر دستگاه",
+    tiers: [[1, "$1,690"], [3, "$1,590"], [5, "$1,200"]],
+    moq: "۱ دستگاه",
+    chips: ["آجر رسی", "AAC", "پرس هیدرولیک", "گارانتی ۱ ساله"],
+    imgs: [
+      "https://s.alicdn.com/@sc04/kf/Hf7ff9ac604e740f3a49cd57538b693b1v.png_960x960q80.jpg",
+      "https://s.alicdn.com/@sc04/kf/H962098db0aad475987ca583af91426bdp.jpg_960x960q80.jpg",
+      "https://s.alicdn.com/@sc04/kf/H5c9c6ca0097648038042ef81e72a6377k.jpg_960x960q80.jpg"
+    ],
+    specs: [
+      ["نوع", "بلوک‌زن توخالی، جدول‌زن، interlock، AAC"], ["مادهٔ خام", "رس"], ["فرآیند", "خط تولید آجر"],
+      ["خاستگاه", "هنان چین"], ["برند", "WANLONG"], ["گارانتی", "۱ ساله"]
+    ],
+    desc: "پرس هیدرولیک خط تولید آجر و کاشی رسی WANLONG؛ تولید بلوک توخالی، جدول، interlock و AAC با گواهی CE و گارانتی یک‌ساله.",
+    supplier: "Gongyi Wanlong Machinery Manufacturing Co., Ltd.",
+    ship: "ارسال تا درب فروشگاه • دریایی ۷۰–۱۲۰ روز • زمینی ۴۵–۶۰ روز",
+    url: "https://www.alibaba.com/product-detail/subject_1602040458791.html"
+  },
+  174: {
+    cat: "stone", catLabel: "صنعت سنگ و بتن",
+    fa: "دستگاه خردکن چکشی قابل حمل — گرانیت و بتن",
+    en: "Hot Sale Portable Hammer Grinder Granite Concrete Crusher Equipment",
+    badge: "خردکن چکشی قابل حمل",
+    price: "$2,078", unit: "قیمت هر دستگاه",
+    tiers: [[1, "$2,078"]],
+    moq: "۱ دستگاه",
+    chips: ["چکشی", "ظرفیت ۳-۱۰ تن بر ساعت", "قابل حمل", "سنگ و شیشه"],
+    imgs: [
+      "https://s.alicdn.com/@sc04/kf/H26b7bdaee0f047c5bdd7dee68148083bA.jpg_960x960q80.jpg",
+      "https://s.alicdn.com/@sc04/kf/H519f782b4e674687853810134a80a0c6V.jpg_960x960q80.jpg",
+      "https://s.alicdn.com/@sc04/kf/H5fcddc13cf93438c9ca2fb46a72d79ac8.jpg_960x960q80.jpg"
+    ],
+    specs: [
+      ["نوع", "خردکن چکشی"], ["ظرفیت", "۳ تا ۱۰ تن بر ساعت"], ["موتور", "استپر"],
+      ["کاربرد", "شیشه، سنگ، ماسه"], ["خاستگاه", "هنان چین"]
+    ],
+    desc: "خردکن چکشی قابل حمل برای خرد کردن گرانیت، بتن، شیشه و سنگ با ظرفیت ۳ تا ۱۰ تن بر ساعت؛ مناسب کارگاه‌های کوچک و سیار.",
+    supplier: "Henan Hongxing Mining Machinery Co., Ltd.",
+    ship: "ارسال تا درب فروشگاه • دریایی ۷۰–۱۲۰ روز • زمینی ۴۵–۶۰ روز",
+    url: "https://www.alibaba.com/product-detail/subject_1601583254532.html"
+  },
+  175: {
+    cat: "stone", catLabel: "صنعت سنگ و بتن",
+    fa: "دستگاه ماسه‌ساز فوق‌ریز FGM — سنگ‌شکن ضربه‌ای شفت عمودی",
+    en: "FGM Series Ultrafine Grinding Sand Making Machine Vertical Shaft Impact Crusher for Concrete Asphalt Mortar",
+    badge: "ماسه‌ساز FGM",
+    price: "$7,000", unit: "قیمت هر دستگاه",
+    tiers: [[1, "$7,000"]],
+    moq: "۱ دستگاه",
+    chips: ["ماسه‌ساز VSI", "بتن و آسفالت", "۲۰۰ کیلووات", "گزارش تست ماشین‌آلات"],
+    imgs: [
+      "https://s.alicdn.com/@sc04/kf/H5589bfe556d4481d8c503b475d508217d.png_960x960q80.jpg",
+      "https://s.alicdn.com/@sc04/kf/H88ada26f685a465ab195e24539d6ba0ck.png_960x960q80.jpg",
+      "https://s.alicdn.com/@sc04/kf/H23c0bbd2261947d68e5ba7821609f865R.jpg_960x960q80.jpg"
+    ],
+    specs: [
+      ["بازرسی خروجی", "ویدیو ارائه می‌شود"], ["گزارش تست", "ارائه می‌شود"], ["اجزای اصلی", "موتور"],
+      ["خاستگاه", "هنان چین"], ["ولتاژ", "۲۲۰ ولت"], ["توان", "۲۰۰ کیلووات"]
+    ],
+    desc: "دستگاه ماسه‌ساز فوق‌ریز سری FGM با سنگ‌شکن ضربه‌ای شفت عمودی (VSI) برای تولید ماسهٔ ریز بتن، آسفالت و ملات خشک.",
+    supplier: "Henan Hongxing Mining Machinery Co., Ltd.",
+    ship: "ارسال تا درب فروشگاه • دریایی ۷۰–۱۲۰ روز • زمینی ۴۵–۶۰ روز",
+    url: "https://www.alibaba.com/product-detail/subject_1601885762537.html"
+  },
+  169: {
+    cat: "stone", catLabel: "صنعت سنگ و بتن",
+    fa: "دستگاه بلوک‌زن نیمه‌اتوماتیک QT4-25 — پرس هیدرولیک",
+    en: "QT4-25 Semi Automatic Block Making Machine Hydraulic Press",
+    badge: "نیمه‌اتوماتیک QT4-25",
+    price: "$9,900", unit: "قیمت هر دستگاه",
+    tiers: [[1, "$9,900"], [5, "$9,700"]],
+    moq: "۱ دستگاه",
+    chips: ["نیمه‌اتوماتیک", "پرس هیدرولیک", "بلوک توخالی و جدول", "گواهی CE"],
+    imgs: [
+      "https://s.alicdn.com/@sc04/kf/H498e5f0099e74493b1dd7a18b3953498m.jpg_960x960q80.jpg",
+      "https://s.alicdn.com/@sc04/kf/Heaa0c0f1cdbb42cf959aec7f26b28284f.jpg_960x960q80.jpg",
+      "https://s.alicdn.com/@sc04/kf/H8336ac9a653b4ec3ae202b2955447b3ak.jpg_960x960q80.jpg"
+    ],
+    specs: [
+      ["نوع", "بلوک‌زن توخالی، جدول‌زن، interlock"], ["مادهٔ خام", "بتن"], ["فرآیند", "خط تولید آجر"],
+      ["روش", "هیدرولیک"], ["خودکار", "بله (نیمه‌اتوماتیک)"], ["ولتاژ", "مطابق شرایط محلی"]
+    ],
+    desc: "دستگاه بلوک‌زن نیمه‌اتوماتیک QT4-25 با پرس هیدرولیک؛ تولید بلوک توخالی، جدول و آجر interlock با گواهی CE و گارانتی یک‌ساله.",
+    supplier: "Qingdao HF Machinery Technology Co., LTD.",
+    ship: "ارسال تا درب فروشگاه • دریایی ۷۰–۱۲۰ روز • زمینی ۴۵–۶۰ روز",
+    url: "https://www.alibaba.com/product-detail/subject_1601616805861.html"
+  },
+  176: {
+    cat: "stone", catLabel: "صنعت سنگ و بتن",
+    fa: "فیدر زنجیری صفحه‌ای — تغذیهٔ سنگ‌شکن فکی در خطوط خردایش",
+    en: "2026 Apron Feeder Plate Type Feeder Feeding to Jaw Crusher for Stone Crushing Plant",
+    badge: "فیدر زنجیری ۲۰۰ تن",
+    price: "$11,800", unit: "قیمت هر دستگاه",
+    tiers: [[1, "$11,800"], [2, "$10,500"]],
+    moq: "۱ دستگاه",
+    chips: ["فیدر زنجیری", "ظرفیت ۳۰-۲۰۰ تن بر ساعت", "موتور AC", "خطوط خردایش"],
+    imgs: [
+      "https://s.alicdn.com/@sc04/kf/H4455d26a97464bdcafef479b7d57dba02.jpg_960x960q80.jpg",
+      "https://s.alicdn.com/@sc04/kf/H33525a7c4c18464facb3bceccb681d9a8.jpg_960x960q80.jpg",
+      "https://s.alicdn.com/@sc04/kf/Hd352979d756d49baa43e1ce29be46f00b.jpg_960x960q80.jpg"
+    ],
+    specs: [
+      ["نوع", "فیدر، فیدر ارتعاشی"], ["ظرفیت", "۳۰ تا ۲۰۰ تن بر ساعت"], ["موتور", "AC"],
+      ["کاربرد", "کارخانهٔ خردایش معدن"], ["خاستگاه", "هنان چین"], ["برند", "HXJQ"]
+    ],
+    desc: "فیدر زنجیری صفحه‌ای برای تغذیهٔ یکنواخت سنگ‌شکن فکی در کارخانه‌های خردایش سنگ؛ ظرفیت ۳۰ تا ۲۰۰ تن بر ساعت با موتور AC.",
+    supplier: "Henan Hongxing Mining Machinery Co., Ltd.",
+    ship: "ارسال تا درب فروشگاه • دریایی ۷۰–۱۲۰ روز • زمینی ۴۵–۶۰ روز",
+    url: "https://www.alibaba.com/product-detail/subject_1600913969147.html"
+  },
+  177: {
+    cat: "stone", catLabel: "صنعت سنگ و بتن",
+    fa: "مرکز پردازش CNC سنگ ۳۰۲۰ — برش گرانیت، مرمر، کوارتز",
+    en: "Professional 3020 CNC Stone Processing Center for Granite Marble Quartz Cutting",
+    badge: "مرکز CNC ۳۰۲۰",
+    price: "$10,000", unit: "قیمت هر دستگاه",
+    tiers: [[1, "$10,000"], [3, "$9,500"]],
+    moq: "۱ دستگاه",
+    chips: ["CNC روتر", "برش گرانیت", "طول برش ۳ متر", "گواهی CE"],
+    imgs: [
+      "https://s.alicdn.com/@sc04/kf/A753124cc0c4c4dcea64832cd597392f5c.jpg_960x960q80.jpg",
+      "https://s.alicdn.com/@sc04/kf/Ae173e1e887d845b6bbafa8a09a207d091.jpg_960x960q80.jpg",
+      "https://s.alicdn.com/@sc04/kf/A269031a0a93c4181b748b98a0a96f1070.png_960x960q80.jpg"
+    ],
+    specs: [
+      ["رنگ", "آبی، سفید، سبز"], ["حداکثر طول برش", "۳۰۰۰ میلی‌متر"], ["نوع", "روتر CNC"],
+      ["کاربرد", "گرانیت، مرمر، کوارتز"], ["ولتاژ", "۳۸۰ ولت"], ["خاستگاه", "شاندونگ چین"]
+    ],
+    desc: "مرکز پردازش حرفه‌ای CNC سنگ مدل ۳۰۲۰ برای برش و حکاکی گرانیت، مرمر و کوارتز با حداکثر طول برش ۳ متر و گواهی CE.",
+    supplier: "Shandong Igolden Cnc Technology Co., Ltd.",
+    ship: "ارسال تا درب فروشگاه • دریایی ۷۰–۱۲۰ روز • زمینی ۴۵–۶۰ روز",
+    url: "https://www.alibaba.com/product-detail/subject_12000002824274.html"
+  },
+  180: {
+    cat: "stone", catLabel: "صنعت سنگ و بتن",
+    fa: "پولک‌های رنگی سنگی کف اپوکسی — کف‌پوش تزئینی رزینی",
+    en: "Epoxy Floor Flakes Colored Stone Chips for Decorative Resin Flooring Projects",
+    badge: "پولکی تزئینی",
+    price: "$1.10", unit: "قیمت هر کیلوگرم",
+    tiers: [[100, "$1.10"], [1000, "$0.95"], [5000, "$0.85"]],
+    moq: "۱۰۰ کیلوگرم",
+    chips: ["پولکی", "گواهی RoHS", "کف گاراژ و نمایشگاه", "اپوکسی خودتراز"],
+    imgs: [
+      "https://s.alicdn.com/@sc04/kf/H25633eb94df94ad5a90df9541ae2b6d7E.jpg_960x960q80.jpg",
+      "https://s.alicdn.com/@sc04/kf/H5878e97f9a194ee9ba2f8e69c3f91c7eC.jpg_960x960q80.jpg",
+      "https://s.alicdn.com/@sc04/kf/Haf3c1d82f13c49cdb7c873641233be8a2.jpg_960x960q80.jpg"
+    ],
+    specs: [
+      ["کاربرد", "کف گاراژ، نمایشگاه، فروشگاه"], ["مدل", "QED040201"], ["برند", "QED"],
+      ["خاستگاه", "هیبی چین"], ["شکل", "پولکی"]
+    ],
+    desc: "پولک‌های رنگی سنگی برای کف‌پوش‌های اپوکسی و رزینی تزئینی؛ مناسب گاراژ، نمایشگاه و فروشگاه‌ها با گواهی RoHS.",
+    supplier: "Hebei Quanerduo Mining Development Co., Ltd.",
+    ship: "ارسال تا درب فروشگاه • دریایی ۷۰–۱۲۰ روز • زمینی ۴۵–۶۰ روز",
+    url: "https://www.alibaba.com/product-detail/subject_1602046072889.html"
+  },
+  179: {
+    cat: "stone", catLabel: "صنعت سنگ و بتن",
+    fa: "پوشش سنگ شستهٔ رزینی مقاوم UV — کف‌پوش ضدلغزش",
+    en: "UV Resistant Resin Washed Stone Coating Anti-Slip Flooring for Garden Patio Driveway",
+    badge: "سنگ شستهٔ رزینی",
+    price: "$1.30", unit: "قیمت هر کیلوگرم",
+    tiers: [[25, "$1.30"], [1001, "$1"], [5001, "$0.86"]],
+    moq: "۲۵ کیلوگرم",
+    chips: ["مقاوم UV", "ضدلغزش", "نفوذپذیری بالا", "خمیری"],
+    imgs: [
+      "https://s.alicdn.com/@sc04/kf/H7931d9b4eef04aacb66cb00358d18a6fB.jpg_960x960q80.jpg",
+      "https://s.alicdn.com/@sc04/kf/H5fdd5a0e4e6b428fb4c03c63167c9378I.jpg_960x960q80.jpg",
+      "https://s.alicdn.com/@sc04/kf/He5dcc14ba061449cbcffedbd86e3ac16C.jpg_960x960q80.jpg"
+    ],
+    specs: [
+      ["برند", "BAOLIA"], ["روش اجرا", "کاردک و پخش"], ["خاستگاه", "گوانگ‌دونگ چین"],
+      ["مادهٔ اصلی", "اپوکسی"], ["حالت", "خمیری"], ["مصرف", "پوشش ساختمانی، رنگ خانه"]
+    ],
+    desc: "پوشش سنگ شستهٔ رزینی با مقاومت UV، نفوذپذیری بالا و سطح ضدلغزش؛ مناسب کف حیاط، پاسیو و ورودی‌ها.",
+    supplier: "Guangdong Baoli Lai New Material Technology Co., Ltd.",
+    ship: "ارسال تا درب فروشگاه • دریایی ۷۰–۱۲۰ روز • زمینی ۴۵–۶۰ روز",
+    url: "https://www.alibaba.com/product-detail/subject_1602004551979.html"
+  },
+  181: {
+    cat: "stone", catLabel: "صنعت سنگ و بتن",
+    fa: "رنگ کف اپوکسی سنگ شستهٔ رزینی — طراحی حیاط و فضای باز",
+    en: "Hot Sales Epoxy Resin Floor Coating Wash Stone Resin Bound Patio Design Premium Paint",
+    badge: "سنگ شستهٔ Harpu",
+    price: "$1.15", unit: "قیمت هر کیلوگرم",
+    tiers: [[100, "$1.15"], [500, "$0.95"], [2000, "$0.80"]],
+    moq: "۱۰۰ کیلوگرم",
+    chips: ["ذرات سنگ طبیعی", "ضدآب", "کاردک دسته‌ای", "فضای باز"],
+    imgs: [
+      "https://s.alicdn.com/@sc04/kf/Ha8917a1abe4349d08730cfbfbaa0854cn.jpg_960x960q80.jpg",
+      "https://s.alicdn.com/@sc04/kf/H0baa91617b8041e1ac919fc5da75ebbbH.jpg_960x960q80.jpg",
+      "https://s.alicdn.com/@sc04/kf/H2f25863cbc404f4e9fa9c7e82138392bp.jpg_960x960q80.jpg"
+    ],
+    specs: [
+      ["برند", "Harpu"], ["روش اجرا", "کاردک دسته‌ای"], ["خاستگاه", "گوانگ‌دونگ چین"],
+      ["مادهٔ اصلی", "ذرات سنگ طبیعی رنگی"], ["ویژگی", "ضدآب"]
+    ],
+    desc: "رنگ کف اپوکسی سنگ شسته با ذرات سنگ طبیعی رنگی و مقاومت بالای ضدآب؛ طراحی زیبا برای حیاط، پاسیو و فضاهای باز.",
+    supplier: "Foshan Harpu Import And Export Co., Ltd.",
+    ship: "ارسال تا درب فروشگاه • دریایی ۷۰–۱۲۰ روز • زمینی ۴۵–۶۰ روز",
+    url: "https://www.alibaba.com/product-detail/subject_1601441354500.html"
+  },
+  178: {
+    cat: "stone", catLabel: "صنعت سنگ و بتن",
+    fa: "اره پلی CNC چهارمحوره — برش سنگ مرمر و گرانیت",
+    en: "4 Axis CNC Bridge Saw Marble Granite Stone Cutting Machine",
+    badge: "ارهٔ پلی ۴ محوره",
+    price: "$13,500", unit: "قیمت هر دستگاه",
+    tiers: [[1, "$13,500"], [50, "$9,890"]],
+    moq: "۱ دستگاه",
+    chips: ["۴ محور CNC", "برش مرمر", "۷.۵ کیلووات", "گواهی CE"],
+    imgs: [
+      "https://s.alicdn.com/@sc04/kf/A7bf4a01df6d6496996b7dfceff1d3f06W.png_960x960q80.jpg",
+      "https://s.alicdn.com/@sc04/kf/A763594e4146940cd94d7268b6b8b248aJ.png_960x960q80.jpg",
+      "https://s.alicdn.com/@sc04/kf/A61420a55c6eb40ac8b62212bcfe6267aK.jpg_960x960q80.jpg"
+    ],
+    specs: [
+      ["نوع", "ارهٔ پلی"], ["کاربرد", "مرمر، گرانیت"], ["ولتاژ", "۳۸۰ ولت / ۵۰ هرتز"],
+      ["خاستگاه", "شاندونگ چین"], ["توان", "۷.۵ کیلووات"], ["برند", "iGOLDENCNC"]
+    ],
+    desc: "اره پلی CNC چهارمحوره برای برش اسلاب‌های مرمر و گرانیت با توان ۷.۵ کیلووات و گواهی CE؛ مناسب کارگاه‌های سنگ‌بری.",
+    supplier: "Shandong Igolden Cnc Technology Co., Ltd.",
+    ship: "ارسال تا درب فروشگاه • دریایی ۷۰–۱۲۰ روز • زمینی ۴۵–۶۰ روز",
+    url: "https://www.alibaba.com/product-detail/subject_1600784381078.html"
+  },
+  183: {
+    cat: "stone", catLabel: "صنعت سنگ و بتن",
+    fa: "پوشش کف اپوکسی پولک گرانیتی — رزین، هاردنر، پرایمر",
+    en: "Granite Flakes Epoxy Floor Coating Resin Hardener Primer Paint for Garage",
+    badge: "پولک گرانیتی",
+    price: "$5.51", unit: "قیمت هر کیلوگرم",
+    tiers: [[200, "$5.51"], [10000, "$5.30"]],
+    moq: "۲۰۰ کیلوگرم",
+    chips: ["پولک گرانیتی", "رزین و هاردنر", "قلمو و پوشش", "کف گاراژ"],
+    imgs: [
+      "https://s.alicdn.com/@sc04/kf/H990c73d7b0c242008815e9a3613bd91bL.jpg_960x960q80.jpg",
+      "https://s.alicdn.com/@sc04/kf/H7588136f00614c708fec599dafce4081Y.jpg_960x960q80.jpg",
+      "https://s.alicdn.com/@sc04/kf/H9cc601c92b7c4986a23dac4d502be9afV.jpg_960x960q80.jpg"
+    ],
+    specs: [
+      ["CAS", "81-21-0"], ["برند", "Ruisan"], ["روش اجرا", "قلمو و پوشش"],
+      ["خاستگاه", "شاندونگ چین"], ["مادهٔ اصلی", "پولک گرانیتی"]
+    ],
+    desc: "پوشش کف اپوکسی با پولک‌های گرانیتی، به‌همراه رزین، هاردنر و پرایمر؛ مناسب کف گاراژها و کارگاه‌ها با مقاومت شیمیایی بالا.",
+    supplier: "Shandong Ruisan Chemical Technology Co., Ltd.",
+    ship: "ارسال تا درب فروشگاه • دریایی ۷۰–۱۲۰ روز • زمینی ۴۵–۶۰ روز",
+    url: "https://www.alibaba.com/product-detail/subject_1601209649647.html"
+  },
+  182: {
+    cat: "stone", catLabel: "صنعت سنگ و بتن",
+    fa: "چسب اپوکسی گرانیت و مرمر — با هاردنر دو جزئی",
+    en: "Linyi Factory Epoxy Glue for Granite Marble Glue with Hardener",
+    badge: "اپوکسی دو جزئی",
+    price: "$0.86", unit: "قیمت هر کیلوگرم",
+    tiers: [[1, "$0.86"], [1200, "$0.78"], [4800, "$0.68"]],
+    moq: "۱ کیلوگرم",
+    chips: ["دو جزئی", "گرانیت و مرمر", "هاردنر", "اپوکسی"],
+    imgs: [
+      "https://s.alicdn.com/@sc04/kf/Hcee066bc9b4b4c11b8a0616f7d50569aZ.jpg_960x960q80.jpg",
+      "https://s.alicdn.com/@sc04/kf/H58cfae29ba1c4dec8210819dfc0034287.jpg_960x960q80.jpg",
+      "https://s.alicdn.com/@sc04/kf/H9ced61bf059b44889fb433cd412e9edcQ.jpg_960x960q80.jpg"
+    ],
+    specs: [
+      ["طبقه‌بندی", "چسب‌های دو جزئی"], ["برند", "GREEN HEALTH"], ["خاستگاه", "شاندونگ چین"],
+      ["مادهٔ اصلی", "اپوکسی"]
+    ],
+    desc: "چسب اپوکسی دو جزئی با هاردنر برای چسباندن و ترمیم سنگ‌های گرانیتی و مرمری؛ چسبندگی بالا و مقاومت مکانیکی مناسب کارگاه‌های سنگ.",
+    supplier: "Shandong Pinguan New Material Co., Ltd.",
+    ship: "ارسال تا درب فروشگاه • دریایی ۷۰–۱۲۰ روز • زمینی ۴۵–۶۰ روز",
+    url: "https://www.alibaba.com/product-detail/subject_1600626814980.html"
+  },
+  185: {
+    cat: "stone", catLabel: "صنعت سنگ و بتن",
+    fa: "رنگ سنگ شستهٔ اقتصادی اپوکسی — سنگدانهٔ نمایان بتن",
+    en: "Economical Epoxy Resin Gravel Washed Stone Resin Exposed Aggregate Concrete Paint",
+    badge: "سنگ شستهٔ اقتصادی",
+    price: "$4.69", unit: "قیمت هر واحد",
+    tiers: [[20, "$4.69"], [100, "$4.38"], [1000, "$1.01"]],
+    moq: "۲۰ عدد",
+    chips: ["اکریلیک", "قلمو", "سنگدانهٔ نمایان", "شیری"],
+    imgs: [
+      "https://s.alicdn.com/@sc04/kf/Hff0afa4b524f40e38a2f0e90e1720ba49.png_960x960q80.jpg",
+      "https://s.alicdn.com/@sc04/kf/H9804ed587da14171bc19db85a6463173P.png_960x960q80.jpg",
+      "https://s.alicdn.com/@sc04/kf/Ha8dfc4173ece4f2495f67ce136901718r.png_960x960q80.jpg"
+    ],
+    specs: [
+      ["CAS", "79-10-7"], ["برند", "ZTDB"], ["روش اجرا", "قلمو"],
+      ["خاستگاه", "هنان چین"], ["مادهٔ اصلی", "اکریلیک"]
+    ],
+    desc: "رنگ سنگ شستهٔ اقتصادی بر پایهٔ اکریلیک برای ایجاد نمای سنگدانهٔ نمایان روی بتن؛ مناسب پیاده‌رو، حیاط و نمای ساختمان.",
+    supplier: "Lanzhou Zhitong Debang Materials Co., Ltd.",
+    ship: "ارسال تا درب فروشگاه • دریایی ۷۰–۱۲۰ روز • زمینی ۴۵–۶۰ روز",
+    url: "https://www.alibaba.com/product-detail/subject_1601536519805.html"
+  },
+  184: {
+    cat: "stone", catLabel: "صنعت سنگ و بتن",
+    fa: "رزین اپوکسی پلی‌اورتان NPER 133L — پرایمر کف کم‌ویسکوز",
+    en: "Nanya NPER 133L Polyurethane Modified Liquid Epoxy Resin Low Viscosity Floor Primer",
+    badge: "NPER 133L کم‌ویسکوز",
+    price: "$2.50", unit: "قیمت هر کیلوگرم",
+    tiers: [[500, "$2.50"], [3000, "$2.20"]],
+    moq: "۵۰۰ کیلوگرم",
+    chips: ["پلی‌اورتان اصلاح‌شده", "کم‌ویسکوز", "Halogen-Free", "پرایمر کف"],
+    imgs: [
+      "https://s.alicdn.com/@sc04/kf/Hc931d6ac81354a83bdf3e3a24f3fe745Q.jpg_960x960q80.jpg",
+      "https://s.alicdn.com/@sc04/kf/Hb34d4fe7661c404f880c206eacf99107x.jpg_960x960q80.jpg",
+      "https://s.alicdn.com/@sc04/kf/H897dc0e6752e4fb4bb752eb942463e58W.png_960x960q80.jpg"
+    ],
+    specs: [
+      ["برند", "Nanya"], ["خاستگاه", "چین"], ["نوع محصول", "رزین اپوکسی"],
+      ["نام دیگر", "رزین اپوکسی"], ["گواهی", "Halogen-Free"]
+    ],
+    desc: "رزین اپوکسی مایع اصلاح‌شده با پلی‌اورتان NPER 133L با ویسکوزیتهٔ پایین؛ مناسب چسباندن فلز، سنگ، پلاستیک، چوب و شیشه و پرایمر کف.",
+    supplier: "Thousands Technology Co., Ltd.",
+    ship: "ارسال تا درب فروشگاه • دریایی ۷۰–۱۲۰ روز • زمینی ۴۵–۶۰ روز",
+    url: "https://www.alibaba.com/product-detail/subject_1601787433750.html"
+  },
+  186: {
+    cat: "stone", catLabel: "صنعت سنگ و بتن",
+    fa: "پوشش هنری اکریلیک اپوکسی — افکت سنگ شسته برای دیوار و کف",
+    en: "New Trends Epoxy Resin Acrylic Art Wall Coating Exterior Floor Paint Washed Stone Effect",
+    badge: "افکت سنگ شسته",
+    price: "$0.95", unit: "قیمت هر کیلوگرم",
+    tiers: [[25, "$0.95"], [201, "$0.90"], [1001, "$0.85"], [5001, "$0.80"]],
+    moq: "۲۵ کیلوگرم",
+    chips: ["اکریلیک", "قلمو", "خشک‌شدن ≤۴ ساعت", "کم‌VOC"],
+    imgs: [
+      "https://s.alicdn.com/@sc04/kf/Hc7d10ffa8b56446d86c84bdf0f18d485h.jpg_960x960q80.jpg",
+      "https://s.alicdn.com/@sc04/kf/Hd23e788e95704744b92401c880daade77.jpg_960x960q80.jpg",
+      "https://s.alicdn.com/@sc04/kf/Hc5336a22419847a1a2d53e17994bc0032.jpg_960x960q80.jpg"
+    ],
+    specs: [
+      ["روش اجرا", "قلمو"], ["خاستگاه", "گوانگ‌دونگ چین"], ["مادهٔ اصلی", "اکریلیک"],
+      ["خشک‌شدن سطح", "≤ ۴ ساعت"], ["ویژگی", "امولسیون کوپلیمر اکریلیک، کم‌VOC"]
+    ],
+    desc: "پوشش هنری اکریلیک-اپوکسی با افکت سنگ شسته برای دیوار و کف‌های بیرونی؛ اجرای آسان با قلمو و خشک‌شدن سریع زیر ۴ ساعت.",
+    supplier: "Foshan Huntsman Paint Co., Ltd.",
+    ship: "ارسال تا درب فروشگاه • دریایی ۷۰–۱۲۰ روز • زمینی ۴۵–۶۰ روز",
+    url: "https://www.alibaba.com/product-detail/subject_1601443350126.html"
+  },
+  187: {
+    cat: "machine", catLabel: "دستگاه‌های صنعتی",
+    fa: "خط اکستروژن لولهٔ PVC — قطر ۱۱۰ تا ۲۵۰ میلی‌متر",
+    en: "Brand Motor 110 to 250mm Diameter PVC Plastic Pipe Extrusion Machine",
+    badge: "اکستروژن PVC ۲۵۰",
+    price: "از $60,000", unit: "قیمت هر خط (بسته به پیکربندی: $60,000 تا $100,000)",
+    tiers: [["سفارش عمده", "$60,000 – $100,000 / دستگاه"]],
+    moq: "۱ دستگاه",
+    chips: ["دو ماردونه", "PVC و UPVC", "ولتاژ ۳۸۰", "انطباق اروپایی"],
+    imgs: [
+      "https://s.alicdn.com/@sc04/kf/Haed0c39b6d9649038f4e364113f90d08K.png_960x960q80.jpg",
+      "https://s.alicdn.com/@sc04/kf/H8fb30eb13c964567bbab6be2f272dec3u.jpg_960x960q80.jpg",
+      "https://s.alicdn.com/@sc04/kf/H0606efae252f441482fada38f20ba697D.png_960x960q80.jpg"
+    ],
+    specs: [
+      ["پلاستیک فرآوری‌شده", "PVC، UPVC"], ["کاربرد", "لوله"], ["نوع اکسترودر", "دو ماردونه"],
+      ["قطر ماردون", "۸۰ میلی‌متر"], ["نسبت L/D", "۳۳:۱"], ["ولتاژ", "۳۸۰ ولت"]
+    ],
+    desc: "خط اکستروژن لولهٔ PVC با موتور برند، قطر ۱۱۰ تا ۲۵۰ میلی‌متر؛ اکسترودر دو ماردونه با نسبت ۳۳:۱ و انطباق با استانداردهای ماشین‌آلات اروپا.",
+    supplier: "Zhangjiagang Jumu Machinery Co., Ltd.",
+    ship: "ارسال تا درب فروشگاه • دریایی ۷۰–۱۲۰ روز • زمینی ۴۵–۶۰ روز",
+    url: "https://www.alibaba.com/product-detail/subject_1601904318866.html"
+  },
+  188: {
+    cat: "machine", catLabel: "دستگاه‌های صنعتی",
+    fa: "دستگاه اکستروژن شیلنگ مارپیچ موج‌دار PP/PE/PVC",
+    en: "PP PE PVC Corrugated Spiral Hose Extruder Pipe Making Machine",
+    badge: "شیلنگ مارپیچ",
+    price: "$31,000", unit: "قیمت هر دستگاه",
+    tiers: [[1, "$31,000"], [2, "$25,000"]],
+    moq: "۱ دستگاه",
+    chips: ["PP/PE/PVC", "لولهٔ پزشکی و الکتریکی", "ماردون ۶۵", "ولتاژ ۳۸۰"],
+    imgs: [
+      "https://s.alicdn.com/@sc04/kf/H3006073cb6bd443e81d12772d267ff847.png_960x960q80.jpg",
+      "https://s.alicdn.com/@sc04/kf/H48650b6d480449f6a503005a479dee1cZ.jpg_960x960q80.jpg",
+      "https://s.alicdn.com/@sc04/kf/Uaeb3b70fb0f44376bf8c82be431319588.png_960x960q80.jpg"
+    ],
+    specs: [
+      ["پلاستیک فرآوری‌شده", "PE، PP، PVC، HDPE/PP، PLA"], ["کاربرد", "لوله"], ["قطر ماردون", "۶۵ میلی‌متر"],
+      ["نسبت L/D", "۳۰:۱"], ["ولتاژ", "۳۸۰ ولت ۵۰ هرتز"], ["جنس ماردون", "38CrMoALA"]
+    ],
+    desc: "دستگاه اکستروژن شیلنگ مارپیچ موج‌دار برای تولید لوله‌های پزشکی و الکتریکی از PP، PE و PVC؛ ماردون ۶۵ میلی‌متری با نسبت ۳۰:۱.",
+    supplier: "Qingdao Ruijie Plastic Machinery Co.,ltd",
+    ship: "ارسال تا درب فروشگاه • دریایی ۷۰–۱۲۰ روز • زمینی ۴۵–۶۰ روز",
+    url: "https://www.alibaba.com/product-detail/subject_1600191557185.html"
+  },
+  189: {
+    cat: "machine", catLabel: "دستگاه‌های صنعتی",
+    fa: "خط تولید لولهٔ داکت PVC چهاررشته — اکسترودر ماردون مخروطی",
+    en: "Conical Two Screw Extruder PVC 4 Strand Conduit Pipe Production Line",
+    badge: "چهاررشته ماردون مخروطی",
+    price: "$3,000", unit: "قیمت هر خط",
+    tiers: [[1, "$3,000"]],
+    moq: "۱ خط",
+    chips: ["ماردون مخروطی", "چهار رشته همزمان", "موتور AC کم‌مصرف", "گارانتی ۱ ساله"],
+    imgs: [
+      "https://s.alicdn.com/@sc04/kf/H9c669b2e33394d6b8227dd4abdbd2216i.jpg_960x960q80.jpg",
+      "https://s.alicdn.com/@sc04/kf/H32c3bfec315a493c99de7779d1a7214fd.jpg_960x960q80.jpg",
+      "https://s.alicdn.com/@sc04/kf/Hf757f18226d945d786c8310f2c6f25b9k.jpg_960x960q80.jpg"
+    ],
+    specs: [
+      ["درجهٔ خودکار", "خودکار"], ["ولتاژ", "۲۲۰ ولت"], ["ظرفیت", "۲۵۰ کیلوگرم بر ساعت"],
+      ["ماشین‌آلات کلیدی", "اکسترودر پلاستیک"], ["وزن", "۲۰۰۰ تا ۵۰۰۰ کیلوگرم"]
+    ],
+    desc: "خط تولید لولهٔ داکت PVC چهاررشته با اکسترودر ماردون مخروطی؛ تولید همزمان چهار لوله، موتور AC کم‌مصرف و کنترل خودکار سطح آب وان خلأ.",
+    supplier: "Zhangjiagang Detuo Machinery Co., Ltd",
+    ship: "ارسال تا درب فروشگاه • دریایی ۷۰–۱۲۰ روز • زمینی ۴۵–۶۰ روز",
+    url: "https://www.alibaba.com/product-detail/subject_1601504191883.html"
+  },
+  190: {
+    cat: "machine", catLabel: "دستگاه‌های صنعتی",
+    fa: "خط اکستروژن شیلنگ آتش‌نشانی PVC",
+    en: "Plastic PVC Fire Hose Extrusion Line Making Extruders Machines",
+    badge: "شیلنگ آتش‌نشانی",
+    price: "از $17,000", unit: "قیمت هر خط (بسته به مدل: $17,000 تا $20,500)",
+    tiers: [["سفارش عمده", "$17,000 – $20,500 / دستگاه"]],
+    moq: "۱ دستگاه",
+    chips: ["PVC", "دو ماردونه", "نسبت ۳۳:۱", "ولتاژ ۳۸۰"],
+    imgs: [
+      "https://s.alicdn.com/@sc04/kf/Hffc98150c375405cbde0d2f6a9bce920W.jpg_960x960q80.jpg",
+      "https://s.alicdn.com/@sc04/kf/Hb1056aeb18a042a08861d4a09cc993ab0.jpg_960x960q80.jpg",
+      "https://s.alicdn.com/@sc04/kf/H540b97eaad3b4e7b83bb64d560f617b8S.jpg_960x960q80.jpg"
+    ],
+    specs: [
+      ["پلاستیک فرآوری‌شده", "PVC"], ["کاربرد", "لوله"], ["نوع اکسترودر", "دو ماردونه"],
+      ["قطر ماردون", "SJ45/30 تا SJ75/30"], ["نسبت L/D", "۳۳:۱"], ["ولتاژ", "۳۸۰ ولت"]
+    ],
+    desc: "خط اکستروژن شیلنگ آتش‌نشانی PVC با اکسترودرهای دو ماردونه و نسبت L/D برابر ۳۳:۱؛ مناسب تولید لوله‌ها و شیلنگ‌های PVC.",
+    supplier: "Qingdao Ruihang Plastic Machinery Co., Ltd.",
+    ship: "ارسال تا درب فروشگاه • دریایی ۷۰–۱۲۰ روز • زمینی ۴۵–۶۰ روز",
+    url: "https://www.alibaba.com/product-detail/subject_1601700708416.html"
+  },
+  191: {
+    cat: "machine", catLabel: "دستگاه‌های صنعتی",
+    fa: "اکسترودر لولهٔ PVC/CPVC دو ماردونه",
+    en: "Extruder PVC Tubes Twin Screw CPVC Pipe Extrusion Machine",
+    badge: "CPVC دو ماردونه",
+    price: "$21,000", unit: "قیمت هر دستگاه",
+    tiers: [[1, "$21,000"]],
+    moq: "۱ دستگاه",
+    chips: ["دو ماردونه", "PVC و CPVC", "گواهی CE", "ولتاژ سفارشی"],
+    imgs: [
+      "https://s.alicdn.com/@sc04/kf/H93baa6cdf57e41f09458358837414e2dZ.jpg_960x960q80.jpg",
+      "https://s.alicdn.com/@sc04/kf/H0f25bd2962d64515975e97f36cf442c2E.jpg_960x960q80.jpg",
+      "https://s.alicdn.com/@sc04/kf/H940893b3832b4730b5a71740342a40c1H.jpg_960x960q80.jpg"
+    ],
+    specs: [
+      ["پلاستیک فرآوری‌شده", "PVC"], ["کاربرد", "لوله"], ["نوع اکسترودر", "دو ماردونه"],
+      ["قطر ماردون", "۶۵ میلی‌متر"], ["نسبت L/D", "۱۳۲:۱"], ["ولتاژ", "۳۸۰ ولت / ۵۰ هرتز یا سفارشی"]
+    ],
+    desc: "اکسترودر دو ماردونه برای تولید لوله‌های PVC و CPVC با قطر ماردون ۶۵ میلی‌متر؛ گواهی CE اروپا و امکان سفارشی‌سازی ولتاژ.",
+    supplier: "Qingdao Ruijie Plastic Machinery Co.,ltd",
+    ship: "ارسال تا درب فروشگاه • دریایی ۷۰–۱۲۰ روز • زمینی ۴۵–۶۰ روز",
+    url: "https://www.alibaba.com/product-detail/subject_1600464289244.html"
+  },
+  193: {
+    cat: "machine", catLabel: "دستگاه‌های صنعتی",
+    fa: "دستگاه تولید لولهٔ PVC/UPVC — داکت برق، آبرسانی، آبیاری",
+    en: "PVC UPVC Electric Conduit Water Supply Irrigation Plumbing Pipes Making Machine",
+    badge: "لولهٔ برق و آبرسانی",
+    price: "$18,000", unit: "قیمت هر دستگاه",
+    tiers: [[1, "$18,000"], [2, "$17,000"]],
+    moq: "۱ دستگاه",
+    chips: ["PVC و UPVC", "داکت برق", "آبرسانی و آبیاری", "دو ماردونه"],
+    imgs: [
+      "https://s.alicdn.com/@sc04/kf/Hcba885b6959048b19b456b12d55b30531.png_960x960q80.jpg",
+      "https://s.alicdn.com/@sc04/kf/H4308de0f0d6a4c5cbca236bd81addaebv.jpg_960x960q80.jpg",
+      "https://s.alicdn.com/@sc04/kf/Hec7533e0f4ae4c01b560be2da34272d2o.jpg_960x960q80.jpg"
+    ],
+    specs: [
+      ["پلاستیک فرآوری‌شده", "PVC"], ["کاربرد", "لوله"], ["نوع اکسترودر", "دو ماردونه"],
+      ["نسبت L/D", "۲۲:۱"], ["ولتاژ", "۳۸۰ ولت"], ["جنس ماردون", "38CrMoALA"]
+    ],
+    desc: "دستگاه تولید لوله‌های PVC و UPVC برای داکت برق، سیستم‌های آبرسانی و آبیاری؛ اکسترودر دو ماردونه با جنس ماردون 38CrMoALA.",
+    supplier: "Qingdao Topway Machinery Technology Co., Ltd.",
+    ship: "ارسال تا درب فروشگاه • دریایی ۷۰–۱۲۰ روز • زمینی ۴۵–۶۰ روز",
+    url: "https://www.alibaba.com/product-detail/subject_1601855415844.html"
+  },
+  192: {
+    cat: "machine", catLabel: "دستگاه‌های صنعتی",
+    fa: "اکسترودر شیلنگ PVC تک‌ماردون پرسرعت — لولهٔ گاز و نرم",
+    en: "High Speed Single Screw Fully Automatic PVC Hose Extruder for Gas Pipe and Soft PVC Tube",
+    badge: "تک‌ماردون پرسرعت",
+    price: "$26,000", unit: "قیمت هر دستگاه",
+    tiers: [[1, "$26,000"], [9, "$10,000"]],
+    moq: "۱ دستگاه",
+    chips: ["تک‌ماردون", "لولهٔ گاز", "گواهی CE", "ولتاژ ۲۲۰/۳۸۰"],
+    imgs: [
+      "https://s.alicdn.com/@sc04/kf/H70810cd67d72439da9cc6c45a8d35b43x.jpg_960x960q80.jpg",
+      "https://s.alicdn.com/@sc04/kf/H6b73a69703b349038729cb519e579705Z.jpg_960x960q80.jpg",
+      "https://s.alicdn.com/@sc04/kf/H0565da855efd48e4bcf252abf2515193h.jpg_960x960q80.jpg"
+    ],
+    specs: [
+      ["پلاستیک فرآوری‌شده", "PVC"], ["کاربرد", "لوله"], ["نوع اکسترودر", "تک‌ماردون"],
+      ["قطر ماردون", "۵۵ میلی‌متر"], ["نسبت L/D", "۲۸:۱"], ["ولتاژ", "۲۲۰/۳۸۰ ولت ۵۰ هرتز"]
+    ],
+    desc: "اکسترودر پرسرعت تک‌ماردون با گیربکس و موتور برند برای تولید لولهٔ گاز و لوله‌های نرم PVC؛ کاملاً خودکار با گواهی CE.",
+    supplier: "Foshan Nanhai Jingdong Machinery Co., Ltd.",
+    ship: "ارسال تا درب فروشگاه • دریایی ۷۰–۱۲۰ روز • زمینی ۴۵–۶۰ روز",
+    url: "https://www.alibaba.com/product-detail/subject_1601229614981.html"
+  },
+  194: {
+    cat: "machine", catLabel: "دستگاه‌های صنعتی",
+    fa: "خط تولید لولهٔ PVC دوبل داکت — اکسترودر ماردون مخروطی",
+    en: "Plastic Pipe Making Machine PVC Double Conduit Pipe Extruder Production Line",
+    badge: "داکت دوبل",
+    price: "$45,000", unit: "قیمت هر خط",
+    tiers: [[1, "$45,000"]],
+    moq: "۱ دستگاه",
+    chips: ["دو ماردونه", "ماردون 38CrMoALA", "خروجی ۱۰۰-۱۰۰۰ کیلو", "ولتاژ سفارشی"],
+    imgs: [
+      "https://s.alicdn.com/@sc04/kf/H3460de855b3f492298c37256fc8303b2j.png_960x960q80.jpg",
+      "https://s.alicdn.com/@sc04/kf/H4996811287cb49a6a0672b7e48c1f48df.jpg_960x960q80.jpg",
+      "https://s.alicdn.com/@sc04/kf/H9e588490c2eb4c8f880b0e6c4cbe372dg.png_960x960q80.jpg"
+    ],
+    specs: [
+      ["پلاستیک فرآوری‌شده", "PVC"], ["کاربرد", "لوله"], ["نوع اکسترودر", "دو ماردونه"],
+      ["قطر ماردون", "۶۵ میلی‌متر"], ["ولتاژ", "۳۸۰ ولت ۵۰ هرتز سه‌فاز یا سفارشی"], ["جنس ماردون", "38CrMoALA"]
+    ],
+    desc: "خط تولید لولهٔ PVC دوبل داکت با اکسترودر ماردون مخروطی؛ خروجی ۱۰۰ تا ۱۰۰۰ کیلوگرم بر ساعت و ماردون مقاوم 38CrMoALA.",
+    supplier: "Zhangjiagang Sevenstars Machinery Co., Ltd.",
+    ship: "ارسال تا درب فروشگاه • دریایی ۷۰–۱۲۰ روز • زمینی ۴۵–۶۰ روز",
+    url: "https://www.alibaba.com/product-detail/subject_1601373252802.html"
+  },
+  197: {
+    cat: "machine", catLabel: "دستگاه‌های صنعتی",
+    fa: "دستگاه پرس پرچ و نصب مهرهٔ PEM — ورق فلزی M3 تا M10",
+    en: "M3-M10 80kn 100kn Riveting Press PEM Nut Sheet Metal Fastener Insertion Machine",
+    badge: "پرچ PEM ۱۰۰ کیلونیوتن",
+    price: "$2,580", unit: "قیمت هر دستگاه",
+    tiers: [[1, "$2,580"], [10, "$2,190"]],
+    moq: "۱ دستگاه",
+    chips: ["پنوماتیک", "M3 تا M10", "گارانتی ۱ ساله", "ویدیو بازرسی"],
+    imgs: [
+      "https://s.alicdn.com/@sc04/kf/H54aab3376e994d389a6af88311333f624.png_960x960q80.jpg",
+      "https://s.alicdn.com/@sc04/kf/Hee52b6eccdf04f24a45e9feeb53ac7c4Y.jpg_960x960q80.jpg",
+      "https://s.alicdn.com/@sc04/kf/H5ea532ac502246c0b08858cb60b9c6bdQ.jpg_960x960q80.jpg"
+    ],
+    specs: [
+      ["نوع دستگاه", "پرس پرچ پنوماتیک"], ["خاستگاه", "جیانگ‌سو چین"], ["منبع قدرت", "پنوماتیک"],
+      ["گارانتی", "۱ ساله"], ["توان", "۰.۵ کیلووات"], ["بازرسی خروجی", "ویدیو ارائه می‌شود"]
+    ],
+    desc: "پرس پرچ پنوماتیک برای نصب مهره‌ها و اتصالات PEM روی ورق فلزی در سایزهای M3 تا M10 با نیروی ۸۰ تا ۱۰۰ کیلونیوتن.",
+    supplier: "Tiger Equipment Co., Ltd.",
+    ship: "ارسال تا درب فروشگاه • دریایی ۷۰–۱۲۰ روز • زمینی ۴۵–۶۰ روز",
+    url: "https://www.alibaba.com/product-detail/subject_1602037890922.html"
+  },
+  196: {
+    cat: "machine", catLabel: "دستگاه‌های صنعتی",
+    fa: "خط تولید لولهٔ PVC آبرسانی ۱/۲ تا ۶ اینچ — ماردون مخروطی دوبل",
+    en: "PVC Pipe 1/2 to 6 Inch Water Supply Plumbing Production Machine Line Conical Double Screws",
+    badge: "لولهٔ آبرسانی ۶ اینچ",
+    price: "از $24,000", unit: "قیمت هر خط (بسته به پیکربندی: $24,000 تا $30,000)",
+    tiers: [["سفارش عمده", "$24,000 – $30,000 / دستگاه"]],
+    moq: "۱ دستگاه",
+    chips: ["آبرسانی", "ماردون مخروطی دوبل", "گواهی CE", "ولتاژ ۳۸۰"],
+    imgs: [
+      "https://s.alicdn.com/@sc04/kf/H910d2662df644315a6dde302b3cb37c7j.png_960x960q80.jpg",
+      "https://s.alicdn.com/@sc04/kf/H39cb0d6b8a4d46c08ff1559c19e8ece4P.png_960x960q80.jpg",
+      "https://s.alicdn.com/@sc04/kf/Hd38a17899e994d91bdcd343d26533a9eM.png_960x960q80.jpg"
+    ],
+    specs: [
+      ["پلاستیک فرآوری‌شده", "PVC"], ["کاربرد", "لوله"], ["نوع اکسترودر", "دو ماردونه"],
+      ["قطر ماردون", "۶۵ میلی‌متر"], ["نسبت L/D", "۱۳۲"], ["ولتاژ", "۳۸۰ ولت"]
+    ],
+    desc: "خط تولید لوله‌های PVC آبرسانی از ۱/۲ تا ۶ اینچ با اکسترودر ماردون مخروطی دوبل؛ گواهی CE و مناسب تأسیسات لوله‌کشی.",
+    supplier: "QINGDAO FULLWIN MACHINERY CO., LTD.",
+    ship: "ارسال تا درب فروشگاه • دریایی ۷۰–۱۲۰ روز • زمینی ۴۵–۶۰ روز",
+    url: "https://www.alibaba.com/product-detail/subject_1601956965024.html"
+  },
+  198: {
+    cat: "machine", catLabel: "دستگاه‌های صنعتی",
+    fa: "دستگاه پرس بریکت‌سازی برادهٔ فلزی — بازیافت ضایعات",
+    en: "Metal Processing Industry Waste Metal Shavings Recycling Briquetting Press Machine",
+    badge: "بریکت برادهٔ فلزی",
+    price: "$11,000", unit: "قیمت هر دستگاه",
+    tiers: [[1, "$11,000"], [2, "$10,500"], [3, "$9,800"]],
+    moq: "۱ دستگاه",
+    chips: ["PLC", "بازیافت براده", "گواهی CE", "گارانتی ۱ ساله"],
+    imgs: [
+      "https://s.alicdn.com/@sc04/kf/H84a1c535351d42d5bb29ea54fe243800u.jpg_960x960q80.jpg",
+      "https://s.alicdn.com/@sc04/kf/H5a84414afe714b28a5e41b57d1e0f5a0Q.jpg_960x960q80.jpg",
+      "https://s.alicdn.com/@sc04/kf/H3d4b5e53ee1c4dffa84b3da5afdfcfdeG.jpg_960x960q80.jpg"
+    ],
+    specs: [
+      ["بازرسی خروجی", "ویدیو ارائه می‌شود"], ["وزن", "۱۰۰۰ کیلوگرم"], ["گزارش تست", "ارائه می‌شود"],
+      ["اجزای اصلی", "PLC"], ["خاستگاه", "چین"], ["گارانتی", "۱ ساله"]
+    ],
+    desc: "پرس بریکت‌سازی برای بازیافت براده‌ها و ضایعات فلزی صنایع فلزکاری با کنترل PLC؛ کاهش حجم ضایعات و آماده‌سازی برای ذوب مجدد.",
+    supplier: "Jiangyin Aupu Machinery Co., Ltd.",
+    ship: "ارسال تا درب فروشگاه • دریایی ۷۰–۱۲۰ روز • زمینی ۴۵–۶۰ روز",
+    url: "https://www.alibaba.com/product-detail/subject_1600968289690.html"
+  },
+  195: {
+    cat: "machine", catLabel: "دستگاه‌های صنعتی",
+    fa: "دستگاه برش لولهٔ خودکار چرخ‌دنده‌ای — استیل، PVC، آلومینیوم",
+    en: "Automatic Gear-Driven Stainless Steel PVC Aluminum Alloy Metal Pipe Tube Cutting Machine",
+    badge: "برش خودکار ۴ میلی‌متر",
+    price: "$1,200", unit: "قیمت هر دستگاه",
+    tiers: [[1, "$1,200"]],
+    moq: "۱ دستگاه",
+    chips: ["خودکار", "چند ماده‌ای", "ضخامت ۴ میلی‌متر", "گارانتی ۱ ساله"],
+    imgs: [
+      "https://s.alicdn.com/@sc04/kf/H4df5c3ca04454fbeb4bba31a7da7efa0w.jpg_960x960q80.jpg",
+      "https://s.alicdn.com/@sc04/kf/Hc7ca172d88d84a949259fa8ecfb52d53I.jpg_960x960q80.jpg",
+      "https://s.alicdn.com/@sc04/kf/Hae2fb7a0f4334a6bb239b7f90a878f394.jpg_960x960q80.jpg"
+    ],
+    specs: [
+      ["مواد قابل برش", "برنج/مس، آلومینیوم، استیل، فولاد کربنی، پلاستیک، PVC"], ["اتوماسیون", "خودکار"],
+      ["ضخامت برش", "۴ میلی‌متر"], ["ولتاژ", "۲۲۰/۳۸۰ ولت"], ["گارانتی", "۱ ساله"], ["توان نامی", "۲.۴ کیلووات"]
+    ],
+    desc: "دستگاه برش لولهٔ خودکار چرخ‌دنده‌ای برای استیل، PVC، آلومینیوم، مس و فولاد کربنی با ضخامت برش ۴ میلی‌متر.",
+    supplier: "Zhangjiagang Heshun Machinery Manufacturer Co., Ltd.",
+    ship: "ارسال تا درب فروشگاه • دریایی ۷۰–۱۲۰ روز • زمینی ۴۵–۶۰ روز",
+    url: "https://www.alibaba.com/product-detail/subject_1601536058483.html"
+  },
+  200: {
+    cat: "machine", catLabel: "دستگاه‌های صنعتی",
+    fa: "دستگاه دایکست چدنی هیدرولیک PLC — قالب‌گیری قابلمهٔ چدنی",
+    en: "Foundry PLC Hydraulic Cast Iron Molding Cold Chamber Die Casting Machine for Cast Iron Pot Blanks",
+    badge: "دایکست چدنی PLC",
+    price: "از $8,599", unit: "قیمت هر دستگاه (بسته به مدل: $8,599 تا $15,999)",
+    tiers: [["سفارش عمده", "$8,599 – $15,999 / دستگاه"]],
+    moq: "۱۰ دستگاه",
+    chips: ["PLC", "هیدرولیک", "چدن خالص", "ظرفیت ۹۰-۱۲۰ ثانیه"],
+    imgs: [
+      "https://s.alicdn.com/@sc04/kf/Hcafd7062143249afae410750315adcb56.png_960x960q80.jpg",
+      "https://s.alicdn.com/@sc04/kf/H41fb4c1ba4a240daa2f3905464a47a61W.png_960x960q80.jpg",
+      "https://s.alicdn.com/@sc04/kf/H528dc708ebc647e492dd44ad0a70de01Z.png_960x960q80.jpg"
+    ],
+    specs: [
+      ["ابعاد", "۱۶۵ × ۷۰ × ۱۸۳ سانتی‌متر"], ["ماشین‌آلات کلیدی", "ریخته‌گری فلز"], ["خاستگاه", "هنان چین"],
+      ["ولتاژ", "۳۸۰ ولت"], ["ظرفیت", "۹۰ تا ۱۲۰ ثانیه بر قابلمه"], ["درجهٔ خودکار", "خودکار"]
+    ],
+    desc: "دستگاه دایکست اتاق سرد هیدرولیک با کنترل PLC برای قالب‌گیری بدنهٔ قابلمه‌های چدنی در ریخته‌گری‌ها؛ ظرفیت ۹۰ تا ۱۲۰ ثانیه برای هر قابلمه.",
+    supplier: "Henan Panda Industrial Co., Ltd.",
+    ship: "ارسال تا درب فروشگاه • دریایی ۷۰–۱۲۰ روز • زمینی ۴۵–۶۰ روز",
+    url: "https://www.alibaba.com/product-detail/subject_1601853344843.html"
+  },
+  199: {
+    cat: "machine", catLabel: "دستگاه‌های صنعتی",
+    fa: "پرس هیدرولیک چهارستونی JIANHA — قالب‌گیری پودر سرامیک",
+    en: "JIANHA 4 Columns Hydraulic Press Machine Ceramic Powder Molding Press",
+    badge: "چهارستونی ۲۰۰ کیلونیوتن",
+    price: "$6,800", unit: "قیمت هر دستگاه",
+    tiers: [[1, "$6,800"], [2, "$5,800"]],
+    moq: "۱ دستگاه",
+    chips: ["چهارستونی", "پودر سرامیک", "گارانتی ۲ ساله", "گواهی CE"],
+    imgs: [
+      "https://s.alicdn.com/@sc04/kf/Hba633b977b474a99a5e29bdf65a528ccg.jpg_960x960q80.jpg",
+      "https://s.alicdn.com/@sc04/kf/Hf107dac789884499a8a5508d31ff664b3.jpg_960x960q80.jpg",
+      "https://s.alicdn.com/@sc04/kf/H5137f134c20d4cdcb93f2de60c4253bcC.jpg_960x960q80.jpg"
+    ],
+    specs: [
+      ["نوع دستگاه", "پرس هیدرولیک چهارستونی سه‌تیر"], ["کورس لغزنده", "۴۰۰ میلی‌متر"], ["نیروی فشار", "۲۰۰ کیلونیوتن"],
+      ["ولتاژ", "۲۲۰/۳۱۵/۴۸۰ ولت"], ["نیروی برگشت", "۵۰ کیلونیوتن"], ["گارانتی", "۲ ساله"]
+    ],
+    desc: "پرس هیدرولیک چهارستونی JIANHA برای قالب‌گیری پودر سرامیک و محصولات متالورژی؛ نیروی فشار ۲۰۰ کیلونیوتن با گارانتی دو ساله.",
+    supplier: "Shandong Jianha Baofa Heavy Industry Machinery Co., Ltd.",
+    ship: "ارسال تا درب فروشگاه • دریایی ۷۰–۱۲۰ روز • زمینی ۴۵–۶۰ روز",
+    url: "https://www.alibaba.com/product-detail/subject_1601562075927.html"
+  },
+  201: {
+    cat: "machine", catLabel: "دستگاه‌های صنعتی",
+    fa: "برش‌ور آبی CNC پنج‌محوره — فلز، سنگ، شیشه، فوم",
+    en: "Multifunction CNC 3D 5 Axis Water Jet Cutter for Metal Stone Glass Rubber Foam",
+    badge: "واترجت ۵ محوره",
+    price: "از $33,000", unit: "قیمت هر دستگاه (بسته به مدل: $33,000 تا $45,000)",
+    tiers: [["سفارش عمده", "$33,000 – $45,000 / دستگاه"]],
+    moq: "۱ دستگاه",
+    chips: ["۵ محور CNC", "دقت ±۰.۰۱", "میز ۲×۱.۵ متر", "گواهی CE"],
+    imgs: [
+      "https://s.alicdn.com/@sc04/kf/Hd2bf447eac854665974372a74ea28d7as.jpg_960x960q80.jpg",
+      "https://s.alicdn.com/@sc04/kf/Had21723cbe6f4f80bea2f1d6d83de7eaR.jpg_960x960q80.jpg",
+      "https://s.alicdn.com/@sc04/kf/H04b20cacbb544f9f8f189842d977cb93a.jpg_960x960q80.jpg"
+    ],
+    specs: [
+      ["خاستگاه", "لیائونینگ چین"], ["تکرارپذیری", "±۰.۰۱ میلی‌متر"], ["طول میز X", "۲۰۰۰ میلی‌متر"],
+      ["ولتاژ", "۳۸۰ ولت"], ["تعداد محورها", "۵"], ["طول میز Y", "۱۵۰۰ میلی‌متر"]
+    ],
+    desc: "دستگاه برش جت آبی چندکارهٔ CNC سه‌بعدی پنج‌محوره برای برش فلز، سنگ، شیشه، لاستیک و فوم با دقت تکرارپذیری ±۰.۰۱ میلی‌متر.",
+    supplier: "Liaoning Wanlin Technology Co., Ltd.",
+    ship: "ارسال تا درب فروشگاه • دریایی ۷۰–۱۲۰ روز • زمینی ۴۵–۶۰ روز",
+    url: "https://www.alibaba.com/product-detail/subject_62487199797.html"
+  },
+  202: {
+    cat: "machine", catLabel: "دستگاه‌های صنعتی",
+    fa: "دستگاه واترجت برش بتن و آلومینیوم — هیدروجتینگ",
+    en: "2027 Hydro Jetting Machine Water Jet Concrete Cutting Machine Aluminum Waterjet Cutter",
+    badge: "واترجت بتن",
+    price: "$990", unit: "قیمت هر دستگاه",
+    tiers: [[10, "$990"], [15, "$790"], [20, "$490"]],
+    moq: "۱۰ دستگاه",
+    chips: ["۵ محور", "دقت ±۰.۰۰۱", "میز ۴×۲ متر", "گواهی CE"],
+    imgs: [
+      "https://s.alicdn.com/@sc04/kf/H1fc51e79ced04ebf9c5ddbe2d2567106X.png_960x960q80.jpg",
+      "https://s.alicdn.com/@sc04/kf/Hc7e8a4109e5a4cbb9508ec438ef7b7b3Z.jpg_960x960q80.jpg",
+      "https://s.alicdn.com/@sc04/kf/Hebbfdf13e4ae4cb49642eb61d74df2cf6.jpg_960x960q80.jpg"
+    ],
+    specs: [
+      ["خاستگاه", "شاندونگ چین"], ["تکرارپذیری", "±۰.۰۰۱ میلی‌متر"], ["طول میز X", "۴۰۰۰ میلی‌متر"],
+      ["ولتاژ", "سه‌فاز AC ۳۸۰ ولت ۵۰ هرتز"], ["تعداد محورها", "۵"], ["طول میز Y", "۲۰۰۰ میلی‌متر"]
+    ],
+    desc: "دستگاه هیدروجتینگ پنج‌محوره برای برش بتن و آلومینیوم با فشار آب؛ میز بزرگ ۴×۲ متر و دقت تکرارپذیری ±۰.۰۰۱ میلی‌متر.",
+    supplier: "Shandong Forsun CNC Machinery Co.,Ltd",
+    ship: "ارسال تا درب فروشگاه • دریایی ۷۰–۱۲۰ روز • زمینی ۴۵–۶۰ روز",
+    url: "https://www.alibaba.com/product-detail/subject_1601913810029.html"
+  },
+  203: {
+    cat: "machine", catLabel: "دستگاه‌های صنعتی",
+    fa: "تراش CNC چوب ۱۲۲۰ اقتصادی — نردهٔ پله و طراحی چوب",
+    en: "1220 Economical CNC Wood Turning Lathe Machine for Stair Railing Wood Design",
+    badge: "تراش CNC چوب ۱۲۲۰",
+    price: "$3,200", unit: "قیمت هر دستگاه",
+    tiers: [[1, "$3,200"]],
+    moq: "۱ دستگاه",
+    chips: ["CNC چوب", "نردهٔ پله", "گارانتی ۱ ساله", "ولتاژ ۲۲۰/۳۸۰"],
+    imgs: [
+      "https://s.alicdn.com/@sc04/kf/Hffdd8b4e934b4939bcc5a9eb10d903fba.jpg_960x960q80.jpg",
+      "https://s.alicdn.com/@sc04/kf/H6ee61ded18c74fa0a16460599b3e4f17I.png_960x960q80.jpg",
+      "https://s.alicdn.com/@sc04/kf/H030a3884053c42db93b6c51e897df9bcw.jpg_960x960q80.jpg"
+    ],
+    specs: [
+      ["خاستگاه", "شاندونگ چین"], ["حداکثر قطر گردش", "۲۰۰ میلی‌متر"], ["حداکثر طول قطعه", "۱۲۰۰ میلی‌متر"],
+      ["گارانتی", "۱ ساله"], ["ولتاژ", "۲۲۰/۳۸۰ ولت"], ["حداکثر طول تراش", "۱۲۰۰ میلی‌متر"]
+    ],
+    desc: "تراش CNC چوب اقتصادی مدل ۱۲۲۰ برای تراش نردهٔ پله، پایهٔ مبلمان و طراحی‌های چوبی؛ حداکثر طول کار ۱۲۰۰ میلی‌متر.",
+    supplier: "Jinan GoodCut CNC Machinery Co., Ltd.",
+    ship: "ارسال تا درب فروشگاه • دریایی ۷۰–۱۲۰ روز • زمینی ۴۵–۶۰ روز",
+    url: "https://www.alibaba.com/product-detail/subject_1600713740559.html"
+  },
+  204: {
+    cat: "machine", catLabel: "دستگاه‌های صنعتی",
+    fa: "خط اکستروژن پرسرعت دیوارپوش PVC/WPC — ۶ متر بر دقیقه",
+    en: "6m/min 160mm Twin Screw PVC/WPC Wall Panel High Speed Extrusion Production Line",
+    badge: "دیوارپوش ۶ متر بر دقیقه",
+    price: "از $21,000", unit: "قیمت هر خط (بسته به پیکربندی: $21,000 تا $36,000)",
+    tiers: [["سفارش عمده", "$21,000 – $36,000 / دستگاه"]],
+    moq: "۱ دستگاه",
+    chips: ["PVC و WPC", "دو ماردونه", "سرعت ۶ متر بر دقیقه", "انطباق اروپایی"],
+    imgs: [
+      "https://s.alicdn.com/@sc04/kf/H56a433340ae246d3baaaef4a7e9b465dX.jpg_960x960q80.jpg",
+      "https://s.alicdn.com/@sc04/kf/Hdfb1bf8380104c07ac148efff66a23d2n.jpg_960x960q80.jpg",
+      "https://s.alicdn.com/@sc04/kf/H6038790a06464a699dbd67ef9fad5ffe8.jpg_960x960q80.jpg"
+    ],
+    specs: [
+      ["پلاستیک فرآوری‌شده", "PVC، WPC"], ["کاربرد", "پروفیل"], ["نوع اکسترودر", "دو ماردونه"],
+      ["قطر ماردون", "۶۵/۱۳۲"], ["نسبت L/D", "۳۳:۱"], ["ولتاژ", "۳۸۰/۲۲۰/۴۴۰ ولت، ۵۰/۶۰ هرتز سه‌فاز"]
+    ],
+    desc: "خط اکستروژن پرسرعت دیوارپوش PVC و WPC با سرعت ۶ متر بر دقیقه؛ اکسترودر دو ماردونه و انطباق با استانداردهای ماشین‌آلات اروپا.",
+    supplier: "Zhangjiagang Xinhe Machinery Co., Ltd.",
+    ship: "ارسال تا درب فروشگاه • دریایی ۷۰–۱۲۰ روز • زمینی ۴۵–۶۰ روز",
+    url: "https://www.alibaba.com/product-detail/subject_1601617895562.html"
+  },
+  205: {
+    cat: "tool", catLabel: "ابزار و تجهیزات",
+    fa: "آچار ضربه‌ای شارژی برس‌لس ۲۱ ولت ۳۵۰ نیوتن‌متر — درایو ۱/۲ اینچ",
+    en: "21V 350Nm Brushless Cordless Impact Wrench 1/2 Inch Square Drive Lithium-Ion Battery",
+    badge: "برس‌لس ۳۵۰ نیوتن‌متر",
+    price: "$16.50", unit: "قیمت هر عدد",
+    tiers: [[1, "$16.50"], [50, "$15.50"], [200, "$14.50"]],
+    moq: "۲٬۰۰۰ عدد",
+    chips: ["برس‌لس", "۲۱ ولت لیتیوم‌یون", "۳۵۰ نیوتن‌متر", "خدمات خودرویی"],
+    imgs: [
+      "https://s.alicdn.com/@sc04/kf/H34ed2d8e1cc2445ba8b6f2540ec6023eL.jpg_960x960q80.jpg",
+      "https://s.alicdn.com/@sc04/kf/H9d8584c762584732a7681f26e67c734d7.jpg_960x960q80.jpg",
+      "https://s.alicdn.com/@sc04/kf/H19a43447870a4673926d2cdaa61a8dd3q.jpg_960x960q80.jpg"
+    ],
+    specs: [
+      ["درجه", "صنعتی، حرفه‌ای"], ["نوع", "آچار ضربه‌ای"], ["پشتیبانی سفارشی", "ODM، OEM"],
+      ["گارانتی", "۱ ساله"], ["مدل", "W112143"], ["خاستگاه", "چین"]
+    ],
+    desc: "آچار ضربه‌ای شارژی ۲۱ ولت با موتور برس‌لس و گشتاور ۳۵۰ نیوتن‌متر، درایو مربعی ۱/۲ اینچ؛ مناسب تعویض لاستیک و تعمیرات خودرو.",
+    supplier: "Toolvance (Chengdu) Industry and Trade Co., Ltd.",
+    ship: "ارسال تا درب فروشگاه • دریایی ۷۰–۱۲۰ روز • زمینی ۴۵–۶۰ روز",
+    url: "https://www.alibaba.com/product-detail/subject_1602028280093.html"
+  },
+  206: {
+    cat: "tool", catLabel: "ابزار و تجهیزات",
+    fa: "پیچ‌گوشتی ضربه‌ای شارژی برس‌لس ۱۸۰ نیوتن‌متر — ست مته",
+    en: "180Nm Brushless Impact Driver 1/4 Hex Quick Release 3 Speed 3600 RPM Cordless Screwdriver",
+    badge: "برس‌لس ۱۸۰ نیوتن‌متر",
+    price: "$24.50", unit: "قیمت هر عدد",
+    tiers: [[5, "$24.50"], [50, "$23.50"], [200, "$22"]],
+    moq: "۲٬۰۰۰ عدد",
+    chips: ["برس‌لس", "سه‌سرعته", "۱/۴ اینچ شش‌گوش", "ست مته"],
+    imgs: [
+      "https://s.alicdn.com/@sc04/kf/H02bdc41ff738426b9529c079b80ea184V.jpg_960x960q80.jpg",
+      "https://s.alicdn.com/@sc04/kf/Hc634c9a0042647e8ab61f8ef102e5605m.jpg_960x960q80.jpg",
+      "https://s.alicdn.com/@sc04/kf/H2f0c4d3b778147b394ef02476a161d54Y.jpg_960x960q80.jpg"
+    ],
+    specs: [
+      ["درجه", "حرفه‌ای"], ["ولتاژ", "۲۱ ولت"], ["نوع موتور", "برس‌لس"],
+      ["کاربرد", "ساختمان، خودرو، چوب، فلز"], ["حداکثر گشتاور", "۱۸۰ نیوتن‌متر"], ["ظرفیت باتری", "۲.۰/۴.۰ آمپرساعت"]
+    ],
+    desc: "پیچ‌گوشتی ضربه‌ای شارژی برس‌لس ۲۱ ولت با گشتاور ۱۸۰ نیوتن‌متر، سه سرعت و سه نظام شش‌گوش ۱/۴ اینچ با رهاسازی سریع؛ همراه ست مته برای نجاری.",
+    supplier: "Toolvance (Chengdu) Industry and Trade Co., Ltd.",
+    ship: "ارسال تا درب فروشگاه • دریایی ۷۰–۱۲۰ روز • زمینی ۴۵–۶۰ روز",
+    url: "https://www.alibaba.com/product-detail/subject_1602029050138.html"
+  },
+  /*__NEXT__*/
 };
 
 /* دسته‌بندی‌های فیلتر */
@@ -2489,10 +4952,14 @@ const CATEGORIES = [
   { key: "tool:tool", label: "ابزار و تجهیزات", parent: "tool", cat: "tool" },
   { key: "tool:plier", label: "انبرها", parent: "tool", cat: "plier" },
   { key: "tool:wrench", label: "آچارها", parent: "tool", cat: "wrench" },
+  { key: "tool:valve", label: "شیرالات", parent: "tool", cat: "valve" },
   { key: "machine", label: "دستگاه‌های صنعتی" },
   { key: "foam", label: "فوم" },
   { key: "resin", label: "رزین‌ها و ایزوگام" },
   { key: "panel", label: "پنل‌های PVC" },
   { key: "filter", label: "فیلترهای آب" },
-  { key: "elevator", label: "آسانسور" }
+  { key: "elevator", label: "آسانسور" },
+  { key: "kitchen", label: "آشپزخانه" },
+  { key: "hvac", label: "گرمایش و سرمایش" },
+  { key: "stone", label: "صنعت سنگ و بتن" }
 ];
