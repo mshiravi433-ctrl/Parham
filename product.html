@@ -3,8 +3,9 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>جزئیات محصول | زرنگار</title>
-<meta name="description" content="مشخصات فنی، تصاویر و قیمت دلاری محصولات صنعتی وارداتی زرنگار.">
+<title>جزئیات محصول | بازرگانی پرهام (شیروی)</title>
+<meta name="description" content="مشخصات فنی، تصاویر و قیمت دلاری محصولات صنعتی وارداتی بازرگانی پرهام (شیروی).">
+<link rel="icon" type="image/svg+xml" href="logo.svg">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@300;400;500;700;900&display=swap" rel="stylesheet">
@@ -150,8 +151,8 @@ footer{margin-top:60px;padding:34px 0 10px;border-top:1px solid rgba(255,255,255
 
 <header class="top wrap">
   <a class="brand" href="index.html">
-    <span class="brand-mark">ز</span>
-    <span class="brand-name">زرنگار<small>ZARNEGAR</small></span>
+    <img class="brand-mark" src="logo.svg" alt="لوگوی بازرگانی پرهام شیروی" width="44" height="44">
+    <span class="brand-name">بازرگانی پرهام (شیروی)<small>PARHAM SHIRAVI</small></span>
   </a>
   <a class="btn ghost small" href="index.html#products">بازگشت به محصولات</a>
 </header>
@@ -193,7 +194,7 @@ footer{margin-top:60px;padding:34px 0 10px;border-top:1px solid rgba(255,255,255
       </div>
 
       <div class="actions">
-        <a class="btn gold" id="orderBtn" href="#">ثبت سفارش / درخواست پیش‌فاکتور</a>
+        <a class="btn gold" id="orderBtn" href="#">ثبت سفارش و دریافت شمارهٔ پیگیری</a>
         <a class="btn ghost" id="srcBtn" href="#" target="_blank" rel="noopener">مشاهدهٔ صفحهٔ اصلی محصول ↗</a>
       </div>
 
@@ -216,7 +217,7 @@ footer{margin-top:60px;padding:34px 0 10px;border-top:1px solid rgba(255,255,255
     <div class="card desc" id="desc"></div>
     <div class="ship-note">
       <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><circle cx="12" cy="12" r="9"/><path d="M12 8v5"/><path d="M12 16h.01"/></svg>
-      <span>قیمت‌ها به دلار آمریکا و بر مبنای تحویل عمده است؛ برای سفارش‌های بالاتر، تخفیف پلکانی اعمال می‌شود.</span>
+      <span>قیمت‌ها به دلار آمریکا و بر مبنای تحویل عمده و بدون احتساب کارمزد و ارسال است؛ برای سفارش‌های بالاتر، تخفیف پلکانی اعمال می‌شود.</span>
     </div>
   </section>
 </main>
@@ -224,10 +225,11 @@ footer{margin-top:60px;padding:34px 0 10px;border-top:1px solid rgba(255,255,255
 <footer>
   <div class="wrap foot">
     <a class="brand" href="index.html">
-      <span class="brand-mark">ز</span>
-      <span class="brand-name">زرنگار<small>ZARNEGAR</small></span>
+      <img class="brand-mark" src="logo.svg" alt="لوگوی بازرگانی پرهام شیروی" width="44" height="44">
+      <span class="brand-name">بازرگانی پرهام (شیروی)<small>PARHAM SHIRAVI</small></span>
     </a>
-    <p class="copy">© ۲۰۲۶ زرنگار — تأمین محصولات صنعتی وارداتی.</p>
+    <p class="copy">© ۱۴۰۵ بازرگانی پرهام (شیروی) — تأمین محصولات صنعتی وارداتی.<br>
+      قیمت‌ها بدون احتساب کارمزد و ارسال می‌باشد.</p>
   </div>
 </footer>
 
@@ -248,9 +250,9 @@ footer{margin-top:60px;padding:34px 0 10px;border-top:1px solid rgba(255,255,255
     <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"><path d="M12 3l2.2 6.2L20.5 11l-6.3 2L12 19.2 9.8 13 3.5 11l6.3-1.8L12 3Z"/></svg>
     <span>ویژگی‌ها</span>
   </a>
-  <a class="dock-item" href="index.html#contact">
+  <a class="dock-item" href="index.html#request">
     <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a1 1 0 0 1-1 1A16 16 0 0 1 4 5a1 1 0 0 1 1-1Z"/></svg>
-    <span>تماس</span>
+    <span>ثبت درخواست</span>
   </a>
 </nav>
 
@@ -260,7 +262,7 @@ footer{margin-top:60px;padding:34px 0 10px;border-top:1px solid rgba(255,255,255
 const id = new URLSearchParams(location.search).get("id");
 const p = PRODUCTS[id] || PRODUCTS[1];
 
-document.title = p.fa + " | زرنگار";
+document.title = p.fa + " | بازرگانی پرهام (شیروی)";
 document.getElementById("crumbName").textContent = p.fa;
 document.getElementById("faName").textContent = p.fa;
 document.getElementById("enName").textContent = p.en;
@@ -272,7 +274,7 @@ document.getElementById("ship").textContent = p.ship + " • تأمین‌کنن
 document.getElementById("desc").innerHTML = p.desc;
 document.getElementById("srcBtn").href = p.url;
 document.getElementById("orderBtn").href =
-  "mailto:info@zarnegar.de?subject=" + encodeURIComponent("درخواست پیش‌فاکتور — " + p.fa);
+  "index.html?req=" + encodeURIComponent(id) + "#request";
 
 // چیپ‌ها (دسته‌بندی + ویژگی‌ها)
 document.getElementById("chips").innerHTML =
