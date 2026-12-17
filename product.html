@@ -87,6 +87,8 @@ img{max-width:100%;display:block}
 .price-main{display:flex;align-items:baseline;gap:12px}
 .price-main b{font-size:2.15rem;font-weight:900;color:var(--gold-soft);direction:ltr}
 .price-main span{font-size:.85rem;color:var(--muted)}
+.price-toman{font-size:1rem;font-weight:700;color:var(--text)}
+.price-rate{font-size:.78rem;color:var(--muted);line-height:1.8}
 .tiers{width:100%;border-collapse:collapse;font-size:.82rem}
 .tiers th,.tiers td{padding:10px 12px;text-align:right;border-bottom:1px solid rgba(255,255,255,.07)}
 .tiers th{color:var(--muted);font-weight:500;font-size:.76rem}
@@ -195,6 +197,8 @@ footer{margin-top:60px;padding:34px 0 10px;border-top:1px solid rgba(255,255,255
           <b id="priceMain">…</b>
           <span id="priceUnit">…</span>
         </div>
+        <div id="priceToman" class="price-toman" role="status" aria-live="polite">در حال دریافت نرخ تتر نوبیتکس…</div>
+        <div id="priceRate" class="price-rate"></div>
         <table class="tiers">
           <thead><tr><th>تعداد سفارش</th><th>قیمت واحد</th></tr></thead>
           <tbody id="tiers"></tbody>
@@ -269,6 +273,7 @@ footer{margin-top:60px;padding:34px 0 10px;border-top:1px solid rgba(255,255,255
 </button>
 
 <script src="products.js"></script>
+<script src="exchange-rate.js"></script>
 <script>
 // ── رندر صفحه بر اساس ?id= ──
 const id = new URLSearchParams(location.search).get("id");
@@ -281,6 +286,7 @@ document.getElementById("enName").textContent = p.en;
 document.getElementById("badge").textContent = p.badge;
 document.getElementById("priceMain").textContent = p.price;
 document.getElementById("priceUnit").textContent = p.unit;
+showTomanPrice(p.price);
 document.getElementById("moq").textContent = p.moq;
 document.getElementById("ship").textContent = p.ship + " • تأمین‌کننده: " + p.supplier;
 document.getElementById("desc").innerHTML = p.desc;
