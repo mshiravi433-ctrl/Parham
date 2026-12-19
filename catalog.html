@@ -75,15 +75,44 @@ a{color:inherit;text-decoration:none}
   .foot-note{margin:18px 0 0;font-size:8pt}
 }
 @media (max-width:720px){.grid{grid-template-columns:1fr}}
+
+/* Screen catalogue — consistent product cards */
+@media screen{
+  :root{--ink:#edf3ef;--muted:#a8b7b0;--gold:#d8bb82;--gold-deep:#e9d1a1;--line:#ffffff1a;--bg:#101719;--card:#1a2628}
+  body{background:radial-gradient(ellipse at 85% 0%,#314445,transparent 36%),var(--bg);line-height:1.8}
+  .wrap{width:min(1240px,92%)}
+  .bar{background:rgba(15,23,24,.84);border-color:#ffffff18;backdrop-filter:blur(22px)}
+  .bar .wrap{padding:16px 0}.bar strong{font-size:.88rem;color:#d8e3dc}.bar .btns{gap:8px}
+  .btn{border-radius:11px;font-family:inherit;padding:10px 17px;font-size:.8rem}.btn.print{background:#dfc48d;box-shadow:none}.btn.ghost{background:#ffffff08;border-color:#ffffff25;color:#e8deca}
+  .head{padding:65px 0 20px;gap:20px;align-items:center}.head img{width:72px;height:72px}.head h1{font-size:clamp(1.7rem,4vw,3rem);line-height:1.5;letter-spacing:-.035em}.head .sub{color:#bdd0c4;font-size:.92rem;margin-top:7px}.head .sub:before{content:'کاتالوگ دیجیتال / ';color:#d8bb82}
+  .meta{grid-template-columns:repeat(4,minmax(0,1fr));gap:10px;margin:18px 0 58px}.meta .m{background:#ffffff08;border-color:#ffffff16;border-radius:14px;padding:18px;color:var(--muted);font-size:.77rem}.meta .m b{color:#f0e2c2;font-size:.85rem}
+  .group{margin-top:56px}.group>h2{font-size:1.4rem;border:0;padding:0;color:var(--ink);margin-bottom:18px}.group>h2:before{content:'';display:inline-block;vertical-align:middle;width:22px;height:2px;background:var(--gold);margin-left:11px}
+  .grid{grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;align-items:stretch}
+  .p{display:flex;flex-direction:column;gap:0;padding:0;height:390px;border-radius:18px;overflow:hidden;background:linear-gradient(150deg,#263536,#192426);border:1px solid #ffffff18;transition:transform .22s,border-color .22s,box-shadow .22s}
+  .p:hover{transform:translateY(-4px);border-color:#d8bb8280;box-shadow:0 18px 42px #0004}.p:focus-visible,.btn:focus-visible{outline:3px solid #e6c98a;outline-offset:3px}
+  .p img{width:100%;height:190px;object-fit:contain;border-radius:0;background:#e9ebe8;flex-shrink:0}
+  .p .info{display:flex;flex-direction:column;gap:7px;min-width:0;padding:16px 18px;flex:1;overflow:hidden}.p h3{font-size:.92rem;line-height:1.7;display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:2;overflow:hidden;min-height:3.4em}.p .chips{white-space:normal;display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:1;font-size:.74rem;line-height:1.6}.p .foot{margin-top:auto;align-items:end;flex-wrap:nowrap;border-top:1px solid #ffffff12;padding-top:9px}.p .price{color:#ecd49e;font-size:1rem;white-space:nowrap}.p .price small{font-size:.68rem;font-weight:400;color:var(--muted)}.p .moq{font-size:.68rem;text-align:left;line-height:1.5}.p .code{font-size:.66rem;color:#a3b2a9;line-height:1.4}
+  .foot-note{border-color:#d8bb8255;color:var(--muted);padding-top:24px}.foot-note b{color:var(--ink)}.foot-note .map{color:#e9d1a1}.to-top{background:#dfc48d;box-shadow:0 10px 25px #0005}
+  @media(max-width:900px){.meta{grid-template-columns:repeat(2,minmax(0,1fr))}.grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+  @media(max-width:600px){.bar strong{font-size:.75rem}.bar .wrap{gap:8px}.head{padding:43px 0 15px}.head img{width:54px;height:54px}.meta{margin-bottom:38px}.meta .m{padding:12px}.group{margin-top:40px}.group>h2{font-size:1.12rem}.grid{gap:10px}.p{height:334px}.p img{height:145px}.p .info{padding:12px;gap:5px}.p h3{font-size:.8rem}.p .foot{flex-direction:column;align-items:flex-start;gap:3px}.p .moq{text-align:right;font-size:.65rem}.p .price{font-size:.86rem}}
+  @media(max-width:330px){.grid{grid-template-columns:1fr}.p{height:360px}.p img{height:175px}}
+}
+/* Compact, equally sized cards on the printed page. */
+@media print{
+  .grid{grid-template-columns:repeat(2,minmax(0,1fr));grid-auto-rows:34mm;align-items:stretch}
+  .p{height:34mm;overflow:hidden;align-items:flex-start}.p .info{display:flex;flex-direction:column;height:100%;overflow:hidden}.p h3{display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:2;overflow:hidden}.p .foot{margin-top:auto;flex-wrap:nowrap}.p .moq{font-size:7pt}.p .code{font-size:6.8pt}
+}
+
 </style>
 </head>
 <body>
 
 <div class="bar no-print">
   <div class="wrap">
-    <strong>📄 کاتالوگ محصولات — بازرگانی پرهام (شیروی)</strong>
+    <strong>کاتالوگ دیجیتال / بازرگانی پرهام</strong>
     <div class="btns">
-      <button class="btn print" onclick="window.print()">🖨 دریافت PDF / چاپ</button>
+      <button class="btn print" onclick="window.print()">چاپ / ذخیره PDF</button>
+      <a class="btn ghost" href="catalog.pdf" download>دریافت PDF آماده ↓</a>
       <a class="btn ghost" href="index.html">بازگشت به سایت</a>
     </div>
   </div>
@@ -94,7 +123,7 @@ a{color:inherit;text-decoration:none}
     <img src="logo.svg?v=2" alt="لوگوی بازرگانی پرهام شیروی">
     <div>
       <h1>کاتالوگ محصولات صنعتی وارداتی</h1>
-      <div class="sub">بازرگانی پرهام (شیروی) — ۳۰۵ محصول در ۱۶ دسته</div>
+      <div class="sub" id="catalogCount">بازرگانی پرهام (شیروی)</div>
     </div>
   </div>
 
@@ -128,6 +157,7 @@ const ORDER = [
   ['panel','پنل‌های PVC'],['filter','فیلترهای آب'],['elevator','آسانسور'],
   ['kitchen','آشپزخانه'],['hvac','گرمایش و سرمایش'],['stone','صنعت سنگ و بتن'],['auto','صنعت خودرو']
 ];
+document.getElementById('catalogCount').textContent = 'بازرگانی پرهام (شیروی) — ' + new Intl.NumberFormat('fa-IR').format(Object.keys(PRODUCTS).length) + ' محصول';
 function shortUnit(unit){const m=unit.match(/قیمت (هر [^ (]+)/);return m?m[1]:'قیمت';}
 document.getElementById('catalog').innerHTML = ORDER.map(([cat,label])=>{
   const items = Object.entries(PRODUCTS).filter(([,p])=>p.cat===cat);
@@ -137,7 +167,7 @@ document.getElementById('catalog').innerHTML = ORDER.map(([cat,label])=>{
       <a class="p" href="product.html?id=${id}">
         <img src="${p.imgs[0]}" alt="${p.fa}" loading="lazy">
         <div class="info">
-          <h3>${p.fa}</h3>
+          <h3 title="${p.fa}">${p.fa}</h3>
           <div class="chips">${p.chips.slice(0,3).join(' • ')}</div>
           <div class="foot">
             <span class="price">${p.price} <small>${shortUnit(p.unit)}</small></span>
