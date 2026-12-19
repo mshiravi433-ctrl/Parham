@@ -95,5 +95,20 @@ const WEIGHT_REFERENCES = {
   97: { text: "آگهی وزن ناخالص بسته ۱۰ کیلوگرم را ذکر کرده؛ تعداد پنل داخل بسته و پیکربندی COP/LOP باید تأیید شود.", source: "https://www.alibaba.com/product-detail/subject_1601202195145.html" },
   98: { text: "وزن بسته در بخش بررسی‌شده مشخص نیست؛ ابعاد، مدل و وزن ناخالص استعلام شود.", source: "https://www.alibaba.com/product-detail/subject_1601934381654.html" },
   99: { text: "وزن موتور در بخش بررسی‌شده روشن نیست؛ مدل، توان، ظرفیت و وزن ناخالص استعلام شود.", source: "https://www.alibaba.com/product-detail/subject_1601939598799.html" },
-  100: { kg: 3.14, text: "آگهی وزن ناخالص بسته واحد را ۳٫۱۴ کیلوگرم ذکر کرده؛ رنگ، جنس و لوازم ست تأیید شود.", source: "https://www.alibaba.com/product-detail/subject_1601761744870.html" }
+  100: { kg: 3.14, text: "آگهی وزن ناخالص بسته واحد را ۳٫۱۴ کیلوگرم ذکر کرده؛ رنگ، جنس و لوازم ست تأیید شود.", source: "https://www.alibaba.com/product-detail/subject_1601761744870.html" },
+  101: { kg: 8, text: "آگهی وزن ناخالص بسته ۸ کیلوگرم و ابعاد ۱۳۳×۲۷٫۸×۲۶ سانتی‌متر ذکر کرده؛ مدل و محتویات تأیید شود.", source: "https://www.alibaba.com/product-detail/subject_1601772207332.html" },
+  102: { kg: 7, text: "آگهی وزن ناخالص بسته ۷ کیلوگرم ذکر کرده؛ جنس و لوازم پیکربندی سفارش تأیید شود.", source: "https://www.alibaba.com/product-detail/subject_1601772424310.html" },
+  103: { text: "آگهی وزن ناخالص بسته را ۵ کیلوگرم با ابعاد ۵۵×۳۳×۲۲ سانتی‌متر ذکر کرده؛ تعداد شیر در بسته و وزن واقعی تأیید شود.", source: "https://www.alibaba.com/product-detail/subject_1601772800434.html" },
+  104: { kg: 0.86, text: "آگهی وزن ناخالص بسته ۰٫۸۶ کیلوگرم ذکر کرده؛ اقلام ست و وزن حمل تأیید شود.", source: "https://www.alibaba.com/product-detail/subject_1601919179045.html" },
+  105: { text: "آگهی وزن ناخالص ۳ کیلوگرم با ابعاد ۳۵×۳۰×۲۰ سانتی‌متر ذکر کرده؛ تعداد و اقلام بسته تأیید شود.", source: "https://www.alibaba.com/product-detail/subject_1601772089608.html" },
+  106: { text: "آگهی وزن ناخالص ۲ کیلوگرم با ابعاد ۲۱×۱۷×۱۰ سانتی‌متر ذکر کرده؛ تعداد و محتویات بسته استعلام شود.", source: "https://www.alibaba.com/product-detail/subject_1601772082611.html" },
+  107: { text: "آگهی وزن ناخالص ۵ کیلوگرم و ابعاد ۵۵×۳۳×۲۲ سانتی‌متر ذکر کرده؛ تعداد در بسته و وزن مدل انتخابی تأیید شود.", source: "https://www.alibaba.com/product-detail/subject_1601772739459.html" },
+  108: { kg: 1.4, text: "آگهی وزن ناخالص بسته واحد ۱٫۴ کیلوگرم ذکر کرده؛ اقلام همراه و وزن نهایی تأیید شود.", source: "https://www.alibaba.com/product-detail/subject_1601648173491.html" },
+  109: { kg: 3, text: "آگهی وزن ناخالص بسته واحد ۳ کیلوگرم ذکر کرده؛ مدل، جنس و اجزای همراه تأیید شود.", source: "https://www.alibaba.com/product-detail/subject_1601970225965.html" },
+  110: { kg: 4, text: "آگهی وزن ناخالص بسته واحد ۴ کیلوگرم ذکر کرده؛ اجزای ست و مدل سفارش تأیید شود.", source: "https://www.alibaba.com/product-detail/subject_1601772178262.html" },
+  111: { text: "آگهی وزن ناخالص ۲۰ کیلوگرم و ابعاد بزرگ ۲۱۰×۶۵×۶۰ سانتی‌متر ذکر کرده؛ تعداد ست و وزن بسته تأیید شود.", source: "https://www.alibaba.com/product-detail/subject_1601511926364.html" },
+  112: { kg: 10, text: "آگهی وزن ناخالص بسته واحد ۱۰ کیلوگرم ذکر کرده؛ اجزا و وزن مدل سفارش تأیید شود.", source: "https://www.alibaba.com/product-detail/subject_1601226234359.html" },
+  113: { kg: 0.38333333333333336, text: "آگهی بسته ۶۰ عددی با وزن ناخالص ۲۳ کیلوگرم ذکر کرده؛ برآورد هر عدد حدود ۰٫۳۸۳ کیلوگرم است و تعداد و محتویات باید تأیید شود.", source: "https://www.alibaba.com/product-detail/subject_1601709939683.html" },
+  114: { text: "آگهی وزن ناخالص بسته ۵ کیلوگرم اعلام کرده اما ست‌های مختلف دارد؛ تعداد تکه‌ها و وزن ست انتخابی استعلام شود.", source: "https://www.alibaba.com/product-detail/subject_1601807959990.html" },
+  115: { kg: 1, text: "آگهی وزن ناخالص بسته واحد ۱ کیلوگرم ذکر کرده؛ اجزا، ولتاژ و وزن حمل تأیید شود.", source: "https://www.alibaba.com/product-detail/subject_1601961099446.html" }
 };
