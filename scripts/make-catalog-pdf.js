@@ -68,11 +68,12 @@ function rule(gap = 8) {
 // ── صفحهٔ اول: سربرگ ──
 doc.rect(0, 0, doc.page.width, 120).fill('#191509');
 doc.font('black').fontSize(24).fillColor('#e9c766');
-doc.text(fa('کاتالوگ محصولات صنعتی وارداتی'), 42, 34, { width: W, align: 'right' });
+doc.image(path.join(__dirname, '..', 'assets', 'site-qr.png'), 42, 19, { width: 82, height: 82, link: 'https://mshiravi433-ctrl.github.io/Parham/' });
+doc.text(fa('کاتالوگ محصولات صنعتی وارداتی'), 140, 34, { width: W - 98, align: 'right' });
 doc.font('bold').fontSize(13).fillColor('#f2ede2');
-doc.text(fa('بازرگانی پرهام (شیروی)'), 42, 72, { width: W, align: 'right' });
+doc.text(fa('بازرگانی پرهام (شیروی)'), 140, 72, { width: W - 98, align: 'right' });
 doc.font('reg').fontSize(9).fillColor('#cbb986');
-doc.text(fa('واردات مستقیم • حداقل سفارش ۲٬۰۰۰ • قیمت‌گذاری دلاری'), 42, 94, { width: W, align: 'right' });
+doc.text(fa('واردات مستقیم • حداقل سفارش طبق محصول • قیمت‌گذاری دلاری'), 140, 94, { width: W - 98, align: 'right' });
 doc.y = 150;
 
 line(fa('تأمین محصولات صنعتی برای صنایع گوناگون — ابزار، ماشین‌آلات، رزین، پنل و تجهیزات'), { size: 10.5, font: 'bold', color: '#6b5310' });
