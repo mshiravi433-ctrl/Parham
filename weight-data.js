@@ -17,5 +17,17 @@ const WEIGHT_REFERENCES = {
   19: { text: 'در آگهی وزن دستگاه ۲۳۰ و وزن ناخالص بسته ۶۸ کیلوگرم درج شده و ابعاد هم ناسازگارند؛ وزن مدل کامل از فروشنده استعلام شود.', source: 'https://www.alibaba.com/product-detail/subject_1600487325933.html' },
   20: { kg: 8.5, text: 'آگهی وزن دستگاه را ۸ و وزن ناخالص بسته واحد را ۸٫۵ کیلوگرم ذکر کرده؛ برای مدل انتخابی تأیید شود.', source: 'https://www.alibaba.com/product-detail/subject_1601272454082.html' },
   21: { text: 'وزن اعلام‌شده برای خط تولید ۱۰٬۰۰۰ کیلوگرم است؛ خالص یا ناخالص بودن، اقلام خط و وزن بسته‌بندی نهایی استعلام شود.', source: 'https://www.alibaba.com/product-detail/subject_1601914130335.html' },
-  22: { text: 'آگهی مقادیر ناسازگار ۶ کیلوگرم، ۶ تا ۱۰ تن و وزن ناخالص ۴۸۰۰ کیلوگرم ثبت کرده؛ وزن خط کامل و بسته‌بندی استعلام شود.', source: 'https://www.alibaba.com/product-detail/subject_1600073019439.html' }
+  22: { text: 'آگهی مقادیر ناسازگار ۶ کیلوگرم، ۶ تا ۱۰ تن و وزن ناخالص ۴۸۰۰ کیلوگرم ثبت کرده؛ وزن خط کامل و بسته‌بندی استعلام شود.', source: 'https://www.alibaba.com/product-detail/subject_1600073019439.html' },
+  23: { text: 'آگهی وزن دستگاه را ۲ تن و وزن ناخالص بسته را ۶۰ کیلوگرم نوشته است؛ مقادیر و ابعاد بسته متناقض‌اند. وزن دستگاه کامل و حمل استعلام شود.', source: 'https://www.alibaba.com/product-detail/subject_1601253581148.html' },
+  24: { text: 'وزن دستگاه در آگهی ۶٫۵ کیلوگرم است؛ خالص یا ناخالص بودن و وزن بسته‌بندی معلوم نیست و باید تأیید شود.', source: 'https://www.alibaba.com/product-detail/subject_1601881634221.html' },
+  25: { kg: 7, text: 'وزن ناخالص بسته واحد در آگهی ۷ کیلوگرم است؛ اقلام همراه از جمله قالب‌ها، باتری و وزن حمل تأیید شود.', source: 'https://www.alibaba.com/product-detail/subject_1602021055929.html' },
+  26: { kg: 14, text: 'وزن ناخالص بسته واحد در آگهی ۱۴ کیلوگرم است؛ محتویات کیف، باتری و وزن نهایی حمل تأیید شود.', source: 'https://www.alibaba.com/product-detail/subject_1601819052805.html' },
+  27: { text: 'در مشخصات متنی آگهی وزن محصول یا وزن ناخالص بسته مشخص نشده است؛ وزن مجموعه و کیف استعلام شود.', source: 'https://www.alibaba.com/product-detail/subject_1600941471605.html' },
+  28: { text: 'آگهی دو وزن ناخالص متفاوت ۹ و ۱۱ کیلوگرم دارد؛ وزن بسته و اقلام همراه از فروشنده استعلام شود.', source: 'https://www.alibaba.com/product-detail/subject_1601994937892.html' },
+  29: { text: 'آگهی وزن ناخالص بسته را ۳۴ کیلوگرم آورده اما واحد سفارش را رول ثبت کرده است؛ تعداد دستگاه در واحد فروش تأیید شود.', source: 'https://www.alibaba.com/product-detail/subject_1601521427608.html' },
+  30: { kg: 10, text: 'آگهی وزن ناخالص بسته واحد را ۱۰ کیلوگرم ذکر کرده؛ تعداد و محتویات بسته و وزن حمل تأیید شود.', source: 'https://www.alibaba.com/product-detail/subject_1601523615293.html' },
+  31: { text: 'آگهی وزن خالص ۶ کیلوگرم و وزن ناخالص ۱۲ کیلوگرم و در بخش بسته‌بندی ۱۳ کیلوگرم نوشته است؛ وزن مجموعه تأیید شود.', source: 'https://www.alibaba.com/product-detail/subject_1600948361389.html' },
+  32: { kg: 7, text: 'آگهی وزن خالص ۶٫۵ و وزن ناخالص ۷ کیلوگرم با بسته‌بندی کارتنی اعلام کرده؛ اقلام و وزن حمل تأیید شود.', source: 'https://www.alibaba.com/product-detail/subject_1601011644045.html' },
+  33: { text: 'آگهی وزن ناخالص بسته را ۸٫۵ و در جدول محصول وزن ۴٫۷ کیلوگرم ذکر کرده؛ مشخصات متناقض‌اند و وزن و مدل مجموعه باید تأیید شود.', source: 'https://www.alibaba.com/product-detail/subject_1601531629071.html' },
+  34: { kg: 9, text: 'آگهی وزن خالص ۴ و ناخالص ۹ کیلوگرم با کیف پلاستیکی ذکر کرده؛ اقلام همراه و وزن حمل تأیید شود.', source: 'https://www.alibaba.com/product-detail/subject_1601198159131.html' }
 };

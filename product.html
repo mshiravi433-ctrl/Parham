@@ -334,8 +334,8 @@ body{background:#101719;background-image:radial-gradient(ellipse at 80% -10%,#31
   <div class="signatures"><span>نام و امضای خریدار</span><span>نام و امضای واسطه</span></div>
 </article>
 
-<script src="products.js?v=306"></script>
-<script src="weight-data.js?v=1"></script>
+<script src="products.js?v=307"></script>
+<script src="weight-data.js?v=2"></script>
 <script src="proforma.js?v=2"></script>
 <script src="exchange-rate.js"></script>
 <script>
@@ -383,7 +383,7 @@ featureGroups.forEach(([label, pattern]) => {
   const match = p.specs.find(([key, value]) => pattern.test(key.trim()) && value);
   const item = document.createElement('div'); item.className = 'key-feature';
   const name = document.createElement('small'); name.textContent = label;
-  const value = document.createElement('strong'); value.textContent = match ? match[1] : (label === 'وزن' && WEIGHT_REFERENCES[productId] ? 'مرجع وزن در پیش‌فاکتور' : 'استعلام شود');
+  const value = document.createElement('strong'); value.textContent = match ? match[1] : (label === 'وزن' && typeof WEIGHT_REFERENCES !== 'undefined' && WEIGHT_REFERENCES[productId] ? 'مرجع وزن در پیش‌فاکتور' : 'استعلام شود');
   item.append(name, value); featureBox.append(item);
 });
 document.getElementById('sourceLink').href = p.url;
