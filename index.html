@@ -269,6 +269,26 @@ footer{margin-top:70px;padding:34px 0 10px;border-top:1px solid rgba(255,255,255
 .filters:not(.sub) .filter-chip{white-space:nowrap;flex:none}
 .dock{background:linear-gradient(135deg,rgba(54,52,46,.62),rgba(14,14,13,.66));border:1px solid rgba(255,255,255,.2);backdrop-filter:blur(28px) saturate(1.8);-webkit-backdrop-filter:blur(28px) saturate(1.8);box-shadow:0 20px 65px rgba(0,0,0,.58),inset 0 1px 0 rgba(255,255,255,.18)}
 @media(max-width:620px){.hero{padding:65px 0 25px}.cats .cat{flex-basis:260px;min-height:220px}.dock{max-width:calc(100vw - 20px);bottom:10px}.dock-item{min-width:0;flex:1}.head{margin-bottom:28px}section{padding-top:55px}}
+
+/* Modern editorial interface */
+:root{--bg:#101418;--bg-soft:#171d21;--gold:#d8b972;--gold-soft:#f0dfb5;--gold-deep:#9c8050;--line:rgba(217,190,135,.19);--text:#f6f5f1;--muted:rgba(235,238,237,.65);--radius:20px}
+[hidden]{display:none!important}
+body{background:var(--bg);background-image:radial-gradient(ellipse at 85% 0%,#283132 0,transparent 40%)}
+.wrap{width:min(1240px,92%)}
+.top{padding:22px 0}.brand-mark{background:transparent;box-shadow:none}.brand-name{font-size:1rem}.brand-name small{font-size:.55rem;letter-spacing:2.5px}
+.hero{padding:100px 0 36px;text-align:right}.hero::before{background:linear-gradient(90deg,rgba(12,18,20,.30),rgba(12,18,20,.84) 60%,#101418 100%),url('assets/industry-hero.jpg') center/cover no-repeat}.hero .lead{margin:0;max-width:620px}.hero h1{font-size:clamp(2.2rem,5.5vw,4.4rem);line-height:1.45;max-width:850px}.hero-cta{justify-content:flex-start}.pill{background:rgba(20,30,30,.65)}
+.stats{margin-top:85px;background:rgba(15,22,23,.72);border-color:rgba(255,255,255,.12);border-radius:18px}.stat{padding:24px 12px}.stat b{font-size:1.25rem}
+section{padding-top:90px}.head{text-align:right}.head h2{letter-spacing:-.03em}.eyebrow{letter-spacing:0;color:var(--gold);font-weight:700}.eyebrow:before{content:'';display:inline-block;width:24px;height:2px;background:var(--gold);vertical-align:middle;margin-left:9px}
+.card{background:linear-gradient(145deg,rgba(36,45,47,.9),rgba(23,29,31,.95));border-color:rgba(255,255,255,.09);box-shadow:none}.card:hover{box-shadow:0 20px 45px rgba(0,0,0,.22);border-color:rgba(216,185,114,.42)}
+.cats .cat{min-height:230px;border-radius:18px}.cat-ico{background:rgba(216,185,114,.09);border-radius:14px}.cat .arrow{font-size:.85rem}.cats{gap:14px}
+.products{gap:18px}.product{border-radius:18px}.p-media{height:auto;aspect-ratio:1.25;background:#e9ebe8}.p-media img{object-fit:cover}.p-body{padding:20px}.badge{background:#e7d4a6;box-shadow:none}.btn-mini{border-radius:10px}.moq{border-radius:8px}.price{color:#f1d79a}
+.btn.gold{background:#dfc48d;box-shadow:none}.btn.gold:hover{box-shadow:0 12px 34px rgba(216,185,114,.2)}.btn{border-radius:12px}.dock{border-radius:22px;background:rgba(20,27,29,.8)}
+.filter-panel{margin-bottom:24px;border:1px solid rgba(255,255,255,.12);border-radius:18px;background:#192123;overflow:hidden}.filter-panel summary{list-style:none;cursor:pointer;display:flex;justify-content:space-between;align-items:center;gap:15px;padding:18px 22px;font-weight:700}.filter-panel summary::-webkit-details-marker{display:none}.filter-panel summary:after{content:'+';font-size:1.6rem;color:var(--gold);line-height:1}.filter-panel[open] summary:after{content:'−'}.filter-summary{font-size:.76rem;color:var(--muted);font-weight:400;margin-right:auto}.filter-content{border-top:1px solid rgba(255,255,255,.08);padding:22px}.filter-content .filters{margin:0 0 16px}.filter-content .sortbar{margin:0;background:transparent;padding:15px 0 0;border:0;border-top:1px solid rgba(255,255,255,.08);border-radius:0}.catalog-links{display:flex;gap:10px;flex-wrap:wrap;margin-bottom:20px}.filter-chip.active{background:#dfc48d;box-shadow:none}.filter-chip{border-color:rgba(255,255,255,.12)}
+.contact-box{background:linear-gradient(125deg,#202b2d,#171d20);border-radius:24px}.contact-box:hover{transform:none}.req-form button{justify-content:center}.req-follow{margin-top:14px;font-size:.84rem;color:var(--muted);line-height:2}.req-follow a{color:var(--gold-soft);text-decoration:underline}.request-fallback{font-size:.82rem;color:var(--gold-soft);line-height:2}
+:focus-visible{outline:3px solid #e7c780;outline-offset:3px}
+@media(max-width:620px){.hero{padding:55px 0 20px}.hero h1{font-size:2.05rem}.stats{margin-top:55px}.stat b{font-size:1.05rem}.filter-panel summary{padding:16px}.filter-content{padding:16px}.filter-summary{font-size:.7rem}.contact-box{padding:24px}.products{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.p-body{padding:12px;gap:7px}.p-body h3{font-size:.83rem}.p-body p{font-size:.72rem}.p-foot{align-items:flex-start;flex-direction:column}.btn-mini{font-size:.7rem;padding:7px 10px}.badge{font-size:.62rem;padding:5px 9px}.moq{font-size:.65rem;padding:5px 7px}.head{margin-bottom:24px}section{padding-top:65px}}
+@media(max-width:360px){.products{grid-template-columns:1fr}}
+
 </style>
 </head>
 <body>
@@ -411,32 +431,18 @@ footer{margin-top:70px;padding:34px 0 10px;border-top:1px solid rgba(255,255,255
         <h2>محصولات وارداتی</h2>
         <p>برای مشاهدهٔ مشخصات کامل، گالری تصاویر و جدول قیمت دلاری، روی هر محصول کلیک کنید.</p>
       </div>
-      <div class="filters reveal" id="filters"></div>
-      <div class="filters sub reveal" id="subFilters" hidden></div>
-      <div class="sortbar reveal">
-        <div class="sort-group">
-          <label for="sortSel">مرتب‌سازی:</label>
-          <select id="sortSel">
-            <option value="default">پیش‌فرض</option>
-            <option value="new">جدیدترین</option>
-            <option value="old">قدیمی‌ترین</option>
-            <option value="cheap">ارزان‌ترین</option>
-            <option value="expensive">گران‌ترین</option>
-          </select>
+      <div class="catalog-links"><a class="filter-chip mini" href="catalog.pdf" download>↓ دانلود کاتالوگ PDF</a><a class="filter-chip mini" href="catalog.html" target="_blank" rel="noopener">نسخه چاپی ↗</a></div>
+      <details class="filter-panel" id="filterPanel">
+        <summary><span>فیلتر و مرتب‌سازی</span><span class="filter-summary" id="filterSummary">همهٔ محصولات</span></summary>
+        <div class="filter-content">
+          <div class="filters" id="filters" aria-label="دسته‌بندی محصولات"></div>
+          <div class="filters sub" id="subFilters" hidden></div>
+          <div class="sortbar">
+            <div class="sort-group"><label for="sortSel">مرتب‌سازی:</label><select id="sortSel"><option value="default">پیش‌فرض</option><option value="new">جدیدترین</option><option value="old">قدیمی‌ترین</option><option value="cheap">ارزان‌ترین</option><option value="expensive">گران‌ترین</option></select></div>
+            <div class="sort-group"><label for="priceMin">قیمت دلار:</label><input type="number" id="priceMin" min="0" step="any" placeholder="از" inputmode="decimal"><span class="dash">تا</span><input type="number" id="priceMax" aria-label="حداکثر قیمت دلار" min="0" step="any" placeholder="حداکثر" inputmode="decimal"><button type="button" class="filter-chip mini" id="priceReset">پاک‌کردن</button></div>
+          </div>
         </div>
-        <div class="sort-group">
-          <label>کاتالوگ:</label>
-          <a class="filter-chip mini" href="catalog.pdf" download>📄 دانلود PDF</a>
-          <a class="filter-chip mini" href="catalog.html" target="_blank" rel="noopener">🖨 نسخه چاپی</a>
-        </div>
-        <div class="sort-group">
-          <label>فیلتر قیمت (دلار):</label>
-          <input type="number" id="priceMin" min="0" step="1" placeholder="از" inputmode="numeric">
-          <span class="dash">تا</span>
-          <input type="number" id="priceMax" min="0" step="1" placeholder="حداکثر" inputmode="numeric">
-          <button type="button" class="filter-chip mini" id="priceReset">پاک‌کردن</button>
-        </div>
-      </div>
+      </details>
       <div class="products" id="grid"></div>
     </div>
   </section>
@@ -508,9 +514,8 @@ footer{margin-top:70px;padding:34px 0 10px;border-top:1px solid rgba(255,255,255
       <div class="card contact-box reveal">
         <div>
           <span class="eyebrow">ثبت درخواست</span>
-          <h3>درخواست خود را ثبت کنید و شمارهٔ پیگیری بگیرید</h3>
-          <p class="lead">فرم زیر را تکمیل کنید تا بلافاصله شمارهٔ پیگیری دریافت کنید؛ سپس همان شماره را
-            از طریق تماس تلفنی یا واتساپ پیگیری نمایید.</p>
+          <h3>بیایید دربارهٔ نیاز شما صحبت کنیم</h3>
+          <p class="lead">اطلاعات خود را وارد کنید؛ متن درخواست در واتساپ آماده می‌شود. برای ارسال نهایی، دکمهٔ ارسال واتساپ را بزنید.</p>
 
           <form class="req-form" id="reqForm">
             <div class="req-row">
@@ -523,22 +528,13 @@ footer{margin-top:70px;padding:34px 0 10px;border-top:1px solid rgba(255,255,255
             </div>
             <div class="req-row">
               <label for="reqMsg">شرح درخواست / محصول موردنظر</label>
-              <textarea id="reqMsg" rows="4" placeholder="مثلاً: تصفیه‌آب RO مدل ۸۰۰G — ۲۰ عدد"></textarea>
+              <textarea id="reqMsg" rows="4" required placeholder="مثلاً: تصفیه‌آب RO مدل ۸۰۰G — ۲۰ عدد"></textarea>
             </div>
-            <button class="btn gold" type="submit">ثبت درخواست و دریافت شمارهٔ پیگیری</button>
-            <p class="req-hint">بدون نیاز به ایمیل — پیگیری از طریق شمارهٔ پیگیری و تماس تلفنی انجام می‌شود.</p>
+            <button class="btn gold" type="submit">ادامه و ارسال در واتساپ ↗</button>
+            <p class="req-hint">درخواست تا وقتی در واتساپ ارسال نشود، به دست ما نمی‌رسد.</p>
+            <p class="request-fallback" id="waFallback" hidden>اگر واتساپ باز نشد، <a id="waBtn" href="https://wa.me/989131127278" target="_blank" rel="noopener">اینجا برای ادامه بزنید ↗</a></p>
           </form>
-
-          <div class="req-done" id="reqDone" hidden>
-            <div class="req-check">✓</div>
-            <h4>درخواست شما ثبت شد</h4>
-            <p>شمارهٔ پیگیری: <b class="req-code" id="reqCode" dir="ltr"></b></p>
-            <p class="req-hint">لطفاً هنگام تماس یا پیام در واتساپ، این شماره را اعلام کنید.</p>
-            <div class="req-actions">
-              <a class="btn gold" id="waBtn" href="#" target="_blank" rel="noopener">ارسال در واتساپ</a>
-              <a class="btn ghost" href="tel:+989131127278">تماس: ۰۹۱۳۱۱۲۷۲۷۸</a>
-            </div>
-          </div>
+          <p class="req-follow">برای پیگیری، به <a href="https://wa.me/989131127278?text=%D8%B3%D9%84%D8%A7%D9%85%D8%8C%20%D8%A8%D8%B1%D8%A7%DB%8C%20%D9%BE%DB%8C%DA%AF%DB%8C%D8%B1%DB%8C%20%D8%AF%D8%B1%D8%AE%D9%88%D8%A7%D8%B3%D8%AA%D9%85%20%D9%BE%DB%8C%D8%A7%D9%85%20%D9%85%DB%8C%E2%80%8C%D8%AF%D9%87%D9%85." target="_blank" rel="noopener">گفت‌وگوی واتساپ</a> پیام دهید یا با <a href="tel:+989131127278">۰۹۱۳۱۱۲۷۲۷۸</a> تماس بگیرید.</p>
         </div>
 
         <div class="info">
@@ -613,7 +609,7 @@ footer{margin-top:70px;padding:34px 0 10px;border-top:1px solid rgba(255,255,255
   <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 19V5"/><path d="M5.5 11.5 12 5l6.5 6.5"/></svg>
 </button>
 
-<script src="products.js"></script>
+<script src="products.js?v=305"></script>
 <script>
 // انیمیشن ظاهر شدن المان‌ها هنگام اسکرول
 const io = new IntersectionObserver((entries) => {
@@ -699,6 +695,7 @@ function renderGrid() {
 }
 
 function renderFilters() {
+  document.getElementById('filterSummary').textContent = (CATEGORIES.find(c => c.key === activeFilter) || CATEGORIES[0]).label;
   filtersBox.innerHTML = CATEGORIES.filter(c => !c.parent).map(c =>
     `<button class="filter-chip${c.key === activeFilter || (c.key !== 'all' && activeFilter.split(':')[0] === c.key) ? ' active' : ''}" data-filter="${c.key}">${c.label}</button>`
   ).join('');
@@ -772,27 +769,22 @@ window.addEventListener('scroll', () => {
   bar.style.width = (h > 0 ? (window.scrollY / h) * 100 : 0) + '%';
 }, { passive: true });
 
-/* ── ثبت درخواست و شمارهٔ پیگیری ── */
+/* آماده‌سازی پیام واتساپ؛ ارسال نهایی توسط کاربر انجام می‌شود. */
 const reqForm = document.getElementById('reqForm');
-const reqDone = document.getElementById('reqDone');
 const reqMsgEl = document.getElementById('reqMsg');
 const reqPid = new URLSearchParams(location.search).get('req');
 if (reqPid && PRODUCTS[reqPid]) {
-  const p = PRODUCTS[reqPid];
-  reqMsgEl.value = `درخواست محصول: ${p.fa} (کد ${reqPid}) — تعداد: `;
+  reqMsgEl.value = `درخواست محصول: ${PRODUCTS[reqPid].fa} (کد ${reqPid}) — تعداد: `;
   document.getElementById('request').scrollIntoView({behavior:'smooth'});
 }
 reqForm.addEventListener('submit', (e) => {
   e.preventDefault();
-  const d = new Date();
-  const code = 'PH-' + String(d.getFullYear()).slice(2) + String(d.getMonth()+1).padStart(2,'0') +
-               '-' + String(Math.floor(1000 + Math.random()*9000));
-  document.getElementById('reqCode').textContent = code;
-  const txt = `درخواست جدید | شماره پیگیری: ${code}\nنام: ${document.getElementById('reqName').value}\nتلفن: ${document.getElementById('reqPhone').value}\nشرح: ${reqMsgEl.value}`;
-  document.getElementById('waBtn').href = 'https://wa.me/989131127278?text=' + encodeURIComponent(txt);
-  reqForm.hidden = true;
-  reqDone.hidden = false;
-  reqDone.scrollIntoView({behavior:'smooth', block:'center'});
+  if (!reqForm.reportValidity()) return;
+  const txt = `سلام، درخواست جدید:\nنام: ${document.getElementById('reqName').value.trim()}\nتلفن: ${document.getElementById('reqPhone').value.trim()}\nشرح: ${reqMsgEl.value.trim()}`;
+  const url = 'https://wa.me/989131127278?text=' + encodeURIComponent(txt);
+  document.getElementById('waBtn').href = url;
+  document.getElementById('waFallback').hidden = false;
+  window.location.href = url;
 });
 
 /* ── دکمهٔ بازگشت به بالا ── */
