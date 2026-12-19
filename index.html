@@ -519,7 +519,7 @@ body{background:#101719;background-image:radial-gradient(ellipse at 80% 0%,#3144
         <div>
           <span class="eyebrow">ثبت درخواست</span>
           <h3>بیایید دربارهٔ نیاز شما صحبت کنیم</h3>
-          <p class="lead">اطلاعات خود را وارد کنید؛ متن درخواست در واتساپ آماده می‌شود. برای ارسال نهایی، دکمهٔ ارسال واتساپ را بزنید.</p>
+          <p class="lead">اطلاعات خود را وارد و واتساپ یا ایتا را انتخاب کنید. ارسال نهایی پیام را در پیام‌رسان انجام دهید.</p>
 
           <form class="req-form" id="reqForm">
             <div class="req-row">
@@ -534,29 +534,27 @@ body{background:#101719;background-image:radial-gradient(ellipse at 80% 0%,#3144
               <label for="reqMsg">شرح درخواست / محصول موردنظر</label>
               <textarea id="reqMsg" rows="4" required placeholder="مثلاً: تصفیه‌آب RO مدل ۸۰۰G — ۲۰ عدد"></textarea>
             </div>
-            <button class="btn gold" type="submit">ادامه و ارسال در واتساپ ↗</button>
-            <p class="req-hint">درخواست تا وقتی در واتساپ ارسال نشود، به دست ما نمی‌رسد.</p>
-            <p class="request-fallback" id="waFallback" hidden>اگر واتساپ باز نشد، <a id="waBtn" href="https://wa.me/989131127278" target="_blank" rel="noopener">اینجا برای ادامه بزنید ↗</a></p>
+            <button class="btn gold" type="submit" name="channel" value="whatsapp">ادامه در واتساپ ↗</button>
+            <button class="btn ghost" type="submit" name="channel" value="eitaa">ادامه در ایتا ↗</button>
+            <p class="req-hint">درخواست تا وقتی در پیام‌رسان ارسال نشود، به دست ما نمی‌رسد. برای ایتا متن آماده‌شده را کپی و در گفتگو جای‌گذاری کنید.</p>
+            <p class="request-fallback" id="waFallback" hidden>اگر واتساپ باز نشد، <a id="waBtn" href="https://wa.me/989398381061" target="_blank" rel="noopener">اینجا برای ادامه بزنید ↗</a></p>
+            <div id="eitaaFallback" hidden><label for="eitaaText">متن درخواست برای کپی در ایتا</label><textarea id="eitaaText" rows="5" readonly></textarea><p class="req-hint" id="eitaaStatus">متن را کپی و در گفت‌وگوی ایتا جای‌گذاری و ارسال کنید.</p><a href="https://eitaa.com/shiravi433" target="_blank" rel="noopener noreferrer">باز کردن ایتا ↗</a></div>
           </form>
-          <p class="req-follow">برای پیگیری، به <a href="https://wa.me/989131127278?text=%D8%B3%D9%84%D8%A7%D9%85%D8%8C%20%D8%A8%D8%B1%D8%A7%DB%8C%20%D9%BE%DB%8C%DA%AF%DB%8C%D8%B1%DB%8C%20%D8%AF%D8%B1%D8%AE%D9%88%D8%A7%D8%B3%D8%AA%D9%85%20%D9%BE%DB%8C%D8%A7%D9%85%20%D9%85%DB%8C%E2%80%8C%D8%AF%D9%87%D9%85." target="_blank" rel="noopener">گفت‌وگوی واتساپ</a> پیام دهید یا با <a href="tel:+989131127278">۰۹۱۳۱۱۲۷۲۷۸</a> تماس بگیرید.</p>
+          <p class="req-follow">برای پیگیری از طریق <a href="https://wa.me/989398381061" target="_blank" rel="noopener noreferrer">واتساپ</a> یا <a href="https://eitaa.com/shiravi433" target="_blank" rel="noopener noreferrer">ایتا</a> پیام دهید.</p>
         </div>
 
         <div class="info">
-          <div class="info-item">
-            <span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><rect x="7" y="2" width="10" height="20" rx="2.5"/><path d="M11 18.5h2"/></svg></span>
-            <div><b>تلفن همراه</b><span dir="ltr"><a href="tel:+989131127278">۰۹۱۳۱۱۲۷۲۷۸</a></span></div>
-          </div>
           <div class="info-item">
             <span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a1 1 0 0 1-1 1A16 16 0 0 1 4 5a1 1 0 0 1 1-1Z"/></svg></span>
             <div><b>تلفن</b><span dir="ltr"><a href="tel:+9831333646641">۰۳۱۳۳۳۶۴۶۶۴۱</a></span></div>
           </div>
           <div class="info-item">
             <span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M21 11.5a8.5 8.5 0 0 1-12.6 7.4L3 21l2.2-5.2A8.5 8.5 0 1 1 21 11.5Z"/><path d="M8.8 9.2c.3 2.6 3.4 5.7 6 6l1.4-1.7-2-1.2-1 .9c-1-.5-1.9-1.4-2.4-2.4l.9-1-1.2-2-1.7 1.4Z"/></svg></span>
-            <div><b>واتساپ</b><span dir="ltr"><a href="https://wa.me/989131127278" target="_blank" rel="noopener">۰۹۱۳۱۱۲۷۲۷۸</a></span></div>
+            <div><b>واتساپ</b><span dir="ltr"><a href="https://wa.me/989398381061" target="_blank" rel="noopener">۰۹۳۹۸۳۸۱۰۶۱</a></span></div>
           </div>
           <div class="info-item">
             <span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M4 5h16v11H9l-5 4V5Z"/><path d="M8 9h8"/><path d="M8 12h5"/></svg></span>
-            <div><b>ایتا و روبیکا</b><span dir="ltr">۰۹۱۳۱۱۲۷۲۷۸</span></div>
+            <div><b>ایتا</b><span dir="ltr"><a href="https://eitaa.com/shiravi433" target="_blank" rel="noopener noreferrer">@shiravi433</a></span></div>
           </div>
           <div class="info-item">
             <span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M12 21s-7-5.4-7-11a7 7 0 1 1 14 0c0 5.6-7 11-7 11Z"/><circle cx="12" cy="10" r="2.6"/></svg></span>
@@ -576,8 +574,8 @@ body{background:#101719;background-image:radial-gradient(ellipse at 80% 0%,#3144
       <span class="brand-name">بازرگانی پرهام (شیروی)<small>PARHAM SHIRAVI</small></span>
     </a>
     <div class="socials">
-      <a href="https://wa.me/989131127278" target="_blank" rel="noopener">واتساپ</a>
-      <a href="tel:+989131127278">۰۹۱۳۱۱۲۷۲۷۸</a>
+      <a href="https://wa.me/989398381061" target="_blank" rel="noopener">واتساپ</a>
+      <a href="https://eitaa.com/shiravi433" target="_blank" rel="noopener noreferrer">ایتا</a>
       <a href="tel:+9831333646641">۰۳۱۳۳۳۶۴۶۶۴۱</a>
     </div>
     <p class="copy">© ۱۴۰۵ بازرگانی پرهام (شیروی) — تأمین محصولات صنعتی وارداتی.<br>
@@ -785,7 +783,19 @@ reqForm.addEventListener('submit', (e) => {
   e.preventDefault();
   if (!reqForm.reportValidity()) return;
   const txt = `سلام، درخواست جدید:\nنام: ${document.getElementById('reqName').value.trim()}\nتلفن: ${document.getElementById('reqPhone').value.trim()}\nشرح: ${reqMsgEl.value.trim()}`;
-  const url = 'https://wa.me/989131127278?text=' + encodeURIComponent(txt);
+  if (e.submitter && e.submitter.value === 'eitaa') {
+    const text = document.getElementById('eitaaText');
+    text.value = txt;
+    document.getElementById('eitaaFallback').hidden = false;
+    const status = document.getElementById('eitaaStatus');
+    status.textContent = 'متن را کپی و در گفت‌وگوی ایتا جای‌گذاری و ارسال کنید.';
+    window.open('https://eitaa.com/shiravi433', '_blank', 'noopener,noreferrer');
+    if (navigator.clipboard && navigator.clipboard.writeText) {
+      navigator.clipboard.writeText(txt).then(() => { status.textContent = 'متن کپی شد؛ آن را در گفت‌وگوی ایتا جای‌گذاری و ارسال کنید.'; }).catch(() => {});
+    }
+    return;
+  }
+  const url = 'https://wa.me/989398381061?text=' + encodeURIComponent(txt);
   document.getElementById('waBtn').href = url;
   document.getElementById('waFallback').hidden = false;
   window.location.href = url;
