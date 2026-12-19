@@ -26,7 +26,20 @@
     const weightSpec = product.specs.find(([key]) => /^(وزن|وزن محصول|وزن خالص)$/.test(key.trim()));
     el('quoteUnit').textContent = saleUnit;
     el('quoteReference').textContent = 'قیمت درج‌شده: ' + product.price + '؛ حداقل سفارش ثبت‌شده: ' + product.moq + '. قیمت توافقی هر ' + saleUnit.replace(/^هر\s*/, '') + ' را تأیید و وارد کنید.';
-    el('quoteWeightReference').textContent = weightSpec ? 'وزن درج‌شده در مشخصات: ' + weightSpec[1] + '؛ ارتباط آن با واحد فروش و وزن بسته‌بندی را تأیید کنید.' : 'وزن قابل اتکا برای واحد فروش ثبت نشده است؛ از فروشنده استعلام و وارد کنید.';
+    const weightRef = typeof WEIGHT_REFERENCES !== 'undefined' ? WEIGHT_REFERENCES[productId] : null;
+    el('quoteWeightReference').textContent = weightRef ? weightRef.text : (weightSpec ? 'وزن درج‌شده در مشخصات: ' + weightSpec[1] + '؛ ارتباط آن با واحد فروش و وزن بسته‌بندی را تأیید کنید.' : 'وزن قابل اتکا برای واحد فروش ثبت نشده است؛ از فروشنده استعلام و وارد کنید.');
+    if (weightRef) {
+      el('weightSourceLink').href = weightRef.source;
+      el('quoteWeightSource').hidden = false;
+      if (weightRef.kg) {
+        el('useReferenceWeight').hidden = false;
+        el('useReferenceWeight').addEventListener('click', () => {
+          el('quoteWeight').value = String(Number(weightRef.kg.toFixed(6)));
+          el('quoteWeightUnit').value = 'kg';
+          update();
+        });
+      }
+    }
     const colorSpec = product.specs.find(([key]) => /^(رنگ|رنگ‌بندی|رنگ ها|رنگ‌ها)$/.test(key.trim()));
     el('quoteFeatures').value = colorSpec ? 'رنگ: ' + colorSpec[1] : '';
     function update() {
