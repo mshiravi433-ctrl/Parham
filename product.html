@@ -156,6 +156,16 @@ footer{margin-top:60px;padding:34px 0 10px;border-top:1px solid rgba(255,255,255
 .to-top svg{width:22px;height:22px}
 
 :root{--bg:#101418;--bg-soft:#171d21;--gold:#d8b972;--gold-soft:#f0dfb5;--gold-deep:#9c8050;--line:rgba(217,190,135,.19);--text:#f6f5f1;--muted:rgba(235,238,237,.65);--radius:20px}.wrap{width:min(1240px,92%)}body{background:radial-gradient(ellipse at 85% 0%,#283132,transparent 40%),#101418}.brand-mark{background:transparent;box-shadow:none}.brand-name{font-size:1rem}.card{background:linear-gradient(145deg,#242d2f,#171d1f)}.btn{border-radius:12px}.btn.gold{background:#dfc48d;box-shadow:none}.main-img{background:#e9ebe8}.dock{background:rgba(20,27,29,.8);backdrop-filter:blur(24px)}:focus-visible{outline:3px solid #e7c780;outline-offset:3px}
+
+/* Product detail — layered editorial layout */
+[hidden]{display:none!important}
+body{background:#101719;background-image:radial-gradient(ellipse at 80% -10%,#314445 0,transparent 42%);color:#f4f4ef}.top{padding:24px 0 16px}.brand-name{letter-spacing:0}.crumb{padding:20px 0;color:#aab6b1}.crumb a{color:#d6c295}.crumb b{color:#dce5de}
+.product-view{gap:clamp(24px,4vw,56px);align-items:start;padding:30px 0 15px}.gallery{position:sticky;top:24px}.main-img{border-radius:24px;box-shadow:0 24px 70px #0005}.main-img img{object-fit:contain}.thumbs{overflow-x:auto;scrollbar-width:thin;padding-bottom:6px}.thumb{border-radius:12px}.info-panel{gap:19px}.info-panel h1{font-size:clamp(1.5rem,3.2vw,2.4rem);line-height:1.65}.en-name{text-align:right;direction:ltr;unicode-bidi:plaintext}.eyebrow{letter-spacing:0;font-weight:700}.eyebrow:before{content:'';display:inline-block;vertical-align:middle;width:22px;height:2px;background:var(--gold);margin-left:8px}.chip{background:#ffffff08;border:1px solid #ffffff1c;color:#d5e2da}.chip.cat{color:#efd8a3;background:#d5b77517}.card{background:linear-gradient(145deg,#253334,#192326);border:1px solid #ffffff16;box-shadow:0 16px 45px #0002}.price-box{border-radius:20px;padding:26px}.price-main b{color:#f0d497}.moq-line{border-radius:10px}.actions .btn{min-height:56px}.ship-note{border-radius:12px;line-height:1.9}.section-block{padding:55px 0 0}.section-block h2{font-size:1.5rem}.specs{gap:10px}.spec-item{background:#ffffff08;border:1px solid #ffffff10;padding:18px;border-radius:13px}.desc{border-radius:18px}.spec-caption{color:var(--muted);line-height:2;font-size:.85rem;margin:-8px 0 22px}.source-link{display:inline-flex;margin-top:16px;color:var(--gold-soft);font-size:.86rem;border-bottom:1px solid #d8b97270;padding-bottom:3px}
+.key-features{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:9px}.key-feature{background:#ffffff09;border:1px solid #ffffff12;border-radius:12px;padding:13px;min-width:0}.key-feature small{color:var(--muted);display:block;font-size:.72rem;margin-bottom:5px}.key-feature strong{font-size:.8rem;line-height:1.8;overflow-wrap:anywhere}.feature-note{font-size:.72rem;color:var(--muted);line-height:1.8;margin-top:-10px}
+.related-head{display:flex;justify-content:space-between;align-items:end;gap:20px;margin-bottom:20px}.related-head h2{margin:0}.related-head p{color:var(--muted);font-size:.84rem;margin-top:5px}.related-controls{display:flex;gap:8px}.related-controls button{height:43px;width:43px;border:1px solid #ffffff25;border-radius:12px;color:var(--gold-soft);background:#ffffff09;font-size:1.15rem;cursor:pointer}.related-controls button:hover{background:#d8b97222}.related-rail{display:flex;gap:15px;overflow-x:auto;overscroll-behavior-inline:contain;scroll-snap-type:x mandatory;scrollbar-width:thin;scrollbar-color:#a78c5c #ffffff10;padding:4px 0 18px}.related-card{flex:0 0 245px;scroll-snap-align:start;overflow:hidden;display:flex;flex-direction:column;border-radius:16px;transition:transform .2s,border-color .2s}.related-card:hover{transform:translateY(-3px);border-color:#d8b97280}.related-card img{width:100%;aspect-ratio:1.3;object-fit:cover;background:#e9ebe8}.related-body{display:flex;flex-direction:column;gap:8px;padding:15px;flex:1}.related-body h3{font-size:.88rem;line-height:1.8}.related-body span{color:var(--gold-soft);font-weight:700;direction:ltr;text-align:right;margin-top:auto}.related-empty{color:var(--muted);font-size:.9rem}.related-section{padding-bottom:30px}.source-link:hover{color:white}
+@media(max-width:900px){.gallery{position:static}}@media(max-width:620px){.product-view{padding-top:12px}.info-panel h1{font-size:1.45rem}.key-features{grid-template-columns:repeat(3,minmax(0,1fr))}.key-feature{padding:10px 8px}.key-feature strong{font-size:.72rem}.related-card{flex-basis:190px}.related-controls button{width:38px;height:38px}.section-block{padding-top:42px}.price-box{padding:18px}.dock{max-width:calc(100vw - 16px)}.dock-item{min-width:0;padding:8px}.main-img{border-radius:18px}}
+@media(prefers-reduced-motion:reduce){.related-rail{scroll-behavior:auto}}
+
 </style>
 </head>
 <body>
@@ -193,6 +203,8 @@ footer{margin-top:60px;padding:34px 0 10px;border-top:1px solid rgba(255,255,255
         <p class="en-name" id="enName">…</p>
       </div>
       <div class="chips" id="chips"></div>
+      <div class="key-features" id="keyFeatures" aria-label="ویژگی‌های محصول"></div>
+      <p class="feature-note">مشخصات ثبت‌شده از آگهی فروشنده؛ موارد نامشخص را پیش از سفارش استعلام کنید.</p>
 
       <div class="card price-box">
         <div class="price-main">
@@ -221,8 +233,10 @@ footer{margin-top:60px;padding:34px 0 10px;border-top:1px solid rgba(255,255,255
 
   <!-- مشخصات فنی -->
   <section class="section-block">
-    <h2>مشخصات فنی</h2>
+    <span class="eyebrow">جزئیات کالا</span><h2>مشخصات فنی</h2>
+    <p class="spec-caption">اطلاعات موجود از آگهی تأمین‌کننده؛ ویژگی‌ها و موجودی ممکن است تغییر کنند.</p>
     <div class="specs" id="specs"></div>
+    <a class="source-link" id="sourceLink" target="_blank" rel="noopener noreferrer">مشاهده آگهی اصلی تأمین‌کننده ↗</a>
   </section>
 
   <!-- توضیحات -->
@@ -233,6 +247,10 @@ footer{margin-top:60px;padding:34px 0 10px;border-top:1px solid rgba(255,255,255
       <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><circle cx="12" cy="12" r="9"/><path d="M12 8v5"/><path d="M12 16h.01"/></svg>
       <span>قیمت‌ها به دلار آمریکا و بر مبنای تحویل عمده و بدون احتساب کارمزد و ارسال است؛ برای سفارش‌های بالاتر، تخفیف پلکانی اعمال می‌شود.</span>
     </div>
+  </section>
+  <section class="section-block related-section" aria-labelledby="relatedTitle">
+    <div class="related-head"><div><span class="eyebrow">کشف بیشتر</span><h2 id="relatedTitle">محصولات مرتبط</h2><p>محصولات دیگر از همین دسته</p></div><div class="related-controls"><button type="button" id="relatedPrev" aria-label="محصولات قبلی">→</button><button type="button" id="relatedNext" aria-label="محصولات بعدی">←</button></div></div>
+    <div class="related-rail" id="relatedRail" tabindex="0" aria-label="فهرست اسلایدی محصولات مرتبط"></div>
   </section>
 </main>
 
@@ -274,12 +292,13 @@ footer{margin-top:60px;padding:34px 0 10px;border-top:1px solid rgba(255,255,255
   <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 19V5"/><path d="M5.5 11.5 12 5l6.5 6.5"/></svg>
 </button>
 
-<script src="products.js?v=305"></script>
+<script src="products.js?v=306"></script>
 <script src="exchange-rate.js"></script>
 <script>
 // ── رندر صفحه بر اساس ?id= ──
 const id = new URLSearchParams(location.search).get("id");
-const p = PRODUCTS[id] || PRODUCTS[1];
+const productId = Object.hasOwn(PRODUCTS, id) ? id : "1";
+const p = PRODUCTS[productId];
 
 document.title = p.fa + " | بازرگانی پرهام (شیروی)";
 document.getElementById("crumbName").textContent = p.fa;
@@ -293,7 +312,7 @@ document.getElementById("moq").textContent = p.moq;
 document.getElementById("ship").textContent = p.ship + " • تأمین‌کننده: " + p.supplier;
 document.getElementById("desc").innerHTML = p.desc;
 document.getElementById("orderBtn").href =
-  "index.html?req=" + encodeURIComponent(id) + "#request";
+  "index.html?req=" + encodeURIComponent(productId) + "#request";
 
 // چیپ‌ها (دسته‌بندی + ویژگی‌ها)
 document.getElementById("chips").innerHTML =
@@ -307,6 +326,46 @@ document.getElementById("tiers").innerHTML = p.tiers
 // مشخصات
 document.getElementById("specs").innerHTML = p.specs
   .map(s => `<div class="spec-item"><b>${s[0]}</b><span>${s[1]}</span></div>`).join("");
+
+// نمایش فقط ویژگی‌های موجود در داده‌ها؛ نبود مقدار به معنی ناموجود بودن محصول نیست.
+const featureGroups = [
+  ['رنگ', /^(رنگ|رنگ‌بندی|رنگ ها|رنگ‌ها)$/i],
+  ['سایز / ابعاد', /^(سایز|سایزبندی|اندازه|ابعاد|سایز و ابعاد)$/i],
+  ['وزن', /^(وزن|وزن محصول|وزن خالص)$/i]
+];
+const featureBox = document.getElementById('keyFeatures');
+featureGroups.forEach(([label, pattern]) => {
+  const match = p.specs.find(([key, value]) => pattern.test(key.trim()) && value);
+  const item = document.createElement('div'); item.className = 'key-feature';
+  const name = document.createElement('small'); name.textContent = label;
+  const value = document.createElement('strong'); value.textContent = match ? match[1] : 'استعلام شود';
+  item.append(name, value); featureBox.append(item);
+});
+document.getElementById('sourceLink').href = p.url;
+
+// محصولات همان دسته، با اولویت اشتراک واژه‌های نام؛ بدون محصول فعلی.
+const words = text => new Set((text.toLowerCase().match(/[\p{L}\p{N}]{3,}/gu) || []));
+const currentWords = words(p.fa + ' ' + p.en);
+const candidates = Object.entries(PRODUCTS).filter(([key, item]) => key !== productId && item.cat === p.cat);
+candidates.sort((a,b) => {
+  const score = item => [...words(item.fa + ' ' + item.en)].filter(w => currentWords.has(w)).length;
+  return score(b[1]) - score(a[1]) || Number(a[0]) - Number(b[0]);
+});
+const rail = document.getElementById('relatedRail');
+candidates.slice(0, 16).forEach(([key, item]) => {
+  const link = document.createElement('a'); link.className = 'card related-card'; link.href = 'product.html?id=' + encodeURIComponent(key);
+  const image = document.createElement('img'); image.src = item.imgs[0]; image.alt = item.fa; image.loading = 'lazy';
+  const body = document.createElement('div'); body.className = 'related-body';
+  const title = document.createElement('h3'); title.textContent = item.fa;
+  const price = document.createElement('span'); price.textContent = item.price;
+  body.append(title, price); link.append(image, body); rail.append(link);
+});
+if (!candidates.length) {
+  const empty = document.createElement('p'); empty.className = 'related-empty'; empty.textContent = 'محصول دیگری در این دسته ثبت نشده است.'; rail.append(empty);
+  document.querySelector('.related-controls').hidden = true;
+}
+document.getElementById('relatedNext').addEventListener('click', () => rail.scrollBy({left: -rail.clientWidth * .8, behavior: 'smooth'}));
+document.getElementById('relatedPrev').addEventListener('click', () => rail.scrollBy({left: rail.clientWidth * .8, behavior: 'smooth'}));
 
 // گالری
 const mainImg = document.getElementById("mainImg");
