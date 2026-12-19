@@ -29,5 +29,17 @@ const WEIGHT_REFERENCES = {
   31: { text: 'آگهی وزن خالص ۶ کیلوگرم و وزن ناخالص ۱۲ کیلوگرم و در بخش بسته‌بندی ۱۳ کیلوگرم نوشته است؛ وزن مجموعه تأیید شود.', source: 'https://www.alibaba.com/product-detail/subject_1600948361389.html' },
   32: { kg: 7, text: 'آگهی وزن خالص ۶٫۵ و وزن ناخالص ۷ کیلوگرم با بسته‌بندی کارتنی اعلام کرده؛ اقلام و وزن حمل تأیید شود.', source: 'https://www.alibaba.com/product-detail/subject_1601011644045.html' },
   33: { text: 'آگهی وزن ناخالص بسته را ۸٫۵ و در جدول محصول وزن ۴٫۷ کیلوگرم ذکر کرده؛ مشخصات متناقض‌اند و وزن و مدل مجموعه باید تأیید شود.', source: 'https://www.alibaba.com/product-detail/subject_1601531629071.html' },
-  34: { kg: 9, text: 'آگهی وزن خالص ۴ و ناخالص ۹ کیلوگرم با کیف پلاستیکی ذکر کرده؛ اقلام همراه و وزن حمل تأیید شود.', source: 'https://www.alibaba.com/product-detail/subject_1601198159131.html' }
+  34: { kg: 9, text: 'آگهی وزن خالص ۴ و ناخالص ۹ کیلوگرم با کیف پلاستیکی ذکر کرده؛ اقلام همراه و وزن حمل تأیید شود.', source: 'https://www.alibaba.com/product-detail/subject_1601198159131.html' },
+  35: { kg: 8, text: 'وزن خود دستگاه در آگهی ۵٫۴۴ کیلوگرم و کارتن دو عددی ۱۶ کیلوگرم ناخالص است؛ میانگین با کارتن ۸ کیلوگرم برای هر عدد است. تعداد و وزن نهایی تأیید شود.', source: 'https://www.alibaba.com/product-detail/subject_1601076452247.html' },
+  36: { kg: 18, text: 'آگهی وزن ناخالص بسته واحد را ۱۸ کیلوگرم ذکر کرده؛ تعلق آن به مجموعه همراه مته و وزن حمل تأیید شود.', source: 'https://www.alibaba.com/product-detail/subject_1600884960905.html' },
+  37: { kg: 23, text: 'آگهی وزن ناخالص بسته واحد را ۲۳ کیلوگرم ذکر کرده؛ مدل، لوازم همراه و وزن حمل تأیید شود.', source: 'https://www.alibaba.com/product-detail/subject_1601257110521.html' },
+  38: { text: 'آگهی وزن ناخالص بسته را ۱۹ کیلوگرم و وزن دستگاه را ۱۰ بدون واحد نوشته است؛ همچنین نوع محرک بنزینی و برقی در آگهی متناقض است. مدل و وزن مجموعه استعلام شود.', source: 'https://www.alibaba.com/product-detail/subject_1601602546422.html' },
+  39: { kg: 43, text: 'آگهی وزن ناخالص بسته واحد را ۴۳ کیلوگرم ذکر کرده؛ مدل، ولتاژ و وزن نهایی حمل تأیید شود.', source: 'https://www.alibaba.com/product-detail/subject_1601786919902.html' },
+  40: { kg: 7.5, text: 'آگهی وزن ناخالص بسته واحد را ۷٫۵ کیلوگرم ذکر کرده؛ لوازم همراه و وزن نهایی حمل تأیید شود.', source: 'https://www.alibaba.com/product-detail/subject_1601267302075.html' },
+  41: { kg: 22, text: 'آگهی وزن ناخالص بسته واحد را ۲۲ کیلوگرم ذکر کرده؛ پیکربندی و وزن حمل تأیید شود.', source: 'https://www.alibaba.com/product-detail/subject_1601946489502.html' },
+  42: { text: 'آگهی وزن ناخالص بسته را ۲ گرم نوشته اما اندازه مته از ۰٫۵ تا ۲۰ میلی‌متر متغیر است؛ وزن قطر انتخابی و بسته عمده استعلام شود.', source: 'https://www.alibaba.com/product-detail/subject_1601240366556.html' },
+  43: { text: 'آگهی وزن دستگاه را ۲۴ و وزن ناخالص بسته را ۵۹ کیلوگرم نوشته؛ مشخص نیست بسته شامل پایه و کل ست باشد. اقلام و وزن ست استعلام شود.', source: 'https://www.alibaba.com/product-detail/subject_1601040686439.html' },
+  44: { text: 'وزن دستگاه ۱٫۸ کیلوگرم در آگهی ذکر شده ولی خالص یا ناخالص بودن آن و وزن بسته‌بندی حمل مشخص نیست.', source: 'https://www.alibaba.com/product-detail/subject_60443105173.html' },
+  45: { text: 'آگهی وزن دستگاه را ۲ و وزن ناخالص بسته را ۴٫۸۵۷ کیلوگرم ذکر کرده؛ تعداد دستگاه و لوازم همراه این بسته برای پیکربندی انتخابی تأیید شود.', source: 'https://www.alibaba.com/product-detail/subject_1601669636300.html' },
+  46: { kg: 10, text: 'آگهی وزن ناخالص بسته واحد را ۱۰ کیلوگرم ذکر کرده؛ نوع حسگرهای همراه و وزن حمل تأیید شود.', source: 'https://www.alibaba.com/product-detail/subject_1601820562944.html' }
 };
