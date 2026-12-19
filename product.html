@@ -166,6 +166,14 @@ body{background:#101719;background-image:radial-gradient(ellipse at 80% -10%,#31
 @media(max-width:900px){.gallery{position:static}}@media(max-width:620px){.product-view{padding-top:12px}.info-panel h1{font-size:1.45rem}.key-features{grid-template-columns:repeat(3,minmax(0,1fr))}.key-feature{padding:10px 8px}.key-feature strong{font-size:.72rem}.related-card{flex-basis:190px}.related-controls button{width:38px;height:38px}.section-block{padding-top:42px}.price-box{padding:18px}.dock{max-width:calc(100vw - 16px)}.dock-item{min-width:0;padding:8px}.main-img{border-radius:18px}}
 @media(prefers-reduced-motion:reduce){.related-rail{scroll-behavior:auto}}
 
+
+/* فرم پیش‌فاکتور و نسخهٔ اختصاصی چاپ */
+.quote-panel{padding:26px;border-radius:20px;margin-top:20px}.quote-intro{color:var(--muted);font-size:.85rem;line-height:2}.quote-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;margin-top:20px}.quote-field{display:grid;gap:6px}.quote-field.full{grid-column:1/-1}.quote-field label{font-weight:700;font-size:.8rem;color:var(--gold-soft)}.quote-field input,.quote-field select{width:100%;min-width:0;padding:12px;border-radius:10px;background:#111b1c;color:var(--text);border:1px solid #ffffff30;font:inherit;font-size:.85rem}.quote-field input:focus,.quote-field select:focus{outline:2px solid #d8b972}.quote-note{font-size:.75rem;color:var(--muted);line-height:1.9}.quote-results{margin-top:18px;border:1px solid #ffffff20;border-radius:14px;overflow:hidden}.quote-line{display:flex;justify-content:space-between;gap:12px;padding:10px 14px;font-size:.85rem;border-bottom:1px solid #ffffff10}.quote-line:last-child{border:0;background:#d8b97219;font-weight:800;color:var(--gold-soft)}.quote-line b{direction:ltr;text-align:left}.quote-actions{display:flex;gap:12px;align-items:center;flex-wrap:wrap;margin-top:18px}.quote-actions button:disabled{opacity:.45;cursor:not-allowed}.invoice-print{display:none}
+@media(max-width:620px){.quote-panel{padding:18px}.quote-grid{grid-template-columns:1fr}.quote-field.full{grid-column:auto}}
+@media print{
+  @page{size:A4;margin:14mm} body{background:#fff!important;color:#111!important;padding:0!important;font-family:Tahoma,Arial,sans-serif}body>*{display:none!important}body>.invoice-print{display:block!important;color:#111;background:#fff;direction:rtl;font-size:10pt;line-height:1.8}.invoice-print h1{font-size:18pt;margin:0 0 5mm}.invoice-print h2{font-size:12pt;margin:6mm 0 2mm}.invoice-print p{margin:2mm 0}.invoice-print table{border-collapse:collapse;width:100%;margin-top:4mm}.invoice-print th,.invoice-print td{border:1px solid #999;padding:2mm;text-align:right;vertical-align:top}.invoice-print th{width:42%;background:#eee}.invoice-print .invoice-total{font-weight:bold;background:#eee}.invoice-print .terms{line-height:1.8}.invoice-print .signatures{display:flex;justify-content:space-between;gap:20mm;margin-top:10mm}.invoice-print .signatures span{flex:1;border-top:1px solid #999;padding-top:2mm}.invoice-print a{color:#111;text-decoration:none}
+}
+
 </style>
 </head>
 <body>
@@ -222,6 +230,7 @@ body{background:#101719;background-image:radial-gradient(ellipse at 80% -10%,#31
 
       <div class="actions">
         <a class="btn gold" id="orderBtn" href="#">ادامهٔ درخواست در واتساپ</a>
+        <a class="btn ghost" href="#proforma">محاسبه پیش‌فاکتور</a>
       </div>
 
       <div class="ship-note">
@@ -230,6 +239,25 @@ body{background:#101719;background-image:radial-gradient(ellipse at 80% -10%,#31
       </div>
     </div>
   </div>
+
+  <section class="section-block" id="proforma" aria-labelledby="quoteTitle">
+    <span class="eyebrow">برآورد سفارش</span><h2 id="quoteTitle">پیش‌فاکتور کالا و حمل زمینی</h2>
+    <div class="card quote-panel"><p class="quote-intro">برآورد غیرقطعی بر اساس اطلاعات واردشده؛ قیمت، وزن، نرخ ارز، حداقل سفارش و شرایط نهایی باید پیش از پرداخت با تأمین‌کننده تأیید شوند.</p>
+      <p class="quote-note" id="quoteReference"></p><p class="quote-note" id="quoteWeightReference"></p>
+      <form id="quoteForm" novalidate><div class="quote-grid">
+        <div class="quote-field"><label for="quoteCustomer">نام خریدار (اختیاری)</label><input id="quoteCustomer" autocomplete="name" placeholder="نام و نام خانوادگی"></div>
+        <div class="quote-field"><label for="quoteQty">مقدار سفارش بر حسب <span id="quoteUnit"></span></label><input id="quoteQty" inputmode="decimal" required placeholder="مثلاً ۲۰۰۰"></div>
+        <div class="quote-field"><label for="quotePrice">قیمت توافقی هر واحد فروش (دلار)</label><input id="quotePrice" inputmode="decimal" required placeholder="مثلاً ۱.۵"></div>
+        <div class="quote-field"><label for="quoteWeight">وزن حمل هر واحد فروش</label><input id="quoteWeight" inputmode="decimal" required placeholder="مثلاً ۵۰"></div>
+        <div class="quote-field"><label for="quoteWeightUnit">واحد وزن واردشده</label><select id="quoteWeightUnit"><option value="g">گرم</option><option value="kg">کیلوگرم</option></select></div>
+        <div class="quote-field"><label for="quoteRate">نرخ تبدیل: هر ۱ دلار چند یوان؟</label><input id="quoteRate" inputmode="decimal" required placeholder="نرخ تأییدشده روز را وارد کنید"></div>
+        <div class="quote-field full"><label for="quoteFeatures">رنگ، سایز، مدل یا ویژگی درخواستی</label><input id="quoteFeatures" placeholder="مثلاً رزین سفید، بسته‌بندی ۲۰ کیلوگرمی"></div>
+      </div><p class="quote-note">وزن باید مربوط به یک واحد فروش و شامل بسته‌بندی قابل حمل باشد. حمل زمینی تقریبی: هر کیلوگرم ۵۰ یوان. نرخ ارز دستی است و نرخ زنده دریافت نمی‌شود. برای جفت، ست، لیتر یا مترمربع، وزن همان واحد را وارد کنید.</p>
+      <div id="quoteResults" class="quote-results" aria-live="polite" hidden>
+        <div class="quote-line"><span>وزن کل</span><b id="quoteTotalWeight"></b></div><div class="quote-line"><span>مبلغ کالا</span><b id="quoteGoods"></b></div><div class="quote-line"><span>حمل زمینی (یوان)</span><b id="quoteFreightYuan"></b></div><div class="quote-line"><span>حمل زمینی (دلار)</span><b id="quoteFreight"></b></div><div class="quote-line"><span>حق‌الزحمه: ۷٪ جمع کالا و حمل</span><b id="quoteFee"></b></div><div class="quote-line"><span>جمع برآوردی</span><b id="quoteTotal"></b></div>
+      </div><div class="quote-actions"><button class="btn gold" type="submit" id="quotePrint" disabled>چاپ پیش‌فاکتور</button><span class="quote-note" id="quoteMissing">برای محاسبه، مقدار، قیمت، وزن و نرخ ارز معتبر را وارد کنید.</span></div>
+      </form></div>
+  </section>
 
   <!-- مشخصات فنی -->
   <section class="section-block">
@@ -292,13 +320,29 @@ body{background:#101719;background-image:radial-gradient(ellipse at 80% -10%,#31
   <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 19V5"/><path d="M5.5 11.5 12 5l6.5 6.5"/></svg>
 </button>
 
+<article id="invoicePrint" class="invoice-print" aria-label="نسخه چاپی پیش‌فاکتور">
+  <h1>پیش‌فاکتور برآوردی بازرگانی پرهام (شیروی)</h1><p>تاریخ تهیه: <span id="printDate"></span> | شماره تماس: ۰۹۱۳۱۱۲۷۲۷۸</p>
+  <p>این سند صرفاً برآورد است؛ به‌تنهایی سفارش، پرداخت، بیمه یا قرارداد قطعی را اثبات نمی‌کند.</p>
+  <table><tbody><tr><th>خریدار</th><td id="printCustomer"></td></tr><tr><th>کالا</th><td id="printProduct"></td></tr><tr><th>مشخصات / رنگ انتخابی</th><td id="printFeatures"></td></tr><tr><th>مقدار و واحد فروش</th><td id="printQty"></td></tr><tr><th>قیمت توافقی هر واحد</th><td id="printUnitPrice"></td></tr><tr><th>وزن حمل هر واحد</th><td id="printWeightUnit"></td></tr><tr><th>وزن کل برآوردی</th><td id="printTotalWeight"></td></tr><tr><th>نرخ تبدیل</th><td id="printRate"></td></tr><tr><th>جمع کالا</th><td id="printGoods"></td></tr><tr><th>حمل زمینی (۵۰ یوان برای هر کیلوگرم)</th><td id="printFreightYuan"></td></tr><tr><th>معادل دلاری حمل</th><td id="printFreight"></td></tr><tr><th>حق‌الزحمه واسطه‌گری (۷٪ کالا و حمل)</th><td id="printFee"></td></tr><tr class="invoice-total"><th>جمع برآوردی قابل پرداخت</th><td id="printTotal"></td></tr></tbody></table>
+  <h2>شرایط پیشنهادی — نیازمند بررسی و توافق نهایی طرفین</h2><div class="terms">
+  <p>۱. آماده‌سازی کالا حدود ۱۰ روز و حمل زمینی حدود ۴۵ تا ۶۰ روز پس از آماده‌سازی برآورد می‌شود. این زمان‌ها تقریبی‌اند و به موجودی، تشریفات، شرایط حمل و عوامل خارج از کنترل وابسته‌اند.</p>
+  <p>۲. مبلغ کالا پیش از ارسال باید از طریق صرافی مورد توافق طرفین پرداخت شود. مشخصات صرافی، مبلغ نهایی، نحوه پرداخت و رسید، پس از تأیید مستقل و توافق کتبی مشخص می‌شود؛ بدون تأیید مقصد وجه پرداخت نکنید.</p>
+  <p>۳. بازرگانی پرهام نقش واسطهٔ تأمین و هماهنگی را دارد. حق‌الزحمه واسطه‌گری ۷ درصد جمع مبلغ کالا و حمل زمینی است و در جدول درج شده است.</p>
+  <p>۴. تعهدات حمل، مسئولیت طرفین و بیمه کالا باید پیش از پرداخت و ارسال در قرارداد و بیمه‌نامه معتبر با مشخصات، پوشش، استثناها و هزینه روشن شود؛ صدور این پیش‌فاکتور به معنی صدور بیمه‌نامه نیست.</p>
+  <p>۵. قیمت، مشخصات، وزن ناخالص، نرخ تبدیل و موجودی نیازمند تأیید مجددند. مبالغ گمرک، مالیات، عوارض، هزینه صرافی، بیمه و سایر هزینه‌های احتمالی در این برآورد لحاظ نشده‌اند مگر در قرارداد نهایی تصریح شوند.</p>
+  <p>۶. مبدأ، مقصد، نحوه تحویل، بازرسی و شرایط تأخیر، خسارت، فسخ و حل اختلاف با توافق کتبی و مطابق قوانین لازم‌الاجرا تعیین می‌شود. این متن نمونه است و پیش از استفاده قراردادی به بررسی حقوقی نیاز دارد.</p></div>
+  <div class="signatures"><span>نام و امضای خریدار</span><span>نام و امضای واسطه</span></div>
+</article>
+
 <script src="products.js?v=306"></script>
+<script src="proforma.js?v=1"></script>
 <script src="exchange-rate.js"></script>
 <script>
 // ── رندر صفحه بر اساس ?id= ──
 const id = new URLSearchParams(location.search).get("id");
 const productId = Object.hasOwn(PRODUCTS, id) ? id : "1";
 const p = PRODUCTS[productId];
+ParhamProforma.init(p, productId);
 
 document.title = p.fa + " | بازرگانی پرهام (شیروی)";
 document.getElementById("crumbName").textContent = p.fa;
