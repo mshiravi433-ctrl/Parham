@@ -25,7 +25,10 @@
     const saleUnit = (product.unit.match(/قیمت\s+(هر\s+[^\s(]+)/) || [])[1] || 'واحد فروش';
     const weightSpec = product.specs.find(([key]) => /^(وزن|وزن محصول|وزن خالص)$/.test(key.trim()));
     el('quoteUnit').textContent = saleUnit;
-    el('quoteReference').textContent = 'قیمت درج‌شده: ' + product.price + '؛ حداقل سفارش ثبت‌شده: ' + product.moq + '. قیمت توافقی هر ' + saleUnit.replace(/^هر\s*/, '') + ' را تأیید و وارد کنید.';
+    const priceMatch = product.price.trim().match(/^(از\s*)?\$([\d,]+(?:\.\d+)?)$/);
+    const catalogPrice = priceMatch ? number(priceMatch[2]) : NaN;
+    el('quotePrice').value = Number.isFinite(catalogPrice) && catalogPrice > 0 ? String(catalogPrice) : '';
+    el('quoteReference').textContent = 'قیمت درج‌شده: ' + product.price + '؛ حداقل سفارش ثبت‌شده: ' + product.moq + '. ' + (priceMatch && priceMatch[1] ? 'محاسبه با قیمت پایه انجام می‌شود؛ قیمت مدل و مقدار انتخابی باید تأیید شود.' : 'محاسبه با قیمت درج‌شده کالا است و قیمت نهایی باید تأیید شود.');
     const weightRef = typeof WEIGHT_REFERENCES !== 'undefined' ? WEIGHT_REFERENCES[productId] : null;
     el('quoteWeightReference').textContent = weightRef ? weightRef.text : (weightSpec ? 'وزن درج‌شده در مشخصات: ' + weightSpec[1] + '؛ ارتباط آن با واحد فروش و وزن بسته‌بندی را تأیید کنید.' : 'وزن قابل اتکا برای واحد فروش ثبت نشده است؛ از فروشنده استعلام و وارد کنید.');
     if (weightRef) {
@@ -70,7 +73,7 @@
       set('printFeatures', display('quoteFeatures') || 'مشخصات انتخابی اعلام نشده؛ نیازمند تأیید');
       set('printCustomer', display('quoteCustomer') || 'تعیین نشده');
       set('printQty', fmt.format(result.quantity) + ' × ' + saleUnit);
-      set('printUnitPrice', '$' + money.format(result.unitPrice));
+      set('printUnitPrice', (priceMatch && priceMatch[1] ? 'قیمت پایه از ' : '') + '$' + money.format(result.unitPrice));
       set('printWeightUnit', fmt.format(result.kgPerUnit) + ' کیلوگرم برای ' + saleUnit);
       set('printTotalWeight', fmt.format(result.totalWeight) + ' کیلوگرم');
       for (const [target, source] of [['printGoods','quoteGoods'],['printFreightYuan','quoteFreightYuan'],['printFreight','quoteFreight'],['printFee','quoteFee'],['printTotal','quoteTotal']]) set(target, el(source).textContent);

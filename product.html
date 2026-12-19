@@ -247,14 +247,14 @@ body{background:#101719;background-image:radial-gradient(ellipse at 80% -10%,#31
       <form id="quoteForm" novalidate><div class="quote-grid">
         <div class="quote-field"><label for="quoteCustomer">نام خریدار (اختیاری)</label><input id="quoteCustomer" autocomplete="name" placeholder="نام و نام خانوادگی"></div>
         <div class="quote-field"><label for="quoteQty">مقدار سفارش بر حسب <span id="quoteUnit"></span></label><input id="quoteQty" inputmode="decimal" required placeholder="مثلاً ۲۰۰۰"></div>
-        <div class="quote-field"><label for="quotePrice">قیمت توافقی هر واحد فروش (دلار)</label><input id="quotePrice" inputmode="decimal" required placeholder="مثلاً ۱.۵"></div>
+        <div class="quote-field"><label for="quotePrice">قیمت درج‌شده هر واحد فروش (دلار)</label><input id="quotePrice" readonly required></div>
         <div class="quote-field"><label for="quoteWeight">وزن حمل هر واحد فروش</label><input id="quoteWeight" inputmode="decimal" required placeholder="مثلاً ۵۰"></div>
         <div class="quote-field"><label for="quoteWeightUnit">واحد وزن واردشده</label><select id="quoteWeightUnit"><option value="g">گرم</option><option value="kg">کیلوگرم</option></select></div>
         <div class="quote-field full"><label for="quoteFeatures">رنگ، سایز، مدل یا ویژگی درخواستی</label><input id="quoteFeatures" placeholder="مثلاً رزین سفید، بسته‌بندی ۲۰ کیلوگرمی"></div>
       </div><p class="quote-note">وزن باید مربوط به یک واحد فروش و شامل بسته‌بندی قابل حمل باشد. حمل زمینی تقریبی: هر کیلوگرم ۵۰ یوان. برای جفت، ست، لیتر یا مترمربع، وزن همان واحد را وارد کنید.</p>
       <div id="quoteResults" class="quote-results" aria-live="polite" hidden>
         <div class="quote-line"><span>وزن کل</span><b id="quoteTotalWeight"></b></div><div class="quote-line"><span>مبلغ کالا</span><b id="quoteGoods"></b></div><div class="quote-line"><span>حمل زمینی (یوان)</span><b id="quoteFreightYuan"></b></div><div class="quote-line"><span>حمل زمینی (دلار)</span><b id="quoteFreight"></b></div><div class="quote-line"><span>حق‌الزحمه: ۷٪ جمع کالا و حمل</span><b id="quoteFee"></b></div><div class="quote-line"><span>جمع برآوردی</span><b id="quoteTotal"></b></div>
-      </div><div class="quote-actions"><button class="btn gold" type="submit" id="quotePrint" disabled>چاپ پیش‌فاکتور</button><span class="quote-note" id="quoteMissing">برای محاسبه، مقدار، قیمت و وزن معتبر را وارد کنید.</span></div>
+      </div><div class="quote-actions"><button class="btn gold" type="submit" id="quotePrint" disabled>چاپ پیش‌فاکتور</button><span class="quote-note" id="quoteMissing">برای محاسبه، مقدار و وزن معتبر وارد کنید؛ قیمت کالا نیز باید موجود باشد.</span></div>
       </form></div>
   </section>
 
@@ -322,7 +322,7 @@ body{background:#101719;background-image:radial-gradient(ellipse at 80% -10%,#31
 <article id="invoicePrint" class="invoice-print" aria-label="نسخه چاپی پیش‌فاکتور">
   <h1>پیش‌فاکتور برآوردی بازرگانی پرهام (شیروی)</h1><p>تاریخ تهیه: <span id="printDate"></span> | شماره تماس: ۰۹۱۳۱۱۲۷۲۷۸</p>
   <p>این سند صرفاً برآورد است؛ به‌تنهایی سفارش، پرداخت، بیمه یا قرارداد قطعی را اثبات نمی‌کند.</p>
-  <table><tbody><tr><th>خریدار</th><td id="printCustomer"></td></tr><tr><th>کالا</th><td id="printProduct"></td></tr><tr><th>مشخصات / رنگ انتخابی</th><td id="printFeatures"></td></tr><tr><th>مقدار و واحد فروش</th><td id="printQty"></td></tr><tr><th>قیمت توافقی هر واحد</th><td id="printUnitPrice"></td></tr><tr><th>وزن حمل هر واحد</th><td id="printWeightUnit"></td></tr><tr><th>وزن کل برآوردی</th><td id="printTotalWeight"></td></tr><tr><th>جمع کالا</th><td id="printGoods"></td></tr><tr><th>حمل زمینی (۵۰ یوان برای هر کیلوگرم)</th><td id="printFreightYuan"></td></tr><tr><th>معادل دلاری حمل</th><td id="printFreight"></td></tr><tr><th>حق‌الزحمه واسطه‌گری (۷٪ کالا و حمل)</th><td id="printFee"></td></tr><tr class="invoice-total"><th>جمع برآوردی قابل پرداخت</th><td id="printTotal"></td></tr></tbody></table>
+  <table><tbody><tr><th>خریدار</th><td id="printCustomer"></td></tr><tr><th>کالا</th><td id="printProduct"></td></tr><tr><th>مشخصات / رنگ انتخابی</th><td id="printFeatures"></td></tr><tr><th>مقدار و واحد فروش</th><td id="printQty"></td></tr><tr><th>قیمت درج‌شده هر واحد</th><td id="printUnitPrice"></td></tr><tr><th>وزن حمل هر واحد</th><td id="printWeightUnit"></td></tr><tr><th>وزن کل برآوردی</th><td id="printTotalWeight"></td></tr><tr><th>جمع کالا</th><td id="printGoods"></td></tr><tr><th>حمل زمینی (۵۰ یوان برای هر کیلوگرم)</th><td id="printFreightYuan"></td></tr><tr><th>معادل دلاری حمل</th><td id="printFreight"></td></tr><tr><th>حق‌الزحمه واسطه‌گری (۷٪ کالا و حمل)</th><td id="printFee"></td></tr><tr class="invoice-total"><th>جمع برآوردی قابل پرداخت</th><td id="printTotal"></td></tr></tbody></table>
   <h2>شرایط پیشنهادی — نیازمند بررسی و توافق نهایی طرفین</h2><div class="terms">
   <p>۱. آماده‌سازی کالا حدود ۱۰ روز و حمل زمینی حدود ۴۵ تا ۶۰ روز پس از آماده‌سازی برآورد می‌شود. این زمان‌ها تقریبی‌اند و به موجودی، تشریفات، شرایط حمل و عوامل خارج از کنترل وابسته‌اند.</p>
   <p>۲. مبلغ کالا پیش از ارسال باید از طریق صرافی مورد توافق طرفین پرداخت شود. مشخصات صرافی، مبلغ نهایی، نحوه پرداخت و رسید، پس از تأیید مستقل و توافق کتبی مشخص می‌شود؛ بدون تأیید مقصد وجه پرداخت نکنید.</p>
@@ -335,7 +335,7 @@ body{background:#101719;background-image:radial-gradient(ellipse at 80% -10%,#31
 
 <script src="products.js?v=313"></script>
 <script src="weight-data.js?v=9"></script>
-<script src="proforma.js?v=3"></script>
+<script src="proforma.js?v=4"></script>
 <script src="exchange-rate.js"></script>
 <script>
 // ── رندر صفحه بر اساس ?id= ──
