@@ -6,14 +6,14 @@
     if (!/^(?:\d+\.?\d*|\.\d+)$/.test(normalized)) return NaN;
     return Number(normalized);
   }
-  function calculate({ quantity, unitPrice, weight, weightUnit, yuanPerDollar }) {
-    const q = number(quantity), price = number(unitPrice), w = number(weight), rate = number(yuanPerDollar);
-    if (![q, price, w, rate].every(Number.isFinite) || q <= 0 || price <= 0 || w <= 0 || rate <= 0 || !['kg','g'].includes(weightUnit)) return null;
+  function calculate({ quantity, unitPrice, weight, weightUnit }) {
+    const q = number(quantity), price = number(unitPrice), w = number(weight);
+    if (![q, price, w].every(Number.isFinite) || q <= 0 || price <= 0 || w <= 0 || !['kg','g'].includes(weightUnit)) return null;
     const kgPerUnit = weightUnit === 'g' ? w / 1000 : w;
-    const totalWeight = q * kgPerUnit, goods = q * price, freightYuan = totalWeight * 50, freight = freightYuan / rate;
+    const totalWeight = q * kgPerUnit, goods = q * price, freightYuan = totalWeight * 50, freight = freightYuan * 0.15;
     const commission = (goods + freight) * 0.07, total = goods + freight + commission;
     if (![kgPerUnit, totalWeight, goods, freightYuan, freight, commission, total].every(Number.isFinite)) return null;
-    return { quantity:q, unitPrice:price, kgPerUnit, totalWeight, yuanPerDollar:rate, goods, freightYuan, freight, commission, total };
+    return { quantity:q, unitPrice:price, kgPerUnit, totalWeight, goods, freightYuan, freight, commission, total };
   }
   function init(product, productId) {
     const form = document.getElementById('quoteForm');
@@ -43,7 +43,7 @@
     const colorSpec = product.specs.find(([key]) => /^(رنگ|رنگ‌بندی|رنگ ها|رنگ‌ها)$/.test(key.trim()));
     el('quoteFeatures').value = colorSpec ? 'رنگ: ' + colorSpec[1] : '';
     function update() {
-      const result = calculate({ quantity:display('quoteQty'), unitPrice:display('quotePrice'), weight:display('quoteWeight'), weightUnit:display('quoteWeightUnit'), yuanPerDollar:display('quoteRate') });
+      const result = calculate({ quantity:display('quoteQty'), unitPrice:display('quotePrice'), weight:display('quoteWeight'), weightUnit:display('quoteWeightUnit') });
       el('quoteResults').hidden = !result;
       el('quotePrint').disabled = !result;
       el('quoteMissing').hidden = !!result;
@@ -73,7 +73,6 @@
       set('printUnitPrice', '$' + money.format(result.unitPrice));
       set('printWeightUnit', fmt.format(result.kgPerUnit) + ' کیلوگرم برای ' + saleUnit);
       set('printTotalWeight', fmt.format(result.totalWeight) + ' کیلوگرم');
-      set('printRate', fmt.format(result.yuanPerDollar) + ' یوان برای هر ۱ دلار (ورودی کاربر)');
       for (const [target, source] of [['printGoods','quoteGoods'],['printFreightYuan','quoteFreightYuan'],['printFreight','quoteFreight'],['printFee','quoteFee'],['printTotal','quoteTotal']]) set(target, el(source).textContent);
       window.print();
     });
