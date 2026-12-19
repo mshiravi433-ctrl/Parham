@@ -3,8 +3,8 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>بازرگانی پرهام (شیروی) | محصولات صنعتی وارداتی — صنایع آب و فاضلاب</title>
-<meta name="description" content="بازرگانی پرهام (شیروی)؛ تأمین‌کننده محصولات صنعتی وارداتی ویژه صنایع آب و فاضلاب خانگی — ابزار، دستگاه، فوم، رزین، پنل PVC، فیلتر آب و آسانسور با قیمت دلاری.">
+<title>بازرگانی پرهام (شیروی) | محصولات و تجهیزات برای صنایع گوناگون</title>
+<meta name="description" content="بازرگانی پرهام (شیروی)؛ تأمین محصولات صنعتی وارداتی برای صنایع گوناگون؛ ابزار، ماشین‌آلات، رزین، پنل، تجهیزات ساختمان و کالاهای تخصصی با قیمت دلاری.">
 <link rel="icon" type="image/svg+xml" href="logo.svg?v=2">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -254,6 +254,21 @@ footer{margin-top:70px;padding:34px 0 10px;border-top:1px solid rgba(255,255,255
   html{scroll-behavior:auto}
   .reveal{opacity:1;transform:none;transition:none}
 }
+
+/* نمای تازه: بنر صنعتی، دسته‌بندی ریلی و منوی شیشه‌ای */
+.hero{padding:90px 0 38px;isolation:isolate}
+.hero::before{inset:0;height:auto;background:linear-gradient(180deg,rgba(8,9,9,.68),rgba(8,9,9,.76) 64%,var(--bg)),url('assets/industry-hero.jpg') center 45%/cover no-repeat;z-index:-2}
+.hero::after{z-index:-1;opacity:.18}
+.hero .lead{color:rgba(255,255,255,.86);text-shadow:0 2px 14px #000}
+.hero h1{text-shadow:0 4px 30px #000}
+.stats{background:rgba(22,21,18,.58);box-shadow:0 18px 55px rgba(0,0,0,.25)}
+.cats{display:flex;gap:18px;overflow-x:auto;overscroll-behavior-inline:contain;scroll-snap-type:x mandatory;padding:8px 2px 24px;scrollbar-color:var(--gold-deep) rgba(255,255,255,.06);scrollbar-width:thin}
+.cats .cat{flex:0 0 290px;min-height:245px;scroll-snap-align:start}
+.cats .cat:hover{transform:translateY(-4px)}
+.filters:not(.sub){flex-wrap:nowrap;justify-content:flex-start;overflow-x:auto;overscroll-behavior-inline:contain;padding:4px 2px 12px;scrollbar-width:thin;scrollbar-color:var(--gold-deep) transparent}
+.filters:not(.sub) .filter-chip{white-space:nowrap;flex:none}
+.dock{background:linear-gradient(135deg,rgba(54,52,46,.62),rgba(14,14,13,.66));border:1px solid rgba(255,255,255,.2);backdrop-filter:blur(28px) saturate(1.8);-webkit-backdrop-filter:blur(28px) saturate(1.8);box-shadow:0 20px 65px rgba(0,0,0,.58),inset 0 1px 0 rgba(255,255,255,.18)}
+@media(max-width:620px){.hero{padding:65px 0 25px}.cats .cat{flex-basis:260px;min-height:220px}.dock{max-width:calc(100vw - 20px);bottom:10px}.dock-item{min-width:0;flex:1}.head{margin-bottom:28px}section{padding-top:55px}}
 </style>
 </head>
 <body>
@@ -272,17 +287,17 @@ footer{margin-top:70px;padding:34px 0 10px;border-top:1px solid rgba(255,255,255
   <!-- هیرو -->
   <section class="hero" id="home">
     <div class="wrap">
-      <span class="pill"><i></i> واردات مستقیم • حداقل سفارش ۲٬۰۰۰</span>
-      <h1>محصولات <span class="grad">صنعتی وارداتی</span><br>ویژه صنایع آب و فاضلاب خانگی</h1>
+      <span class="pill"><i></i> تأمین و واردات برای صنایع گوناگون</span>
+      <h1>محصولات <span class="grad">صنعتی وارداتی</span><br>برای صنایع گوناگون</h1>
       <p class="lead">بازرگانی پرهام (شیروی) تأمین‌کنندهٔ تجهیزات و اقلام مصرفی صنعتی؛ از دستکش‌های ایمنی و ابزار دستی
-        تا دستگاه‌های صنعتی و تجهیزات تخصصی آب و فاضلاب — با قیمت‌گذاری دلاری، تضمین اصالت کالا و ارسال تا درب فروشگاه شما.</p>
+        تا ماشین‌آلات، تجهیزات ساختمانی و کالاهای تخصصی صنایع گوناگون — با قیمت‌گذاری دلاری و ارسال تا درب فروشگاه شما.</p>
       <div class="hero-cta">
         <a class="btn gold" href="#products">مشاهده محصولات</a>
         <a class="btn ghost" href="#request">ثبت درخواست</a>
       </div>
 
       <div class="stats reveal">
-        <div class="stat"><b>+۲۰۶</b><span>محصول فعال در کاتالوگ</span></div>
+        <div class="stat"><b>+۳۰۵</b><span>محصول فعال در کاتالوگ</span></div>
         <div class="stat"><b>قیمت دلاری</b><span>نرخ رقابتی عمده</span></div>
         <div class="stat"><b>۴۵ تا ۱۲۰ روز</b><span>ارسال زمینی و دریایی تا درب فروشگاه</span></div>
         <div class="stat"><b>تضمین اصالت</b><span>بازرسی پیش از ارسال</span></div>
@@ -296,9 +311,9 @@ footer{margin-top:70px;padding:34px 0 10px;border-top:1px solid rgba(255,255,255
       <div class="head reveal">
         <span class="eyebrow">دسته‌بندی‌ها</span>
         <h2>دسته‌های محصولات صنعتی</h2>
-        <p>برای مشاهدهٔ محصولات هر دسته، روی کارت آن کلیک کنید.</p>
+        <p>دسته‌ها را ورق بزنید و برای دیدن محصولات، دستهٔ موردنظرتان را انتخاب کنید.</p>
       </div>
-      <div class="cats">
+      <div class="cats" tabindex="0" aria-label="فهرست افقی دسته‌بندی محصولات">
         <a class="card cat reveal" href="#products" data-filter-link="glove">
           <span class="cat-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M8 21v-6.5l-2.3-2.2a1.5 1.5 0 0 1 2.2-2.1L9 11.4V4.5a1.5 1.5 0 0 1 3 0v5.2h1V3.5a1.5 1.5 0 0 1 3 0v6.2h1V6.5a1.5 1.5 0 0 1 3 0V15a6 6 0 0 1-6 6H8Z"/></svg></span>
           <h3>دستکش‌های صنعتی</h3>
@@ -377,6 +392,7 @@ footer{margin-top:70px;padding:34px 0 10px;border-top:1px solid rgba(255,255,255
           <p>دستگاه‌ها و ابزار برش، فرزکاری و فرآوری سنگ و بتن</p>
           <span class="arrow">← مشاهده محصولات</span>
         </a>
+        <a class="card cat reveal" href="#products" data-filter-link="auto"><span class="cat-ico">🚗</span><h3>صنعت خودرو</h3><p>روغن‌ها، روانکارها و قطعات خودرو</p><span class="arrow">← مشاهده محصولات</span></a>
         <a class="card cat reveal" href="#request">
           <span class="cat-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M11 3.5 12.8 8.9 18.2 10.7 12.8 12.5 11 17.9 9.2 12.5 3.8 10.7 9.2 8.9 11 3.5Z"/><path d="M18.5 14.5l.9 2.6 2.6.9-2.6.9-.9 2.6-.9-2.6-2.6-.9 2.6-.9.9-2.6Z"/></svg></span>
           <h3>سفارش ویژه سایر کالاها</h3>
@@ -725,7 +741,11 @@ document.getElementById('priceReset').addEventListener('click', () => {
 // اعمال فیلتر از کارت‌های دسته‌بندی
 document.querySelectorAll('[data-filter-link]').forEach(el => {
   el.addEventListener('click', (e) => {
-    if (el.tagName !== 'A') e.stopPropagation();
+    if (el.tagName !== 'A') {
+      e.preventDefault();
+      e.stopPropagation();
+      document.getElementById('products').scrollIntoView({behavior:'smooth'});
+    }
     setFilter(el.dataset.filterLink);
   });
 });

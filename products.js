@@ -4940,6 +4940,4040 @@ const PRODUCTS = {
     ship: "ارسال تا درب فروشگاه • دریایی ۷۰–۱۲۰ روز • زمینی ۴۵–۶۰ روز",
     url: "https://www.alibaba.com/product-detail/subject_1602029050138.html"
   },
+  207: {
+    "cat": "resin",
+    "catLabel": "رزین‌ها و ایزوگام",
+    "fa": "پوشش پودری اپوکسی پلی‌استر برنز چکشی",
+    "en": "Antique Bronze Powder Coating Polyester Epoxy Resin Metallic Pigment Hammer Tone",
+    "badge": "پوشش پودری",
+    "price": "$4.35",
+    "unit": "قیمت هر کیلوگرم",
+    "tiers": [
+      [
+        "۱۰۰ تا ۴۹۹ کیلوگرم",
+        "$4.35 / کیلوگرم"
+      ],
+      [
+        "۵۰۰ تا ۹۹۹ کیلوگرم",
+        "$4.17 / کیلوگرم"
+      ],
+      [
+        "۱٬۰۰۰ کیلوگرم و بیشتر",
+        "$3.83 / کیلوگرم"
+      ]
+    ],
+    "moq": "۱۰۰ کیلوگرم",
+    "chips": [
+      "پوشش پودری",
+      "پلی‌استر اپوکسی با رنگدانه فلزی",
+      "پاشش الکترواستاتیک"
+    ],
+    "imgs": [
+      "https://s.alicdn.com/@sc04/kf/Hfd2a41c23f2d4826a9d66a9d662a9e958.png_960x960q80.jpg"
+    ],
+    "specs": [
+      [
+        "نوع",
+        "پوشش پودری"
+      ],
+      [
+        "ماده اصلی",
+        "پلی‌استر اپوکسی با رنگدانه فلزی"
+      ],
+      [
+        "روش اجرا",
+        "پاشش الکترواستاتیک"
+      ],
+      [
+        "حداقل سفارش",
+        "۱۰۰ کیلوگرم"
+      ]
+    ],
+    "desc": "پوشش پودری اپوکسی پلی‌استر برنز چکشی؛ اطلاعات و شرایط سفارش بر اساس آگهی تأمین‌کننده است.",
+    "supplier": "Guangdong Shangcai New Materials Co., Ltd.",
+    "ship": "ارسال تا درب فروشگاه • دریایی ۷۰–۱۲۰ روز • زمینی ۴۵–۶۰ روز",
+    "url": "https://www.alibaba.com/product-detail/subject_1602018575412.html"
+  },
+  208: {
+    "cat": "resin",
+    "catLabel": "رزین‌ها و ایزوگام",
+    "fa": "رنگ پودری پلی‌استر RAL 2000",
+    "en": "Polyester Powder Coating RAL 2000 for Metal",
+    "badge": "رنگ پودری پلی‌استر",
+    "price": "$6.09",
+    "unit": "قیمت هر کیلوگرم",
+    "tiers": [
+      [
+        "۱۰۰ تا ۴۹۹ کیلوگرم",
+        "$6.09 / کیلوگرم"
+      ],
+      [
+        "۵۰۰ تا ۹۹۹ کیلوگرم",
+        "$5.92 / کیلوگرم"
+      ],
+      [
+        "۱٬۰۰۰ کیلوگرم و بیشتر",
+        "$5.75 / کیلوگرم"
+      ]
+    ],
+    "moq": "۱۰۰ کیلوگرم",
+    "chips": [
+      "رنگ پودری پلی‌استر",
+      "پلی‌استر",
+      "پاشش الکترواستاتیک"
+    ],
+    "imgs": [
+      "https://s.alicdn.com/@sc04/kf/H5607b32db7ca4b2d878481fa87a030f4l.png_960x960q80.jpg"
+    ],
+    "specs": [
+      [
+        "نوع",
+        "رنگ پودری پلی‌استر"
+      ],
+      [
+        "ماده اصلی",
+        "پلی‌استر"
+      ],
+      [
+        "روش اجرا",
+        "پاشش الکترواستاتیک"
+      ],
+      [
+        "حداقل سفارش",
+        "۱۰۰ کیلوگرم"
+      ]
+    ],
+    "desc": "رنگ پودری پلی‌استر RAL 2000؛ اطلاعات و شرایط سفارش بر اساس آگهی تأمین‌کننده است.",
+    "supplier": "Guangdong Shangcai New Materials Co., Ltd.",
+    "ship": "ارسال تا درب فروشگاه • دریایی ۷۰–۱۲۰ روز • زمینی ۴۵–۶۰ روز",
+    "url": "https://www.alibaba.com/product-detail/subject_1602044617248.html"
+  },
+  209: {
+    "cat": "resin",
+    "catLabel": "رزین‌ها و ایزوگام",
+    "fa": "پوشش پودری مات با بافت شنی",
+    "en": "Sand Texture Matte Powder Coating Weather and UV Resistant",
+    "badge": "بافت شنی مات",
+    "price": "$3.13",
+    "unit": "قیمت هر کیلوگرم",
+    "tiers": [
+      [
+        "۱۰۰ تا ۴۹۹ کیلوگرم",
+        "$3.13 / کیلوگرم"
+      ],
+      [
+        "۵۰۰ تا ۹۹۹ کیلوگرم",
+        "$2.96 / کیلوگرم"
+      ],
+      [
+        "۱٬۰۰۰ کیلوگرم و بیشتر",
+        "$2.78 / کیلوگرم"
+      ]
+    ],
+    "moq": "۱۰۰ کیلوگرم",
+    "chips": [
+      "بافت شنی مات",
+      "پلی‌استر / اپوکسی",
+      "پاشش الکترواستاتیک"
+    ],
+    "imgs": [
+      "https://s.alicdn.com/@sc04/kf/H80b0364aa9494a60895fd16fef79fe91L.png_960x960q80.jpg"
+    ],
+    "specs": [
+      [
+        "نوع",
+        "بافت شنی مات"
+      ],
+      [
+        "ماده اصلی",
+        "پلی‌استر / اپوکسی"
+      ],
+      [
+        "روش اجرا",
+        "پاشش الکترواستاتیک"
+      ],
+      [
+        "حداقل سفارش",
+        "۱۰۰ کیلوگرم"
+      ]
+    ],
+    "desc": "پوشش پودری مات با بافت شنی؛ اطلاعات و شرایط سفارش بر اساس آگهی تأمین‌کننده است.",
+    "supplier": "Guangdong Shangcai New Materials Co., Ltd.",
+    "ship": "ارسال تا درب فروشگاه • دریایی ۷۰–۱۲۰ روز • زمینی ۴۵–۶۰ روز",
+    "url": "https://www.alibaba.com/product-detail/subject_1602010483609.html"
+  },
+  210: {
+    "cat": "resin",
+    "catLabel": "رزین‌ها و ایزوگام",
+    "fa": "پوشش کف پلی‌آسپارتیک و پلی‌اوره رنگی",
+    "en": "Polyaspartic Floor Coatings Epoxy Colour Flakes Polyurea",
+    "badge": "پوشش کف",
+    "price": "$18",
+    "unit": "قیمت هر کیلوگرم",
+    "tiers": [
+      [
+        "۱۰۰ تا ۴۹۹ کیلوگرم",
+        "$18 / کیلوگرم"
+      ],
+      [
+        "۵۰۰ تا ۱٬۹۹۹ کیلوگرم",
+        "$15 / کیلوگرم"
+      ],
+      [
+        "۲٬۰۰۰ کیلوگرم و بیشتر",
+        "$10 / کیلوگرم"
+      ]
+    ],
+    "moq": "۱۰۰ کیلوگرم",
+    "chips": [
+      "پوشش کف",
+      "پلی‌آسپارتیک",
+      "قلم‌مو"
+    ],
+    "imgs": [
+      "https://s.alicdn.com/@sc04/kf/Hf2e582d052324db2bd75edce31e531c5L.jpg_960x960q80.jpg"
+    ],
+    "specs": [
+      [
+        "نوع",
+        "پوشش کف"
+      ],
+      [
+        "ماده اصلی",
+        "پلی‌آسپارتیک"
+      ],
+      [
+        "روش اجرا",
+        "قلم‌مو"
+      ],
+      [
+        "حداقل سفارش",
+        "۱۰۰ کیلوگرم"
+      ]
+    ],
+    "desc": "پوشش کف پلی‌آسپارتیک و پلی‌اوره رنگی؛ اطلاعات و شرایط سفارش بر اساس آگهی تأمین‌کننده است.",
+    "supplier": "Tianjin Kaida Science And Technology Co., Ltd.",
+    "ship": "ارسال تا درب فروشگاه • دریایی ۷۰–۱۲۰ روز • زمینی ۴۵–۶۰ روز",
+    "url": "https://www.alibaba.com/product-detail/subject_1601250944146.html"
+  },
+  211: {
+    "cat": "resin",
+    "catLabel": "رزین‌ها و ایزوگام",
+    "fa": "رزین اپوکسی شفاف کفپوش سه‌بعدی",
+    "en": "Clear Epoxy Resin Flooring Metallic Floor 3D Floor Coating",
+    "badge": "اپوکسی مایع",
+    "price": "$4",
+    "unit": "قیمت هر کیلوگرم",
+    "tiers": [
+      [
+        "۵۰۰ تا ۹۹۹ کیلوگرم",
+        "$4 / کیلوگرم"
+      ],
+      [
+        "۱٬۰۰۰ کیلوگرم و بیشتر",
+        "$3.40 / کیلوگرم"
+      ]
+    ],
+    "moq": "۵۰۰ کیلوگرم",
+    "chips": [
+      "اپوکسی مایع",
+      "اپوکسی",
+      "قلم‌مو"
+    ],
+    "imgs": [
+      "https://s.alicdn.com/@sc04/kf/Hf0b88d665daf471a92c169f7ae2f332cD.jpg_960x960q80.jpg"
+    ],
+    "specs": [
+      [
+        "نوع",
+        "اپوکسی مایع"
+      ],
+      [
+        "ماده اصلی",
+        "اپوکسی"
+      ],
+      [
+        "روش اجرا",
+        "قلم‌مو"
+      ],
+      [
+        "حداقل سفارش",
+        "۵۰۰ کیلوگرم"
+      ]
+    ],
+    "desc": "رزین اپوکسی شفاف کفپوش سه‌بعدی؛ اطلاعات و شرایط سفارش بر اساس آگهی تأمین‌کننده است.",
+    "supplier": "Tianjin Kaida Science And Technology Co., Ltd.",
+    "ship": "ارسال تا درب فروشگاه • دریایی ۷۰–۱۲۰ روز • زمینی ۴۵–۶۰ روز",
+    "url": "https://www.alibaba.com/product-detail/subject_1601208636384.html"
+  },
+  212: {
+    "cat": "resin",
+    "catLabel": "رزین‌ها و ایزوگام",
+    "fa": "رزین اپوکسی سنگ شسته و سنگ نورانی",
+    "en": "Luminous Glow Stone Epoxy Resin Gravel Washed Stone Coating",
+    "badge": "رزین سنگ شسته",
+    "price": "$5.80",
+    "unit": "قیمت هر کیلوگرم",
+    "tiers": [
+      [
+        "۱۰۰ تا ۴۹۹ کیلوگرم",
+        "$5.80 / کیلوگرم"
+      ],
+      [
+        "۵۰۰ تا ۹۹۹ کیلوگرم",
+        "$5.20 / کیلوگرم"
+      ],
+      [
+        "۱٬۰۰۰ کیلوگرم و بیشتر",
+        "$4.80 / کیلوگرم"
+      ]
+    ],
+    "moq": "۱۰۰ کیلوگرم",
+    "chips": [
+      "رزین سنگ شسته",
+      "سیلیکات، اپوکسی و اکریلیک",
+      "قلم‌مو"
+    ],
+    "imgs": [
+      "https://s.alicdn.com/@sc04/kf/He12cc70399b14106983f80ac0ad2d3159.jpg_960x960q80.jpg"
+    ],
+    "specs": [
+      [
+        "نوع",
+        "رزین سنگ شسته"
+      ],
+      [
+        "ماده اصلی",
+        "سیلیکات، اپوکسی و اکریلیک"
+      ],
+      [
+        "روش اجرا",
+        "قلم‌مو"
+      ],
+      [
+        "حداقل سفارش",
+        "۱۰۰ کیلوگرم"
+      ]
+    ],
+    "desc": "رزین اپوکسی سنگ شسته و سنگ نورانی؛ اطلاعات و شرایط سفارش بر اساس آگهی تأمین‌کننده است.",
+    "supplier": "Tianjin Kaida Science And Technology Co., Ltd.",
+    "ship": "ارسال تا درب فروشگاه • دریایی ۷۰–۱۲۰ روز • زمینی ۴۵–۶۰ روز",
+    "url": "https://www.alibaba.com/product-detail/subject_1601455422015.html"
+  },
+  213: {
+    "cat": "resin",
+    "catLabel": "رزین‌ها و ایزوگام",
+    "fa": "سیلر پایه‌آب بتن مُهرخورده",
+    "en": "Water Based Stamped Concrete Sealer",
+    "badge": "سیلر بتن پایه‌آب",
+    "price": "$4",
+    "unit": "قیمت هر کیلوگرم",
+    "tiers": [
+      [
+        "۵۰ تا ۲۹۹ کیلوگرم",
+        "$4 / کیلوگرم"
+      ],
+      [
+        "۳۰۰ تا ۹۹۹ کیلوگرم",
+        "$3.60 / کیلوگرم"
+      ],
+      [
+        "۱٬۰۰۰ و بیشتر کیلوگرم",
+        "$3.20 / کیلوگرم"
+      ]
+    ],
+    "moq": "۵۰ کیلوگرم",
+    "chips": [
+      "سیلر بتن پایه‌آب"
+    ],
+    "imgs": [
+      "https://s.alicdn.com/@sc04/kf/H3fc62249fbc3486b9ff28cb1ff98dc9c2.jpg_960x960q80.jpg"
+    ],
+    "specs": [
+      [
+        "نوع",
+        "سیلر بتن پایه‌آب"
+      ],
+      [
+        "حداقل سفارش",
+        "۵۰ کیلوگرم"
+      ]
+    ],
+    "desc": "سیلر پایه‌آب بتن مُهرخورده؛ مشخصات و قیمت بر اساس آگهی تأمین‌کننده است.",
+    "supplier": "Tianjin Kaida Science And Technology Co., Ltd.",
+    "ship": "ارسال تا درب فروشگاه • دریایی ۷۰–۱۲۰ روز • زمینی ۴۵–۶۰ روز",
+    "url": "https://www.alibaba.com/product-detail/subject_1601209513820.html"
+  },
+  214: {
+    "cat": "resin",
+    "catLabel": "رزین‌ها و ایزوگام",
+    "fa": "رنگ طلایی تزئینی سطوح فلزی و چوبی",
+    "en": "24K Gold Paint Waterproof for Metal and Wood",
+    "badge": "رنگ طلایی پایه‌آب",
+    "price": "$10.44",
+    "unit": "قیمت هر کیلوگرم",
+    "tiers": [
+      [
+        "۱۰۰ تا ۴۹۹ کیلوگرم",
+        "$10.44 / کیلوگرم"
+      ],
+      [
+        "۵۰۰ تا ۹۹۹ کیلوگرم",
+        "$6.96 / کیلوگرم"
+      ],
+      [
+        "۱٬۰۰۰ و بیشتر کیلوگرم",
+        "$5.22 / کیلوگرم"
+      ]
+    ],
+    "moq": "۱۰۰ کیلوگرم",
+    "chips": [
+      "رنگ طلایی پایه‌آب"
+    ],
+    "imgs": [
+      "https://s.alicdn.com/@sc04/kf/H79b1b2f053d848e79989cb163410cafbo.png_960x960q80.jpg"
+    ],
+    "specs": [
+      [
+        "نوع",
+        "رنگ طلایی پایه‌آب"
+      ],
+      [
+        "حداقل سفارش",
+        "۱۰۰ کیلوگرم"
+      ]
+    ],
+    "desc": "رنگ طلایی تزئینی سطوح فلزی و چوبی؛ مشخصات و قیمت بر اساس آگهی تأمین‌کننده است.",
+    "supplier": "Foshan City Nanhai Wanlei Building Paint Co., Ltd.",
+    "ship": "ارسال تا درب فروشگاه • دریایی ۷۰–۱۲۰ روز • زمینی ۴۵–۶۰ روز",
+    "url": "https://www.alibaba.com/product-detail/subject_1601694108588.html"
+  },
+  215: {
+    "cat": "resin",
+    "catLabel": "رزین‌ها و ایزوگام",
+    "fa": "دستگاه شست‌وشو و براق‌کننده کف ۱۷ اینچ",
+    "en": "17 inch Marble Terrazzo Tile Floor Cleaning Burnisher Machine",
+    "badge": "براق‌کننده کف ۱۷ اینچ",
+    "price": "$495",
+    "unit": "قیمت هر دستگاه",
+    "tiers": [
+      [
+        "۲ تا ۹ دستگاه",
+        "$495 / دستگاه"
+      ],
+      [
+        "۱۰ تا ۹۹ دستگاه",
+        "$445 / دستگاه"
+      ],
+      [
+        "۱۰۰ و بیشتر دستگاه",
+        "$420 / دستگاه"
+      ]
+    ],
+    "moq": "۲ دستگاه",
+    "chips": [
+      "براق‌کننده کف ۱۷ اینچ"
+    ],
+    "imgs": [
+      "https://s.alicdn.com/@sc04/kf/H4e366054dd3a4f1190054082211bac20n.jpg_960x960q80.jpg"
+    ],
+    "specs": [
+      [
+        "نوع",
+        "براق‌کننده کف ۱۷ اینچ"
+      ],
+      [
+        "حداقل سفارش",
+        "۲ دستگاه"
+      ]
+    ],
+    "desc": "دستگاه شست‌وشو و براق‌کننده کف ۱۷ اینچ؛ مشخصات و قیمت بر اساس آگهی تأمین‌کننده است.",
+    "supplier": "Jining Sihok Machinery Co., Ltd.",
+    "ship": "ارسال تا درب فروشگاه • دریایی ۷۰–۱۲۰ روز • زمینی ۴۵–۶۰ روز",
+    "url": "https://www.alibaba.com/product-detail/subject_1600629249361.html"
+  },
+  216: {
+    "cat": "resin",
+    "catLabel": "رزین‌ها و ایزوگام",
+    "fa": "دستگاه دستی لبه‌ساب بتن چهار دیسک ۳۶۰۰ وات",
+    "en": "3600W Handheld 4-Disc Concrete Edge Grinder",
+    "badge": "لبه‌ساب دستی ۳۶۰۰ وات",
+    "price": "$168",
+    "unit": "قیمت هر دستگاه",
+    "tiers": [
+      [
+        "۱ تا ۴ دستگاه",
+        "$168 / دستگاه"
+      ],
+      [
+        "۵ تا ۹ دستگاه",
+        "$135 / دستگاه"
+      ],
+      [
+        "۱۰ و بیشتر دستگاه",
+        "$95 / دستگاه"
+      ]
+    ],
+    "moq": "۱ دستگاه",
+    "chips": [
+      "لبه‌ساب دستی ۳۶۰۰ وات"
+    ],
+    "imgs": [
+      "https://s.alicdn.com/@sc04/kf/Ha0b762f94bd049a18fffee5b8229ae3am.png_960x960q80.jpg"
+    ],
+    "specs": [
+      [
+        "نوع",
+        "لبه‌ساب دستی ۳۶۰۰ وات"
+      ],
+      [
+        "حداقل سفارش",
+        "۱ دستگاه"
+      ]
+    ],
+    "desc": "دستگاه دستی لبه‌ساب بتن چهار دیسک ۳۶۰۰ وات؛ مشخصات و قیمت بر اساس آگهی تأمین‌کننده است.",
+    "supplier": "Jining Sihok Machinery Co., Ltd.",
+    "ship": "ارسال تا درب فروشگاه • دریایی ۷۰–۱۲۰ روز • زمینی ۴۵–۶۰ روز",
+    "url": "https://www.alibaba.com/product-detail/subject_11000031804070.html"
+  },
+  217: {
+    "cat": "resin",
+    "catLabel": "رزین‌ها و ایزوگام",
+    "fa": "دستگاه کفسابی بتن و گرانیت ۱۵ کیلووات",
+    "en": "15KW Concrete Granite Floor Grinder and Polisher",
+    "badge": "کفسابی ۱۵ کیلووات",
+    "price": "$2,000",
+    "unit": "قیمت هر دستگاه",
+    "tiers": [
+      [
+        "۱ تا ۹ دستگاه",
+        "$2,000 / دستگاه"
+      ],
+      [
+        "۱۰ تا ۱۹ دستگاه",
+        "$1,500 / دستگاه"
+      ],
+      [
+        "۲۰ و بیشتر دستگاه",
+        "$1,000 / دستگاه"
+      ]
+    ],
+    "moq": "۱ دستگاه",
+    "chips": [
+      "کفسابی ۱۵ کیلووات"
+    ],
+    "imgs": [
+      "https://s.alicdn.com/@sc04/kf/H32573dd02341413390218357f4f23f99L.png_960x960q80.jpg"
+    ],
+    "specs": [
+      [
+        "نوع",
+        "کفسابی ۱۵ کیلووات"
+      ],
+      [
+        "حداقل سفارش",
+        "۱ دستگاه"
+      ]
+    ],
+    "desc": "دستگاه کفسابی بتن و گرانیت ۱۵ کیلووات؛ مشخصات و قیمت بر اساس آگهی تأمین‌کننده است.",
+    "supplier": "Jining Sihok Machinery Co., Ltd.",
+    "ship": "ارسال تا درب فروشگاه • دریایی ۷۰–۱۲۰ روز • زمینی ۴۵–۶۰ روز",
+    "url": "https://www.alibaba.com/product-detail/subject_1601044256292.html"
+  },
+  218: {
+    "cat": "stone",
+    "catLabel": "صنعت سنگ و بتن",
+    "fa": "دستگاه CNC حکاکی سه‌بعدی سنگ و گرانیت",
+    "en": "3D Marble Granite Stone Carving CNC Router",
+    "badge": "حکاکی سنگ CNC",
+    "price": "$4,500",
+    "unit": "قیمت هر ست",
+    "tiers": [
+      [
+        "۱ تا ۴ ست",
+        "$4,500 / ست"
+      ],
+      [
+        "۵ تا ۹ ست",
+        "$4,000 / ست"
+      ],
+      [
+        "۱۰ و بیشتر ست",
+        "$3,000 / ست"
+      ]
+    ],
+    "moq": "۱ ست",
+    "chips": [
+      "حکاکی سنگ CNC"
+    ],
+    "imgs": [
+      "https://s.alicdn.com/@sc04/kf/Hb0f39157feaa449bbe16432ec9efd26az.jpg_960x960q80.jpg"
+    ],
+    "specs": [
+      [
+        "نوع",
+        "حکاکی سنگ CNC"
+      ],
+      [
+        "حداقل سفارش",
+        "۱ ست"
+      ]
+    ],
+    "desc": "دستگاه CNC حکاکی سه‌بعدی سنگ و گرانیت؛ مشخصات و قیمت بر اساس آگهی تأمین‌کننده است.",
+    "supplier": "Jinan Leeder CNC Technology Co., Ltd.",
+    "ship": "ارسال تا درب فروشگاه • دریایی ۷۰–۱۲۰ روز • زمینی ۴۵–۶۰ روز",
+    "url": "https://www.alibaba.com/product-detail/subject_1600086854582.html"
+  },
+  219: {
+    "cat": "stone",
+    "catLabel": "صنعت سنگ و بتن",
+    "fa": "دستگاه CNC چهار محور حکاکی فوم",
+    "en": "4 Axis Rotary CNC Router Machine for Foam Figures",
+    "badge": "حکاکی فوم چهار محور",
+    "price": "$10,000",
+    "unit": "قیمت هر ست",
+    "tiers": [
+      [
+        "۱ تا ۴ ست",
+        "$10,000 / ست"
+      ],
+      [
+        "۵ تا ۹ ست",
+        "$8,500 / ست"
+      ],
+      [
+        "۱۰ و بیشتر ست",
+        "$7,000 / ست"
+      ]
+    ],
+    "moq": "۱ ست",
+    "chips": [
+      "حکاکی فوم چهار محور"
+    ],
+    "imgs": [
+      "https://s.alicdn.com/@sc04/kf/H309695746cf0463fa1b09c35df3fa8e1z.png_960x960q80.jpg"
+    ],
+    "specs": [
+      [
+        "نوع",
+        "حکاکی فوم چهار محور"
+      ],
+      [
+        "حداقل سفارش",
+        "۱ ست"
+      ]
+    ],
+    "desc": "دستگاه CNC چهار محور حکاکی فوم؛ مشخصات و قیمت بر اساس آگهی تأمین‌کننده است.",
+    "supplier": "Jinan Leeder CNC Technology Co., Ltd.",
+    "ship": "ارسال تا درب فروشگاه • دریایی ۷۰–۱۲۰ روز • زمینی ۴۵–۶۰ روز",
+    "url": "https://www.alibaba.com/product-detail/subject_1601751397813.html"
+  },
+  220: {
+    "cat": "stone",
+    "catLabel": "صنعت سنگ و بتن",
+    "fa": "دستگاه برش پل CNC سنگ پنج محور",
+    "en": "5 Axis CNC Stone Router Bridge Saw",
+    "badge": "برش سنگ پنج محور",
+    "price": "$5,000",
+    "unit": "قیمت هر ست",
+    "tiers": [
+      [
+        "۱ و بیشتر ست",
+        "$5,000 / ست"
+      ]
+    ],
+    "moq": "۱ ست",
+    "chips": [
+      "برش سنگ پنج محور"
+    ],
+    "imgs": [
+      "https://s.alicdn.com/@sc04/kf/Hc9122d76ea9c47839092feee3a0ba46aU.jpg_960x960q80.jpg"
+    ],
+    "specs": [
+      [
+        "نوع",
+        "برش سنگ پنج محور"
+      ],
+      [
+        "حداقل سفارش",
+        "۱ ست"
+      ]
+    ],
+    "desc": "دستگاه برش پل CNC سنگ پنج محور؛ مشخصات و قیمت بر اساس آگهی تأمین‌کننده است.",
+    "supplier": "Shandong Igolden CNC Technology Co., Ltd.",
+    "ship": "ارسال تا درب فروشگاه • دریایی ۷۰–۱۲۰ روز • زمینی ۴۵–۶۰ روز",
+    "url": "https://www.alibaba.com/product-detail/subject_1600914334236.html"
+  },
+  221: {
+    "cat": "stone",
+    "catLabel": "صنعت سنگ و بتن",
+    "fa": "دستگاه پولیش لبه کاشی و سنگ ۱۴ هد",
+    "en": "14 Heads Porcelain Tile Marble Stone Polishing Machine",
+    "badge": "پولیش لبه ۱۴ هد",
+    "price": "$18,800",
+    "unit": "قیمت هر دستگاه",
+    "tiers": [
+      [
+        "۱ تا ۲ دستگاه",
+        "$18,800 / دستگاه"
+      ],
+      [
+        "۳ تا ۴ دستگاه",
+        "$18,000 / دستگاه"
+      ],
+      [
+        "۵ و بیشتر دستگاه",
+        "$17,800 / دستگاه"
+      ]
+    ],
+    "moq": "۱ دستگاه",
+    "chips": [
+      "پولیش لبه ۱۴ هد"
+    ],
+    "imgs": [
+      "https://s.alicdn.com/@sc04/kf/Haca1dfb356f840d38366f8cfe77e4ec1C.png_960x960q80.jpg"
+    ],
+    "specs": [
+      [
+        "نوع",
+        "پولیش لبه ۱۴ هد"
+      ],
+      [
+        "حداقل سفارش",
+        "۱ دستگاه"
+      ]
+    ],
+    "desc": "دستگاه پولیش لبه کاشی و سنگ ۱۴ هد؛ مشخصات و قیمت بر اساس آگهی تأمین‌کننده است.",
+    "supplier": "Foshan Bao Tao Machine & Equipment Co., Ltd.",
+    "ship": "ارسال تا درب فروشگاه • دریایی ۷۰–۱۲۰ روز • زمینی ۴۵–۶۰ روز",
+    "url": "https://www.alibaba.com/product-detail/subject_1601962413707.html"
+  },
+  222: {
+    "cat": "stone",
+    "catLabel": "صنعت سنگ و بتن",
+    "fa": "دستگاه CNC اتوماتیک برش و پولیش سنگ",
+    "en": "Automatic CNC Stone Engraving Cutting Edge Polishing ATC Router",
+    "badge": "سی‌ان‌سی سنگ ۱۰ کیلووات",
+    "price": "$8,200",
+    "unit": "قیمت هر ست",
+    "tiers": [
+      [
+        "۱ تا ۲ ست",
+        "$8,200 / ست"
+      ],
+      [
+        "۳ تا ۴ ست",
+        "$7,900 / ست"
+      ],
+      [
+        "۵ تا ۹ ست",
+        "$7,700 / ست"
+      ],
+      [
+        "۱۰ ست و بیشتر",
+        "$7,300 / ست"
+      ]
+    ],
+    "moq": "۱ ست",
+    "chips": [
+      "سی‌ان‌سی سنگ ۱۰ کیلووات"
+    ],
+    "imgs": [
+      "https://s.alicdn.com/@sc04/kf/Hfa274967fd1f42fb8e379e156d020bfbE.jpg_960x960q80.jpg"
+    ],
+    "specs": [
+      [
+        "نوع",
+        "سی‌ان‌سی سنگ ۱۰ کیلووات"
+      ],
+      [
+        "حداقل سفارش",
+        "۱ ست"
+      ]
+    ],
+    "desc": "دستگاه CNC اتوماتیک برش و پولیش سنگ؛ مشخصات و قیمت بر اساس آگهی تأمین‌کننده است.",
+    "supplier": "Jinan Mingshi Machinery Equipment Co., Ltd.",
+    "ship": "ارسال تا درب فروشگاه • دریایی ۷۰–۱۲۰ روز • زمینی ۴۵–۶۰ روز",
+    "url": "https://www.alibaba.com/product-detail/subject_1601092237218.html"
+  },
+  223: {
+    "cat": "stone",
+    "catLabel": "صنعت سنگ و بتن",
+    "fa": "پولیش بادی خیس سنگ ۵ اینچ",
+    "en": "Wet Air Polisher 5 Inch Pneumatic Stone Polishing Machine",
+    "badge": "پولیش بادی ۴۵۰۰ دور",
+    "price": "$85",
+    "unit": "قیمت هر عدد",
+    "tiers": [
+      [
+        "۱ تا ۵۰ عدد",
+        "$85 / عدد"
+      ],
+      [
+        "۵۱ تا ۱۰۰ عدد",
+        "$78 / عدد"
+      ],
+      [
+        "۱۰۱ عدد و بیشتر",
+        "$71 / عدد"
+      ]
+    ],
+    "moq": "۱ عدد",
+    "chips": [
+      "پولیش بادی ۴۵۰۰ دور"
+    ],
+    "imgs": [
+      "https://s.alicdn.com/@sc04/kf/Hc4381d8cdad746538099535658982dfaJ.jpg_960x960q80.jpg"
+    ],
+    "specs": [
+      [
+        "نوع",
+        "پولیش بادی ۴۵۰۰ دور"
+      ],
+      [
+        "حداقل سفارش",
+        "۱ عدد"
+      ]
+    ],
+    "desc": "پولیش بادی خیس سنگ ۵ اینچ؛ مشخصات و قیمت بر اساس آگهی تأمین‌کننده است.",
+    "supplier": "Xiamen Taiying Diamond Products Co., Ltd.",
+    "ship": "ارسال تا درب فروشگاه • دریایی ۷۰–۱۲۰ روز • زمینی ۴۵–۶۰ روز",
+    "url": "https://www.alibaba.com/product-detail/subject_1601588763348.html"
+  },
+  224: {
+    "cat": "stone",
+    "catLabel": "صنعت سنگ و بتن",
+    "fa": "مینی فرز زاویه‌ای برقی برای کاشی و سنگ",
+    "en": "Mini Micro Angle Grinder Electric Stone Polishing Machine",
+    "badge": "فرز زاویه‌ای ۹۰ درجه",
+    "price": "$34.44",
+    "unit": "قیمت هر عدد",
+    "tiers": [
+      [
+        "۱ تا ۹ عدد",
+        "$34.44 / عدد"
+      ],
+      [
+        "۱۰ تا ۲۹۹ عدد",
+        "$30.87 / عدد"
+      ],
+      [
+        "۳۰۰ تا ۸۹۹ عدد",
+        "$28.50 / عدد"
+      ],
+      [
+        "۹۰۰ عدد و بیشتر",
+        "$26.12 / عدد"
+      ]
+    ],
+    "moq": "۱ عدد",
+    "chips": [
+      "فرز زاویه‌ای ۹۰ درجه"
+    ],
+    "imgs": [
+      "https://s.alicdn.com/@sc04/kf/H83db5635427041d998fbf3cb0dd9497eW.jpg_960x960q80.jpg"
+    ],
+    "specs": [
+      [
+        "نوع",
+        "فرز زاویه‌ای ۹۰ درجه"
+      ],
+      [
+        "حداقل سفارش",
+        "۱ عدد"
+      ]
+    ],
+    "desc": "مینی فرز زاویه‌ای برقی برای کاشی و سنگ؛ مشخصات و قیمت بر اساس آگهی تأمین‌کننده است.",
+    "supplier": "Changzhou Boer High Technology Co., Ltd.",
+    "ship": "ارسال تا درب فروشگاه • دریایی ۷۰–۱۲۰ روز • زمینی ۴۵–۶۰ روز",
+    "url": "https://www.alibaba.com/product-detail/subject_1601545614756.html"
+  },
+  225: {
+    "cat": "stone",
+    "catLabel": "صنعت سنگ و بتن",
+    "fa": "دستگاه پل برش و پولیش CNC سنگ ۴+۱ محور",
+    "en": "Automatic CNC 4+1 Axis Bridge Saw Granite Marble",
+    "badge": "پل برش CNC",
+    "price": "$14,900",
+    "unit": "قیمت هر ست",
+    "tiers": [
+      [
+        "۱ تا ۹ ست",
+        "$14,900 / ست"
+      ],
+      [
+        "۱۰ تا ۱۹ ست",
+        "$13,900 / ست"
+      ],
+      [
+        "۲۰ ست و بیشتر",
+        "$11,000 / ست"
+      ]
+    ],
+    "moq": "۱ ست",
+    "chips": [
+      "پل برش CNC"
+    ],
+    "imgs": [
+      "https://s.alicdn.com/@sc04/kf/Ha76a07fe536a48df8fe9699dafdf2ce0B.jpg_960x960q80.jpg"
+    ],
+    "specs": [
+      [
+        "نوع",
+        "پل برش CNC"
+      ],
+      [
+        "حداقل سفارش",
+        "۱ ست"
+      ]
+    ],
+    "desc": "دستگاه پل برش و پولیش CNC سنگ ۴+۱ محور؛ مشخصات و قیمت بر اساس آگهی تأمین‌کننده است.",
+    "supplier": "Shandong Igolden CNC Technology Co., Ltd.",
+    "ship": "ارسال تا درب فروشگاه • دریایی ۷۰–۱۲۰ روز • زمینی ۴۵–۶۰ روز",
+    "url": "https://www.alibaba.com/product-detail/subject_1601218087433.html"
+  },
+  226: {
+    "cat": "stone",
+    "catLabel": "صنعت سنگ و بتن",
+    "fa": "دستگاه پولیش اتوماتیک تک‌هد اسلب WANLONG",
+    "en": "WANLONG QDM-2000A Single Head Automatic Stone Polisher",
+    "badge": "پولیش اتوماتیک سنگ",
+    "price": "$35,000",
+    "unit": "قیمت هر ست",
+    "tiers": [
+      [
+        "۱ ست و بیشتر",
+        "$35,000 / ست"
+      ]
+    ],
+    "moq": "۱ ست",
+    "chips": [
+      "پولیش اتوماتیک سنگ"
+    ],
+    "imgs": [
+      "https://s.alicdn.com/@sc04/kf/Hb1067f93ef0b466f9b8647cd1d22eff9k.jpg_960x960q80.jpg"
+    ],
+    "specs": [
+      [
+        "نوع",
+        "پولیش اتوماتیک سنگ"
+      ],
+      [
+        "حداقل سفارش",
+        "۱ ست"
+      ]
+    ],
+    "desc": "دستگاه پولیش اتوماتیک تک‌هد اسلب WANLONG؛ مشخصات و قیمت بر اساس آگهی تأمین‌کننده است.",
+    "supplier": "Wanlong Times Technology Co., Ltd.",
+    "ship": "ارسال تا درب فروشگاه • دریایی ۷۰–۱۲۰ روز • زمینی ۴۵–۶۰ روز",
+    "url": "https://www.alibaba.com/product-detail/subject_1601693388229.html"
+  },
+  227: {
+    "cat": "stone",
+    "catLabel": "صنعت سنگ و بتن",
+    "fa": "تیغه برش دکتون و سرامیک ۳۵۰ میلی‌متر",
+    "en": "Wanlong 350mm Dekton Ceramic Cutting Saw Blade",
+    "badge": "تیغه ۱۴ اینچ",
+    "price": "$35",
+    "unit": "قیمت هر عدد",
+    "tiers": [
+      [
+        "۱ عدد و بیشتر",
+        "$35 / عدد"
+      ]
+    ],
+    "moq": "۱ عدد",
+    "chips": [
+      "تیغه ۱۴ اینچ"
+    ],
+    "imgs": [
+      "https://s.alicdn.com/@sc04/kf/H62feb7ccd63d41d2a95c265410e9e256h.png_960x960q80.jpg"
+    ],
+    "specs": [
+      [
+        "نوع",
+        "تیغه ۱۴ اینچ"
+      ],
+      [
+        "حداقل سفارش",
+        "۱ عدد"
+      ]
+    ],
+    "desc": "تیغه برش دکتون و سرامیک ۳۵۰ میلی‌متر؛ مشخصات و قیمت بر اساس آگهی تأمین‌کننده است.",
+    "supplier": "Wanlong Times Technology Co., Ltd.",
+    "ship": "ارسال تا درب فروشگاه • دریایی ۷۰–۱۲۰ روز • زمینی ۴۵–۶۰ روز",
+    "url": "https://www.alibaba.com/product-detail/subject_1602058722711.html"
+  },
+  228: {
+    "cat": "stone",
+    "catLabel": "صنعت سنگ و بتن",
+    "fa": "دستگاه پولیش بازویی دستی سنگ MS2600",
+    "en": "Wanlong MS2600 Manual Radial Arm Stone Polishing Machine",
+    "badge": "پولیش بازویی",
+    "price": "از $2,499",
+    "unit": "قیمت هر دستگاه",
+    "tiers": [
+      [
+        "سفارش عمده",
+        "$2,499 – $2,940 / دستگاه"
+      ]
+    ],
+    "moq": "۱ دستگاه",
+    "chips": [
+      "پولیش بازویی"
+    ],
+    "imgs": [
+      "https://s.alicdn.com/@sc04/kf/H3cc9c9a283824facbdb774e726c7548af.png_960x960q80.jpg"
+    ],
+    "specs": [
+      [
+        "نوع",
+        "پولیش بازویی"
+      ],
+      [
+        "حداقل سفارش",
+        "۱ دستگاه"
+      ]
+    ],
+    "desc": "دستگاه پولیش بازویی دستی سنگ MS2600؛ مشخصات و قیمت بر اساس آگهی تأمین‌کننده است.",
+    "supplier": "Wanlong Times Technology Co., Ltd.",
+    "ship": "ارسال تا درب فروشگاه • دریایی ۷۰–۱۲۰ روز • زمینی ۴۵–۶۰ روز",
+    "url": "https://www.alibaba.com/product-detail/subject_1601038411437.html"
+  },
+  229: {
+    "cat": "stone",
+    "catLabel": "صنعت سنگ و بتن",
+    "fa": "دستگاه برش دستی لبه سنگ SYQ-600",
+    "en": "SYQ-600 Marble Granite Edge Cutting Stone Machine",
+    "badge": "برش لبه سنگ",
+    "price": "$6,090",
+    "unit": "قیمت هر دستگاه",
+    "tiers": [
+      [
+        "۱ دستگاه و بیشتر",
+        "$6,090 / دستگاه"
+      ]
+    ],
+    "moq": "۱ دستگاه",
+    "chips": [
+      "برش لبه سنگ"
+    ],
+    "imgs": [
+      "https://s.alicdn.com/@sc04/kf/Hd2cacab73eac45969a15db46763faf06w.png_960x960q80.jpg"
+    ],
+    "specs": [
+      [
+        "نوع",
+        "برش لبه سنگ"
+      ],
+      [
+        "حداقل سفارش",
+        "۱ دستگاه"
+      ]
+    ],
+    "desc": "دستگاه برش دستی لبه سنگ SYQ-600؛ مشخصات و قیمت بر اساس آگهی تأمین‌کننده است.",
+    "supplier": "Wanlong Times Technology Co., Ltd.",
+    "ship": "ارسال تا درب فروشگاه • دریایی ۷۰–۱۲۰ روز • زمینی ۴۵–۶۰ روز",
+    "url": "https://www.alibaba.com/product-detail/subject_1601025507767.html"
+  },
+  230: {
+    "cat": "stone",
+    "catLabel": "صنعت سنگ و بتن",
+    "fa": "دستگاه سیم برش الماسه معدن ۷۵ کیلووات",
+    "en": "75kW Quarry Mining Diamond Wire Saw Machine",
+    "badge": "سیم برش معدن",
+    "price": "$21,840",
+    "unit": "قیمت هر دستگاه",
+    "tiers": [
+      [
+        "۱ دستگاه و بیشتر",
+        "$21,840 / دستگاه"
+      ]
+    ],
+    "moq": "۱ دستگاه",
+    "chips": [
+      "سیم برش معدن"
+    ],
+    "imgs": [
+      "https://s.alicdn.com/@sc04/kf/H125822a634644ca689a1ff51266fa041Q.png_960x960q80.jpg"
+    ],
+    "specs": [
+      [
+        "نوع",
+        "سیم برش معدن"
+      ],
+      [
+        "حداقل سفارش",
+        "۱ دستگاه"
+      ]
+    ],
+    "desc": "دستگاه سیم برش الماسه معدن ۷۵ کیلووات؛ مشخصات و قیمت بر اساس آگهی تأمین‌کننده است.",
+    "supplier": "Wanlong Times Technology Co., Ltd.",
+    "ship": "ارسال تا درب فروشگاه • دریایی ۷۰–۱۲۰ روز • زمینی ۴۵–۶۰ روز",
+    "url": "https://www.alibaba.com/product-detail/subject_1601217922864.html"
+  },
+  231: {
+    "cat": "stone",
+    "catLabel": "صنعت سنگ و بتن",
+    "fa": "دستگاه تک‌تیغه برش بلوک گرانیت QZQ-1800",
+    "en": "QZQ-1800 Single Blade Granite Block Cutting Machine",
+    "badge": "برش بلوک گرانیت",
+    "price": "$12,390",
+    "unit": "قیمت هر دستگاه",
+    "tiers": [
+      [
+        "۱ دستگاه و بیشتر",
+        "$12,390 / دستگاه"
+      ]
+    ],
+    "moq": "۱ دستگاه",
+    "chips": [
+      "برش بلوک گرانیت"
+    ],
+    "imgs": [
+      "https://s.alicdn.com/@sc04/kf/H3d1302b7b5e24c2ba09e99c8ba9b3683F.png_960x960q80.jpg"
+    ],
+    "specs": [
+      [
+        "نوع",
+        "برش بلوک گرانیت"
+      ],
+      [
+        "حداقل سفارش",
+        "۱ دستگاه"
+      ]
+    ],
+    "desc": "دستگاه تک‌تیغه برش بلوک گرانیت QZQ-1800؛ مشخصات و قیمت بر اساس آگهی تأمین‌کننده است.",
+    "supplier": "Wanlong Times Technology Co., Ltd.",
+    "ship": "ارسال تا درب فروشگاه • دریایی ۷۰–۱۲۰ روز • زمینی ۴۵–۶۰ روز",
+    "url": "https://www.alibaba.com/product-detail/subject_1601398428734.html"
+  },
+  232: {
+    "cat": "stone",
+    "catLabel": "صنعت سنگ و بتن",
+    "fa": "ابزار الماسه ساب کف بتن با سگمنت گرد",
+    "en": "Diamond Grinding Tools with Round Segments for Concrete",
+    "badge": "ابزار ساب الماسه",
+    "price": "$30",
+    "unit": "قیمت هر ست",
+    "tiers": [
+      [
+        "۳۶ ست و بیشتر",
+        "$30 / ست"
+      ]
+    ],
+    "moq": "۳۶ ست",
+    "chips": [
+      "ابزار ساب الماسه"
+    ],
+    "imgs": [
+      "https://s.alicdn.com/@sc04/kf/H6d3ba967aaee4e849ab8b5e1d79882cc6.png_960x960q80.jpg"
+    ],
+    "specs": [
+      [
+        "نوع",
+        "ابزار ساب الماسه"
+      ],
+      [
+        "حداقل سفارش",
+        "۳۶ ست"
+      ]
+    ],
+    "desc": "ابزار الماسه ساب کف بتن با سگمنت گرد؛ مشخصات و قیمت بر اساس آگهی تأمین‌کننده است.",
+    "supplier": "Wanlong Times Technology Co., Ltd.",
+    "ship": "ارسال تا درب فروشگاه • دریایی ۷۰–۱۲۰ روز • زمینی ۴۵–۶۰ روز",
+    "url": "https://www.alibaba.com/product-detail/subject_1602049453697.html"
+  },
+  233: {
+    "cat": "stone",
+    "catLabel": "صنعت سنگ و بتن",
+    "fa": "دستگاه چندتیغه برش بلوک سنگ و گرانیت",
+    "en": "Multi Blade Block Stone Cutting Machine",
+    "badge": "برش چندتیغه",
+    "price": "$29,925",
+    "unit": "قیمت هر دستگاه",
+    "tiers": [
+      [
+        "۱ دستگاه و بیشتر",
+        "$29,925 / دستگاه"
+      ]
+    ],
+    "moq": "۱ دستگاه",
+    "chips": [
+      "برش چندتیغه"
+    ],
+    "imgs": [
+      "https://s.alicdn.com/@sc04/kf/H4cae222d1c1a411b8f41fa1b4da06078u.png_960x960q80.jpg"
+    ],
+    "specs": [
+      [
+        "نوع",
+        "برش چندتیغه"
+      ],
+      [
+        "حداقل سفارش",
+        "۱ دستگاه"
+      ]
+    ],
+    "desc": "دستگاه چندتیغه برش بلوک سنگ و گرانیت؛ مشخصات و قیمت بر اساس آگهی تأمین‌کننده است.",
+    "supplier": "Wanlong Times Technology Co., Ltd.",
+    "ship": "ارسال تا درب فروشگاه • دریایی ۷۰–۱۲۰ روز • زمینی ۴۵–۶۰ روز",
+    "url": "https://www.alibaba.com/product-detail/subject_1600999508297.html"
+  },
+  234: {
+    "cat": "stone",
+    "catLabel": "صنعت سنگ و بتن",
+    "fa": "سگمنت الماسه برش بلوک گرانیت",
+    "en": "Wanlong Block Stone Diamond Segment for Granite",
+    "badge": "سگمنت الماسه",
+    "price": "$1.30",
+    "unit": "قیمت هر ست",
+    "tiers": [
+      [
+        "۱۰۰ ست و بیشتر",
+        "$1.30 / ست"
+      ]
+    ],
+    "moq": "۱۰۰ ست",
+    "chips": [
+      "سگمنت الماسه"
+    ],
+    "imgs": [
+      "https://s.alicdn.com/@sc04/kf/Hd05cce7b4a5b49d2983f88a75e8df435J.jpg_960x960q80.jpg"
+    ],
+    "specs": [
+      [
+        "نوع",
+        "سگمنت الماسه"
+      ],
+      [
+        "حداقل سفارش",
+        "۱۰۰ ست"
+      ]
+    ],
+    "desc": "سگمنت الماسه برش بلوک گرانیت؛ مشخصات و قیمت بر اساس آگهی تأمین‌کننده است.",
+    "supplier": "Wanlong Times Technology Co., Ltd.",
+    "ship": "ارسال تا درب فروشگاه • دریایی ۷۰–۱۲۰ روز • زمینی ۴۵–۶۰ روز",
+    "url": "https://www.alibaba.com/product-detail/subject_1601459050435.html"
+  },
+  235: {
+    "cat": "stone",
+    "catLabel": "صنعت سنگ و بتن",
+    "fa": "پد رزینی پولیش خشک و مرطوب سنگ",
+    "en": "Resin Dry Wet Polishing Pad",
+    "badge": "پد پولیش رزینی",
+    "price": "$2.62",
+    "unit": "قیمت هر عدد",
+    "tiers": [
+      [
+        "۴۰۰ عدد و بیشتر",
+        "$2.62 / عدد"
+      ]
+    ],
+    "moq": "۴۰۰ عدد",
+    "chips": [
+      "پد پولیش رزینی"
+    ],
+    "imgs": [
+      "https://s.alicdn.com/@sc04/kf/H66bf338137f2483a8c5f77a4cb96e19aC.jpg_960x960q80.jpg"
+    ],
+    "specs": [
+      [
+        "نوع",
+        "پد پولیش رزینی"
+      ],
+      [
+        "حداقل سفارش",
+        "۴۰۰ عدد"
+      ]
+    ],
+    "desc": "پد رزینی پولیش خشک و مرطوب سنگ؛ مشخصات و قیمت بر اساس آگهی تأمین‌کننده است.",
+    "supplier": "Wanlong Times Technology Co., Ltd.",
+    "ship": "ارسال تا درب فروشگاه • دریایی ۷۰–۱۲۰ روز • زمینی ۴۵–۶۰ روز",
+    "url": "https://www.alibaba.com/product-detail/subject_1601927368679.html"
+  },
+  236: {
+    "cat": "stone",
+    "catLabel": "صنعت سنگ و بتن",
+    "fa": "چرخ الماسه فرم‌دهی لبه سنگ",
+    "en": "Stone Diamond Grinding Bullnose Cutting Wheel",
+    "badge": "چرخ الماسه سنگ",
+    "price": "$32",
+    "unit": "قیمت هر عدد",
+    "tiers": [
+      [
+        "۵ عدد و بیشتر",
+        "$32 / عدد"
+      ]
+    ],
+    "moq": "۵ عدد",
+    "chips": [
+      "چرخ الماسه سنگ"
+    ],
+    "imgs": [
+      "https://s.alicdn.com/@sc04/kf/H26d3762caf9946b397977d79be61f0cc0.jpg_960x960q80.jpg"
+    ],
+    "specs": [
+      [
+        "نوع",
+        "چرخ الماسه سنگ"
+      ],
+      [
+        "حداقل سفارش",
+        "۵ عدد"
+      ]
+    ],
+    "desc": "چرخ الماسه فرم‌دهی لبه سنگ؛ مشخصات و قیمت بر اساس آگهی تأمین‌کننده است.",
+    "supplier": "Wanlong Times Technology Co., Ltd.",
+    "ship": "ارسال تا درب فروشگاه • دریایی ۷۰–۱۲۰ روز • زمینی ۴۵–۶۰ روز",
+    "url": "https://www.alibaba.com/product-detail/subject_1601927334811.html"
+  },
+  237: {
+    "cat": "stone",
+    "catLabel": "صنعت سنگ و بتن",
+    "fa": "تیغه الماسه توربو ۴.۵ اینچ برش سرامیک",
+    "en": "4.5 Inch Turbo Diamond Saw Blade",
+    "badge": "تیغه الماسه توربو",
+    "price": "$2",
+    "unit": "قیمت هر عدد",
+    "tiers": [
+      [
+        "۲۰ عدد و بیشتر",
+        "$2 / عدد"
+      ]
+    ],
+    "moq": "۲۰ عدد",
+    "chips": [
+      "تیغه الماسه توربو"
+    ],
+    "imgs": [
+      "https://s.alicdn.com/@sc04/kf/Hd549fc8de4f1404abe75c066038fb1f3S.jpg_960x960q80.jpg"
+    ],
+    "specs": [
+      [
+        "نوع",
+        "تیغه الماسه توربو"
+      ],
+      [
+        "حداقل سفارش",
+        "۲۰ عدد"
+      ]
+    ],
+    "desc": "تیغه الماسه توربو ۴.۵ اینچ برش سرامیک؛ مشخصات و قیمت بر اساس آگهی تأمین‌کننده است.",
+    "supplier": "Wanlong Times Technology Co., Ltd.",
+    "ship": "ارسال تا درب فروشگاه • دریایی ۷۰–۱۲۰ روز • زمینی ۴۵–۶۰ روز",
+    "url": "https://www.alibaba.com/product-detail/subject_1601912511654.html"
+  },
+  238: {
+    "cat": "stone",
+    "catLabel": "صنعت سنگ و بتن",
+    "fa": "دستگاه اتوماتیک ساب سنگ با تعویض هد ZDMP-8",
+    "en": "WANLONG ZDMP-8 Automatic Head Changing Burring Machine",
+    "badge": "ساب اتوماتیک سنگ",
+    "price": "$35,000",
+    "unit": "قیمت هر ست",
+    "tiers": [
+      [
+        "۱ ست و بیشتر",
+        "$35,000 / ست"
+      ]
+    ],
+    "moq": "۱ ست",
+    "chips": [
+      "ساب اتوماتیک سنگ"
+    ],
+    "imgs": [
+      "https://s.alicdn.com/@sc04/kf/H572d5d5874da4f44acda200380c1447fI.jpg_960x960q80.jpg"
+    ],
+    "specs": [
+      [
+        "نوع",
+        "ساب اتوماتیک سنگ"
+      ],
+      [
+        "حداقل سفارش",
+        "۱ ست"
+      ]
+    ],
+    "desc": "دستگاه اتوماتیک ساب سنگ با تعویض هد ZDMP-8؛ مشخصات و قیمت بر اساس آگهی تأمین‌کننده است.",
+    "supplier": "Wanlong Times Technology Co., Ltd.",
+    "ship": "ارسال تا درب فروشگاه • دریایی ۷۰–۱۲۰ روز • زمینی ۴۵–۶۰ روز",
+    "url": "https://www.alibaba.com/product-detail/subject_1601828484909.html"
+  },
+  239: {
+    "cat": "stone",
+    "catLabel": "صنعت سنگ و بتن",
+    "fa": "دستگاه تقسیم و برش سنگ و کاشی",
+    "en": "Tile Splitting Stone Cutting Machine",
+    "badge": "برش سنگ و کاشی",
+    "price": "$7,200",
+    "unit": "قیمت هر دستگاه",
+    "tiers": [
+      [
+        "۱ دستگاه و بیشتر",
+        "$7,200 / دستگاه"
+      ]
+    ],
+    "moq": "۱ دستگاه",
+    "chips": [
+      "برش سنگ و کاشی"
+    ],
+    "imgs": [
+      "https://s.alicdn.com/@sc04/kf/H2fc6db8631844fcf82f7e1571f8b2e58A.jpg_960x960q80.jpg"
+    ],
+    "specs": [
+      [
+        "نوع",
+        "برش سنگ و کاشی"
+      ],
+      [
+        "حداقل سفارش",
+        "۱ دستگاه"
+      ]
+    ],
+    "desc": "دستگاه تقسیم و برش سنگ و کاشی؛ مشخصات و قیمت بر اساس آگهی تأمین‌کننده است.",
+    "supplier": "Wanlong Times Technology Co., Ltd.",
+    "ship": "ارسال تا درب فروشگاه • دریایی ۷۰–۱۲۰ روز • زمینی ۴۵–۶۰ روز",
+    "url": "https://www.alibaba.com/product-detail/subject_1601418893559.html"
+  },
+  240: {
+    "cat": "stone",
+    "catLabel": "صنعت سنگ و بتن",
+    "fa": "خط اتوماتیک پولیش دیسکی سنگ",
+    "en": "Full Automatic Polishing Line Disc Type",
+    "badge": "خط پولیش اتوماتیک",
+    "price": "$82,000",
+    "unit": "قیمت هر دستگاه",
+    "tiers": [
+      [
+        "۱ دستگاه و بیشتر",
+        "$82,000 / دستگاه"
+      ]
+    ],
+    "moq": "۱ دستگاه",
+    "chips": [
+      "خط پولیش اتوماتیک"
+    ],
+    "imgs": [
+      "https://s.alicdn.com/@sc04/kf/H909390da11cf478e9b0de0f91d1f6c7a3.jpg_960x960q80.jpg"
+    ],
+    "specs": [
+      [
+        "نوع",
+        "خط پولیش اتوماتیک"
+      ],
+      [
+        "حداقل سفارش",
+        "۱ دستگاه"
+      ]
+    ],
+    "desc": "خط اتوماتیک پولیش دیسکی سنگ؛ مشخصات و قیمت بر اساس آگهی تأمین‌کننده است.",
+    "supplier": "Wanlong Times Technology Co., Ltd.",
+    "ship": "ارسال تا درب فروشگاه • دریایی ۷۰–۱۲۰ روز • زمینی ۴۵–۶۰ روز",
+    "url": "https://www.alibaba.com/product-detail/subject_1601429211095.html"
+  },
+  241: {
+    "cat": "stone",
+    "catLabel": "صنعت سنگ و بتن",
+    "fa": "چرخ پروفیل الماسه CNC برای سنگ",
+    "en": "Wanlong Diamond CNC Profiling Wheel",
+    "badge": "چرخ پروفیل CNC",
+    "price": "$10",
+    "unit": "قیمت هر ست",
+    "tiers": [
+      [
+        "۱۰ ست و بیشتر",
+        "$10 / ست"
+      ]
+    ],
+    "moq": "۱۰ ست",
+    "chips": [
+      "چرخ پروفیل CNC"
+    ],
+    "imgs": [
+      "https://s.alicdn.com/@sc04/kf/H48ed420dd0854dbfabf9494135b2d26cO.jpg_960x960q80.jpg"
+    ],
+    "specs": [
+      [
+        "نوع",
+        "چرخ پروفیل CNC"
+      ],
+      [
+        "حداقل سفارش",
+        "۱۰ ست"
+      ]
+    ],
+    "desc": "چرخ پروفیل الماسه CNC برای سنگ؛ مشخصات و قیمت بر اساس آگهی تأمین‌کننده است.",
+    "supplier": "Wanlong Times Technology Co., Ltd.",
+    "ship": "ارسال تا درب فروشگاه • دریایی ۷۰–۱۲۰ روز • زمینی ۴۵–۶۰ روز",
+    "url": "https://www.alibaba.com/product-detail/subject_1601659862483.html"
+  },
+  242: {
+    "cat": "stone",
+    "catLabel": "صنعت سنگ و بتن",
+    "fa": "تیغه الماسه برش سنگ و گرانیت",
+    "en": "Wanlong Circular Diamond Cutting Blade for Granite",
+    "badge": "تیغه برش الماسه",
+    "price": "$50",
+    "unit": "قیمت هر عدد",
+    "tiers": [
+      [
+        "۱ عدد و بیشتر",
+        "$50 / عدد"
+      ]
+    ],
+    "moq": "۱ عدد",
+    "chips": [
+      "تیغه برش الماسه"
+    ],
+    "imgs": [
+      "https://s.alicdn.com/@sc04/kf/Hffe9e3a6285d469784fcea59dd9d14f8d.jpg_960x960q80.jpg"
+    ],
+    "specs": [
+      [
+        "نوع",
+        "تیغه برش الماسه"
+      ],
+      [
+        "حداقل سفارش",
+        "۱ عدد"
+      ]
+    ],
+    "desc": "تیغه الماسه برش سنگ و گرانیت؛ مشخصات و قیمت بر اساس آگهی تأمین‌کننده است.",
+    "supplier": "Wanlong Times Technology Co., Ltd.",
+    "ship": "ارسال تا درب فروشگاه • دریایی ۷۰–۱۲۰ روز • زمینی ۴۵–۶۰ روز",
+    "url": "https://www.alibaba.com/product-detail/subject_1601622877357.html"
+  },
+  243: {
+    "cat": "stone",
+    "catLabel": "صنعت سنگ و بتن",
+    "fa": "تیغه دایره‌ای الماسه برش گرانیت و مرمر",
+    "en": "Diamond Arrayed Circular Saw Blade for Granite Marble",
+    "badge": "تیغه الماسه",
+    "price": "$50",
+    "unit": "قیمت هر عدد",
+    "tiers": [
+      [
+        "۱ عدد و بیشتر",
+        "$50 / عدد"
+      ]
+    ],
+    "moq": "۱ عدد",
+    "chips": [
+      "تیغه الماسه"
+    ],
+    "imgs": [
+      "https://s.alicdn.com/@sc04/kf/H09c1a2f94e94458fb416ab56da305671s.jpg_960x960q80.jpg"
+    ],
+    "specs": [
+      [
+        "نوع",
+        "تیغه الماسه"
+      ],
+      [
+        "حداقل سفارش",
+        "۱ عدد"
+      ]
+    ],
+    "desc": "تیغه دایره‌ای الماسه برش گرانیت و مرمر؛ مشخصات و قیمت بر اساس آگهی تأمین‌کننده است.",
+    "supplier": "Wanlong Times Technology Co., Ltd.",
+    "ship": "ارسال تا درب فروشگاه • دریایی ۷۰–۱۲۰ روز • زمینی ۴۵–۶۰ روز",
+    "url": "https://www.alibaba.com/product-detail/subject_1601622874366.html"
+  },
+  244: {
+    "cat": "stone",
+    "catLabel": "صنعت سنگ و بتن",
+    "fa": "دیسک ساب متال باند ۲۰۰ میلی‌متری سنگ",
+    "en": "Metal Bond Disc for Granite Stone 200mm",
+    "badge": "دیسک ساب فلزی",
+    "price": "$100",
+    "unit": "قیمت هر ست",
+    "tiers": [
+      [
+        "۱۰ ست و بیشتر",
+        "$100 / ست"
+      ]
+    ],
+    "moq": "۱۰ ست",
+    "chips": [
+      "دیسک ساب فلزی"
+    ],
+    "imgs": [
+      "https://s.alicdn.com/@sc04/kf/H250d79fcdab040dd97cec215abfbe070U.jpg_960x960q80.jpg"
+    ],
+    "specs": [
+      [
+        "نوع",
+        "دیسک ساب فلزی"
+      ],
+      [
+        "حداقل سفارش",
+        "۱۰ ست"
+      ]
+    ],
+    "desc": "دیسک ساب متال باند ۲۰۰ میلی‌متری سنگ؛ مشخصات و قیمت بر اساس آگهی تأمین‌کننده است.",
+    "supplier": "Wanlong Times Technology Co., Ltd.",
+    "ship": "ارسال تا درب فروشگاه • دریایی ۷۰–۱۲۰ روز • زمینی ۴۵–۶۰ روز",
+    "url": "https://www.alibaba.com/product-detail/subject_1601619542032.html"
+  },
+  245: {
+    "cat": "stone",
+    "catLabel": "صنعت سنگ و بتن",
+    "fa": "دیسک ساب و پولیش رزینی سنگ",
+    "en": "Abrasive Polishing Resin Bond Wheel Disc Pad",
+    "badge": "دیسک پولیش رزینی",
+    "price": "$15",
+    "unit": "قیمت هر ست",
+    "tiers": [
+      [
+        "۱۸ ست و بیشتر",
+        "$15 / ست"
+      ]
+    ],
+    "moq": "۱۸ ست",
+    "chips": [
+      "دیسک پولیش رزینی"
+    ],
+    "imgs": [
+      "https://s.alicdn.com/@sc04/kf/H39867e7561f94158a110b46da2f6d1acV.png_960x960q80.jpg"
+    ],
+    "specs": [
+      [
+        "نوع",
+        "دیسک پولیش رزینی"
+      ],
+      [
+        "حداقل سفارش",
+        "۱۸ ست"
+      ]
+    ],
+    "desc": "دیسک ساب و پولیش رزینی سنگ؛ مشخصات و قیمت بر اساس آگهی تأمین‌کننده است.",
+    "supplier": "Wanlong Times Technology Co., Ltd.",
+    "ship": "ارسال تا درب فروشگاه • دریایی ۷۰–۱۲۰ روز • زمینی ۴۵–۶۰ روز",
+    "url": "https://www.alibaba.com/product-detail/subject_1601619167803.html"
+  },
+  246: {
+    "cat": "stone",
+    "catLabel": "صنعت سنگ و بتن",
+    "fa": "دستگاه پل برش بلوک سنگ QSQ 2200A",
+    "en": "QSQ 2200A-14P Bridge Block Cutter",
+    "badge": "برش بلوک پل",
+    "price": "$29,925",
+    "unit": "قیمت هر دستگاه",
+    "tiers": [
+      [
+        "۱ دستگاه و بیشتر",
+        "$29,925 / دستگاه"
+      ]
+    ],
+    "moq": "۱ دستگاه",
+    "chips": [
+      "برش بلوک پل"
+    ],
+    "imgs": [
+      "https://s.alicdn.com/@sc04/kf/Hc3a3a17649534af6be4fa6133c365f9dh.jpg_960x960q80.jpg"
+    ],
+    "specs": [
+      [
+        "نوع",
+        "برش بلوک پل"
+      ],
+      [
+        "حداقل سفارش",
+        "۱ دستگاه"
+      ]
+    ],
+    "desc": "دستگاه پل برش بلوک سنگ QSQ 2200A؛ مشخصات و قیمت بر اساس آگهی تأمین‌کننده است.",
+    "supplier": "Wanlong Times Technology Co., Ltd.",
+    "ship": "ارسال تا درب فروشگاه • دریایی ۷۰–۱۲۰ روز • زمینی ۴۵–۶۰ روز",
+    "url": "https://www.alibaba.com/product-detail/subject_1601011280619.html"
+  },
+  247: {
+    "cat": "stone",
+    "catLabel": "صنعت سنگ و بتن",
+    "fa": "دستگاه سیم برش الماسه سنگ CNC",
+    "en": "Diamond Wire Saw Stone Marble CNC Machine",
+    "badge": "سیم برش CNC",
+    "price": "$33,600",
+    "unit": "قیمت هر دستگاه",
+    "tiers": [
+      [
+        "۱ دستگاه و بیشتر",
+        "$33,600 / دستگاه"
+      ]
+    ],
+    "moq": "۱ دستگاه",
+    "chips": [
+      "سیم برش CNC"
+    ],
+    "imgs": [
+      "https://s.alicdn.com/@sc04/kf/A882b610235ad44de9d54961e2a8fc191o.png_960x960q80.jpg"
+    ],
+    "specs": [
+      [
+        "نوع",
+        "سیم برش CNC"
+      ],
+      [
+        "حداقل سفارش",
+        "۱ دستگاه"
+      ]
+    ],
+    "desc": "دستگاه سیم برش الماسه سنگ CNC؛ مشخصات و قیمت بر اساس آگهی تأمین‌کننده است.",
+    "supplier": "Wanlong Times Technology Co., Ltd.",
+    "ship": "ارسال تا درب فروشگاه • دریایی ۷۰–۱۲۰ روز • زمینی ۴۵–۶۰ روز",
+    "url": "https://www.alibaba.com/product-detail/subject_1601001977226.html"
+  },
+  248: {
+    "cat": "cutter",
+    "catLabel": "قیچی لوله",
+    "fa": "لوله‌بر مسی بدنه آلومینیومی Hexon",
+    "en": "Aluminum Die-casting Body Copper Tube Cutter",
+    "badge": "لوله‌بر فلزی",
+    "price": "$1.65",
+    "unit": "قیمت هر عدد",
+    "tiers": [
+      [
+        "۱٬۰۰۰ تا ۹٬۹۹۹ عدد",
+        "$1.65 / عدد"
+      ],
+      [
+        "۱۰٬۰۰۰ عدد و بیشتر",
+        "$1.35 / عدد"
+      ]
+    ],
+    "moq": "۱٬۰۰۰ عدد",
+    "chips": [
+      "لوله‌بر فلزی"
+    ],
+    "imgs": [
+      "https://s.alicdn.com/@sc04/kf/H194fa3ce49e74bf59bc179676c350aa2d.jpg_960x960q80.jpg"
+    ],
+    "specs": [
+      [
+        "نوع",
+        "لوله‌بر فلزی"
+      ],
+      [
+        "حداقل سفارش",
+        "۱٬۰۰۰ عدد"
+      ]
+    ],
+    "desc": "لوله‌بر مسی بدنه آلومینیومی Hexon؛ مشخصات و قیمت بر اساس آگهی تأمین‌کننده است.",
+    "supplier": "Jiangsu Hexon Imp. & Exp. Co., Ltd.",
+    "ship": "ارسال تا درب فروشگاه • دریایی ۷۰–۱۲۰ روز • زمینی ۴۵–۶۰ روز",
+    "url": "https://www.alibaba.com/product-detail/subject_1600596168476.html"
+  },
+  249: {
+    "cat": "cutter",
+    "catLabel": "قیچی لوله",
+    "fa": "قیچی لوله PVC دسته آلومینیومی ۶۴ میلی‌متر",
+    "en": "64mm Aluminum Alloy PVC Pipe Cutter",
+    "badge": "قیچی PVC ۶۴ میلی‌متر",
+    "price": "از $3.64",
+    "unit": "قیمت هر عدد",
+    "tiers": [
+      [
+        "سفارش عمده",
+        "$3.64 – $4.40 / عدد"
+      ]
+    ],
+    "moq": "۱٬۰۰۰ عدد",
+    "chips": [
+      "قیچی PVC ۶۴ میلی‌متر"
+    ],
+    "imgs": [
+      "https://s.alicdn.com/@sc04/kf/He33a9946eca44d5e958fcf3c882cc0c4S.jpg_960x960q80.jpg"
+    ],
+    "specs": [
+      [
+        "نوع",
+        "قیچی PVC ۶۴ میلی‌متر"
+      ],
+      [
+        "حداقل سفارش",
+        "۱٬۰۰۰ عدد"
+      ]
+    ],
+    "desc": "قیچی لوله PVC دسته آلومینیومی ۶۴ میلی‌متر؛ مشخصات و قیمت بر اساس آگهی تأمین‌کننده است.",
+    "supplier": "Jiangsu Hexon Imp. & Exp. Co., Ltd.",
+    "ship": "ارسال تا درب فروشگاه • دریایی ۷۰–۱۲۰ روز • زمینی ۴۵–۶۰ روز",
+    "url": "https://www.alibaba.com/product-detail/subject_1600460010727.html"
+  },
+  250: {
+    "cat": "cutter",
+    "catLabel": "قیچی لوله",
+    "fa": "دستگاه برش سیاره‌ای لوله PVC و پلی‌اتیلن",
+    "en": "Planetary PVC PP PE PPR Pipe Cutting Machine",
+    "badge": "برش سیاره‌ای",
+    "price": "$6,000",
+    "unit": "قیمت هر ست",
+    "tiers": [
+      [
+        "۱ ست",
+        "$6,000 / ست"
+      ],
+      [
+        "۲ ست",
+        "$4,000 / ست"
+      ],
+      [
+        "۳ ست و بیشتر",
+        "$2,000 / ست"
+      ]
+    ],
+    "moq": "۱ ست",
+    "chips": [
+      "برش سیاره‌ای"
+    ],
+    "imgs": [
+      "https://s.alicdn.com/@sc04/kf/H077cd81f72b544fba80ec23fd288af565.png_960x960q80.jpg"
+    ],
+    "specs": [
+      [
+        "نوع",
+        "برش سیاره‌ای"
+      ],
+      [
+        "حداقل سفارش",
+        "۱ ست"
+      ]
+    ],
+    "desc": "دستگاه برش سیاره‌ای لوله PVC و پلی‌اتیلن؛ مشخصات و قیمت بر اساس آگهی تأمین‌کننده است.",
+    "supplier": "Qingdao Topway Machinery Technology Co., Ltd.",
+    "ship": "ارسال تا درب فروشگاه • دریایی ۷۰–۱۲۰ روز • زمینی ۴۵–۶۰ روز",
+    "url": "https://www.alibaba.com/product-detail/subject_1601558741911.html"
+  },
+  251: {
+    "cat": "cutter",
+    "catLabel": "قیچی لوله",
+    "fa": "دستگاه اتوماتیک برش مغزی مقوایی JQG-1200",
+    "en": "JQG-1200 Automatic Paper Core Cutting Machine",
+    "badge": "برش مغزی مقوایی",
+    "price": "$9,000",
+    "unit": "قیمت هر ست",
+    "tiers": [
+      [
+        "۱ تا ۲ ست",
+        "$9,000 / ست"
+      ],
+      [
+        "۳ ست و بیشتر",
+        "$7,000 / ست"
+      ]
+    ],
+    "moq": "۱ ست",
+    "chips": [
+      "برش مغزی مقوایی"
+    ],
+    "imgs": [
+      "https://s.alicdn.com/@sc04/kf/H4d51583ee43a48b2aee2190f1470241du.jpg_960x960q80.jpg"
+    ],
+    "specs": [
+      [
+        "نوع",
+        "برش مغزی مقوایی"
+      ],
+      [
+        "حداقل سفارش",
+        "۱ ست"
+      ]
+    ],
+    "desc": "دستگاه اتوماتیک برش مغزی مقوایی JQG-1200؛ مشخصات و قیمت بر اساس آگهی تأمین‌کننده است.",
+    "supplier": "Jinan Chengdong Machinery Manufacture Co., Ltd.",
+    "ship": "ارسال تا درب فروشگاه • دریایی ۷۰–۱۲۰ روز • زمینی ۴۵–۶۰ روز",
+    "url": "https://www.alibaba.com/product-detail/subject_60308802393.html"
+  },
+  252: {
+    "cat": "panel",
+    "catLabel": "پنل‌های PVC",
+    "fa": "پنل دیواری PVC شیاردار طرح چوب",
+    "en": "Wood Texture Groove PVC Wall Panel",
+    "badge": "پنل طرح چوب",
+    "price": "$1.78",
+    "unit": "قیمت هر مترمربع",
+    "tiers": [
+      [
+        "۵۰۰ تا ۴٬۹۹۹ مترمربع",
+        "$1.78 / مترمربع"
+      ],
+      [
+        "۵٬۰۰۰ تا ۱۴٬۹۹۹ مترمربع",
+        "$1.68 / مترمربع"
+      ],
+      [
+        "۱۵٬۰۰۰ مترمربع و بیشتر",
+        "$1.58 / مترمربع"
+      ]
+    ],
+    "moq": "۵۰۰ مترمربع",
+    "chips": [
+      "پنل طرح چوب"
+    ],
+    "imgs": [
+      "https://s.alicdn.com/@sc04/kf/H17c54d286eb8416f92ce98f1f8fa4cbd4.jpg_960x960q80.jpg"
+    ],
+    "specs": [
+      [
+        "نوع",
+        "پنل طرح چوب"
+      ],
+      [
+        "حداقل سفارش",
+        "۵۰۰ مترمربع"
+      ]
+    ],
+    "desc": "پنل دیواری PVC شیاردار طرح چوب؛ مشخصات و قیمت بر اساس آگهی تأمین‌کننده است.",
+    "supplier": "Zhejiang Laishi New Material Technology Co., Ltd.",
+    "ship": "ارسال تا درب فروشگاه • دریایی ۷۰–۱۲۰ روز • زمینی ۴۵–۶۰ روز",
+    "url": "https://www.alibaba.com/product-detail/subject_1601728857178.html"
+  },
+  253: {
+    "cat": "panel",
+    "catLabel": "پنل‌های PVC",
+    "fa": "پروفیل توخالی WPC طرح چوب برای پارتیشن",
+    "en": "Hollow Square WPC Tube for Partition",
+    "badge": "پروفیل WPC",
+    "price": "$1.20",
+    "unit": "قیمت هر متر",
+    "tiers": [
+      [
+        "۵۰۰ تا ۹٬۹۹۹ متر",
+        "$1.20 / متر"
+      ],
+      [
+        "۱۰٬۰۰۰ تا ۱۹٬۹۹۹ متر",
+        "$1 / متر"
+      ],
+      [
+        "۲۰٬۰۰۰ متر و بیشتر",
+        "$0.75 / متر"
+      ]
+    ],
+    "moq": "۵۰۰ متر",
+    "chips": [
+      "پروفیل WPC"
+    ],
+    "imgs": [
+      "https://s.alicdn.com/@sc04/kf/H49558d3eaa4442929fa93b0ef5334134P.jpg_960x960q80.jpg"
+    ],
+    "specs": [
+      [
+        "نوع",
+        "پروفیل WPC"
+      ],
+      [
+        "حداقل سفارش",
+        "۵۰۰ متر"
+      ]
+    ],
+    "desc": "پروفیل توخالی WPC طرح چوب برای پارتیشن؛ مشخصات و قیمت بر اساس آگهی تأمین‌کننده است.",
+    "supplier": "Zhejiang Laishi New Material Technology Co., Ltd.",
+    "ship": "ارسال تا درب فروشگاه • دریایی ۷۰–۱۲۰ روز • زمینی ۴۵–۶۰ روز",
+    "url": "https://www.alibaba.com/product-detail/subject_1601400573347.html"
+  },
+  254: {
+    "cat": "panel",
+    "catLabel": "پنل‌های PVC",
+    "fa": "پنل دیواری PVC ضدآب داخلی",
+    "en": "PVC Waterproof Interior Wall Paneling",
+    "badge": "پنل PVC ضدآب",
+    "price": "$1.34",
+    "unit": "قیمت هر عدد",
+    "tiers": [
+      [
+        "۱۰۰ تا ۴۹۹ عدد",
+        "$1.34 / عدد"
+      ],
+      [
+        "۵۰۰ تا ۴٬۹۹۹ عدد",
+        "$1.10 / عدد"
+      ],
+      [
+        "۵٬۰۰۰ عدد و بیشتر",
+        "$0.63 / عدد"
+      ]
+    ],
+    "moq": "۱۰۰ عدد",
+    "chips": [
+      "پنل PVC ضدآب"
+    ],
+    "imgs": [
+      "https://s.alicdn.com/@sc04/kf/Had14f39c2d434bcaa2628d5b35d404f6K.png_960x960q80.jpg"
+    ],
+    "specs": [
+      [
+        "نوع",
+        "پنل PVC ضدآب"
+      ],
+      [
+        "حداقل سفارش",
+        "۱۰۰ عدد"
+      ]
+    ],
+    "desc": "پنل دیواری PVC ضدآب داخلی؛ مشخصات و قیمت بر اساس آگهی تأمین‌کننده است.",
+    "supplier": "Beijing Yishu Technology Co., Ltd.",
+    "ship": "ارسال تا درب فروشگاه • دریایی ۷۰–۱۲۰ روز • زمینی ۴۵–۶۰ روز",
+    "url": "https://www.alibaba.com/product-detail/subject_1601958952923.html"
+  },
+  255: {
+    "cat": "panel",
+    "catLabel": "پنل‌های PVC",
+    "fa": "کاشی پرسلان مات طرح مرمر",
+    "en": "Matte Marble Porcelain Wall Tile",
+    "badge": "پرسلان مات",
+    "price": "$0.68",
+    "unit": "قیمت هر عدد",
+    "tiers": [
+      [
+        "۱۰۰ تا ۴۹۹ عدد",
+        "$0.68 / عدد"
+      ],
+      [
+        "۵۰۰ عدد و بیشتر",
+        "$0.59 / عدد"
+      ]
+    ],
+    "moq": "۱۰۰ عدد",
+    "chips": [
+      "پرسلان مات"
+    ],
+    "imgs": [
+      "https://s.alicdn.com/@sc04/kf/H768d073f8f364eeb8d80cf2119f5f6647.jpg_960x960q80.jpg"
+    ],
+    "specs": [
+      [
+        "نوع",
+        "پرسلان مات"
+      ],
+      [
+        "حداقل سفارش",
+        "۱۰۰ عدد"
+      ]
+    ],
+    "desc": "کاشی پرسلان مات طرح مرمر؛ مشخصات و قیمت بر اساس آگهی تأمین‌کننده است.",
+    "supplier": "Beijing Yishu Technology Co., Ltd.",
+    "ship": "ارسال تا درب فروشگاه • دریایی ۷۰–۱۲۰ روز • زمینی ۴۵–۶۰ روز",
+    "url": "https://www.alibaba.com/product-detail/subject_1601440972381.html"
+  },
+  256: {
+    "cat": "panel",
+    "catLabel": "پنل‌های PVC",
+    "fa": "پنل دیواری PVC روکش UV",
+    "en": "Luxury UV Board PVC Wall Panel",
+    "badge": "پنل PVC روکش UV",
+    "price": "$3.08",
+    "unit": "قیمت هر مترمربع",
+    "tiers": [
+      [
+        "۱۵۰ تا ۴٬۹۹۹ مترمربع",
+        "$3.08 / مترمربع"
+      ],
+      [
+        "۵٬۰۰۰ تا ۱۴٬۹۹۹ مترمربع",
+        "$2.95 / مترمربع"
+      ],
+      [
+        "۱۵٬۰۰۰ مترمربع و بیشتر",
+        "$2.80 / مترمربع"
+      ]
+    ],
+    "moq": "۱۵۰ مترمربع",
+    "chips": [
+      "پنل PVC روکش UV"
+    ],
+    "imgs": [
+      "https://s.alicdn.com/@sc04/kf/H80dee9d1147d4f95875d6de9f175c2190.jpg_960x960q80.jpg"
+    ],
+    "specs": [
+      [
+        "نوع",
+        "پنل PVC روکش UV"
+      ],
+      [
+        "حداقل سفارش",
+        "۱۵۰ مترمربع"
+      ]
+    ],
+    "desc": "پنل دیواری PVC روکش UV؛ مشخصات و قیمت بر اساس آگهی تأمین‌کننده است.",
+    "supplier": "Haining Uka Decoration Material Co., Ltd.",
+    "ship": "ارسال تا درب فروشگاه • دریایی ۷۰–۱۲۰ روز • زمینی ۴۵–۶۰ روز",
+    "url": "https://www.alibaba.com/product-detail/subject_1601359402065.html"
+  },
+  257: {
+    "cat": "panel",
+    "catLabel": "پنل‌های PVC",
+    "fa": "پنل دیواری شیاردار WPC داخلی",
+    "en": "Indoor WPC Waterproof Fluted Wall Panel",
+    "badge": "پنل شیاردار WPC",
+    "price": "$0.72",
+    "unit": "قیمت هر متر",
+    "tiers": [
+      [
+        "۵۰۰ تا ۴٬۹۹۹ متر",
+        "$0.72 / متر"
+      ],
+      [
+        "۵٬۰۰۰ تا ۹٬۹۹۹ متر",
+        "$0.63 / متر"
+      ],
+      [
+        "۱۰٬۰۰۰ متر و بیشتر",
+        "$0.54 / متر"
+      ]
+    ],
+    "moq": "۵۰۰ متر",
+    "chips": [
+      "پنل شیاردار WPC"
+    ],
+    "imgs": [
+      "https://s.alicdn.com/@sc04/kf/Hcdce6a60239d4d288edccad7bfaab41bu.jpg_960x960q80.jpg"
+    ],
+    "specs": [
+      [
+        "نوع",
+        "پنل شیاردار WPC"
+      ],
+      [
+        "حداقل سفارش",
+        "۵۰۰ متر"
+      ]
+    ],
+    "desc": "پنل دیواری شیاردار WPC داخلی؛ مشخصات و قیمت بر اساس آگهی تأمین‌کننده است.",
+    "supplier": "Haining Uka Decoration Material Co., Ltd.",
+    "ship": "ارسال تا درب فروشگاه • دریایی ۷۰–۱۲۰ روز • زمینی ۴۵–۶۰ روز",
+    "url": "https://www.alibaba.com/product-detail/subject_1601803568307.html"
+  },
+  258: {
+    "cat": "tool",
+    "catLabel": "ابزار و تجهیزات",
+    "fa": "کیت ابزار دستی و دریل شارژی",
+    "en": "Cordless Drill and Hand Tool Combo Kit",
+    "badge": "کیت ابزار ترکیبی",
+    "price": "$87",
+    "unit": "قیمت هر ست",
+    "tiers": [
+      [
+        "۱۰۰ تا ۴۹۹ ست",
+        "$87 / ست"
+      ],
+      [
+        "۵۰۰ ست و بیشتر",
+        "$11.30 / ست"
+      ]
+    ],
+    "moq": "۱۰۰ ست",
+    "chips": [
+      "کیت ابزار ترکیبی"
+    ],
+    "imgs": [
+      "https://s.alicdn.com/@sc04/kf/H58f0dab20ef04bc2ba3257a2bfcfd92fL.png_960x960q80.jpg"
+    ],
+    "specs": [
+      [
+        "نوع",
+        "کیت ابزار ترکیبی"
+      ],
+      [
+        "حداقل سفارش",
+        "۱۰۰ ست"
+      ]
+    ],
+    "desc": "کیت ابزار دستی و دریل شارژی؛ اطلاعات بر اساس آگهی فروشنده است و مشخصات و اصالت برند باید پیش از سفارش بررسی شود.",
+    "supplier": "Hangzhou Ruiteng Tools Co., Ltd.",
+    "ship": "ارسال تا درب فروشگاه • دریایی ۷۰–۱۲۰ روز • زمینی ۴۵–۶۰ روز",
+    "url": "https://www.alibaba.com/product-detail/subject_1601023275318.html"
+  },
+  259: {
+    "cat": "tool",
+    "catLabel": "ابزار و تجهیزات",
+    "fa": "مجموعه ابزار تعمیر ۱۰ تکه",
+    "en": "10PCS Automotive Tool Set",
+    "badge": "مجموعه ۱۰ تکه",
+    "price": "$7",
+    "unit": "قیمت هر ست",
+    "tiers": [
+      [
+        "۲٬۰۰۰ ست و بیشتر",
+        "$7 / ست"
+      ]
+    ],
+    "moq": "۲٬۰۰۰ ست",
+    "chips": [
+      "مجموعه ۱۰ تکه"
+    ],
+    "imgs": [
+      "https://s.alicdn.com/@sc04/kf/HTB1lFFPkdcnBKNjSZR0q6AFqFXag.jpg_960x960q80.jpg"
+    ],
+    "specs": [
+      [
+        "نوع",
+        "مجموعه ۱۰ تکه"
+      ],
+      [
+        "حداقل سفارش",
+        "۲٬۰۰۰ ست"
+      ]
+    ],
+    "desc": "مجموعه ابزار تعمیر ۱۰ تکه؛ اطلاعات بر اساس آگهی فروشنده است و مشخصات و اصالت برند باید پیش از سفارش بررسی شود.",
+    "supplier": "Hangzhou Ruiteng Tools Co., Ltd.",
+    "ship": "ارسال تا درب فروشگاه • دریایی ۷۰–۱۲۰ روز • زمینی ۴۵–۶۰ روز",
+    "url": "https://www.alibaba.com/product-detail/subject_1322973978.html"
+  },
+  260: {
+    "cat": "tool",
+    "catLabel": "ابزار و تجهیزات",
+    "fa": "ترولی ابزار فلزی ۳۵۹ تکه",
+    "en": "RTTOOL 359pcs Tool Trolley Cabinet",
+    "badge": "ترولی ۳۵۹ تکه",
+    "price": "$518",
+    "unit": "قیمت هر ست",
+    "tiers": [
+      [
+        "۱۴۴ تا ۴۱۳ ست",
+        "$518 / ست"
+      ],
+      [
+        "۴۱۴ ست و بیشتر",
+        "$468 / ست"
+      ]
+    ],
+    "moq": "۱۴۴ ست",
+    "chips": [
+      "ترولی ۳۵۹ تکه"
+    ],
+    "imgs": [
+      "https://s.alicdn.com/@sc04/kf/H5b4dfcfe765042edbd492a8cdf9d977bp.jpg_960x960q80.jpg"
+    ],
+    "specs": [
+      [
+        "نوع",
+        "ترولی ۳۵۹ تکه"
+      ],
+      [
+        "حداقل سفارش",
+        "۱۴۴ ست"
+      ]
+    ],
+    "desc": "ترولی ابزار فلزی ۳۵۹ تکه؛ اطلاعات بر اساس آگهی فروشنده است و مشخصات و اصالت برند باید پیش از سفارش بررسی شود.",
+    "supplier": "Hangzhou Ruiteng Tools Co., Ltd.",
+    "ship": "ارسال تا درب فروشگاه • دریایی ۷۰–۱۲۰ روز • زمینی ۴۵–۶۰ روز",
+    "url": "https://www.alibaba.com/product-detail/subject_1600827556925.html"
+  },
+  261: {
+    "cat": "tool",
+    "catLabel": "ابزار و تجهیزات",
+    "fa": "تراز لیزری سبز مدل DW089LG",
+    "en": "DW089LG 16 Line Green Laser Level",
+    "badge": "تراز لیزری",
+    "price": "$55",
+    "unit": "قیمت هر عدد",
+    "tiers": [
+      [
+        "۱ تا ۴۹ عدد",
+        "$55 / عدد"
+      ],
+      [
+        "۵۰ تا ۱۹۹ عدد",
+        "$53 / عدد"
+      ],
+      [
+        "۲۰۰ عدد و بیشتر",
+        "$52 / عدد"
+      ]
+    ],
+    "moq": "۱ عدد",
+    "chips": [
+      "تراز لیزری"
+    ],
+    "imgs": [
+      "https://s.alicdn.com/@sc04/kf/Hecd9a6b9bc0644159f5589b2352aeca0R.png_960x960q80.jpg"
+    ],
+    "specs": [
+      [
+        "نوع",
+        "تراز لیزری"
+      ],
+      [
+        "حداقل سفارش",
+        "۱ عدد"
+      ]
+    ],
+    "desc": "تراز لیزری سبز مدل DW089LG؛ اطلاعات بر اساس آگهی فروشنده است و مشخصات و اصالت برند باید پیش از سفارش بررسی شود.",
+    "supplier": "Shenzhen Lintan Electronic Technology Co., Ltd",
+    "ship": "ارسال تا درب فروشگاه • دریایی ۷۰–۱۲۰ روز • زمینی ۴۵–۶۰ روز",
+    "url": "https://www.alibaba.com/product-detail/subject_1601856311569.html"
+  },
+  262: {
+    "cat": "tool",
+    "catLabel": "ابزار و تجهیزات",
+    "fa": "باتری ابزار ۲۰ ولت مدل DCB206",
+    "en": "20V MAX 6Ah Power Tool Battery DCB206",
+    "badge": "باتری ۶ آمپرساعت",
+    "price": "$20",
+    "unit": "قیمت هر عدد",
+    "tiers": [
+      [
+        "۱ تا ۹۹۹ عدد",
+        "$20 / عدد"
+      ],
+      [
+        "۱٬۰۰۰ تا ۷٬۹۹۹ عدد",
+        "$19 / عدد"
+      ],
+      [
+        "۸٬۰۰۰ عدد و بیشتر",
+        "$18 / عدد"
+      ]
+    ],
+    "moq": "۱ عدد",
+    "chips": [
+      "باتری ۶ آمپرساعت"
+    ],
+    "imgs": [
+      "https://s.alicdn.com/@sc04/kf/A24879b001b794612939f1f6e00abccb7y.jpg_960x960q80.jpg"
+    ],
+    "specs": [
+      [
+        "نوع",
+        "باتری ۶ آمپرساعت"
+      ],
+      [
+        "حداقل سفارش",
+        "۱ عدد"
+      ]
+    ],
+    "desc": "باتری ابزار ۲۰ ولت مدل DCB206؛ اطلاعات بر اساس آگهی فروشنده است و مشخصات و اصالت برند باید پیش از سفارش بررسی شود.",
+    "supplier": "Shenzhen Lintan Electronic Technology Co., Ltd",
+    "ship": "ارسال تا درب فروشگاه • دریایی ۷۰–۱۲۰ روز • زمینی ۴۵–۶۰ روز",
+    "url": "https://www.alibaba.com/product-detail/subject_1601875762496.html"
+  },
+  263: {
+    "cat": "tool",
+    "catLabel": "ابزار و تجهیزات",
+    "fa": "فرز شارژی ۲۰ ولت مدل DCG405",
+    "en": "DCG405 20V Cordless Brushless Angle Grinder",
+    "badge": "فرز شارژی",
+    "price": "$29.50",
+    "unit": "قیمت هر عدد",
+    "tiers": [
+      [
+        "۱ تا ۴۹ عدد",
+        "$29.50 / عدد"
+      ],
+      [
+        "۵۰ تا ۴۹۹ عدد",
+        "$28.50 / عدد"
+      ],
+      [
+        "۵۰۰ عدد و بیشتر",
+        "$27.50 / عدد"
+      ]
+    ],
+    "moq": "۱ عدد",
+    "chips": [
+      "فرز شارژی"
+    ],
+    "imgs": [
+      "https://s.alicdn.com/@sc04/kf/A752647dc7db149528e910b653f0ba57fB.jpg_960x960q80.jpg"
+    ],
+    "specs": [
+      [
+        "نوع",
+        "فرز شارژی"
+      ],
+      [
+        "حداقل سفارش",
+        "۱ عدد"
+      ]
+    ],
+    "desc": "فرز شارژی ۲۰ ولت مدل DCG405؛ اطلاعات بر اساس آگهی فروشنده است و مشخصات و اصالت برند باید پیش از سفارش بررسی شود.",
+    "supplier": "Shenzhen Lintan Electronic Technology Co., Ltd",
+    "ship": "ارسال تا درب فروشگاه • دریایی ۷۰–۱۲۰ روز • زمینی ۴۵–۶۰ روز",
+    "url": "https://www.alibaba.com/product-detail/subject_1601856247868.html"
+  },
+  264: {
+    "cat": "tool",
+    "catLabel": "ابزار و تجهیزات",
+    "fa": "دریل شارژی چکشی ۲۰ ولت برس‌لس",
+    "en": "20V Brushless Cordless Impact Drill",
+    "badge": "ابزار شارژی",
+    "price": "$27.90",
+    "unit": "قیمت هر عدد",
+    "tiers": [
+      [
+        "۱ تا ۹۹ عدد",
+        "$27.90 / عدد"
+      ],
+      [
+        "۱۰۰ تا ۴۹۹ عدد",
+        "$26.90 / عدد"
+      ],
+      [
+        "۵۰۰ عدد و بیشتر",
+        "$25.90 / عدد"
+      ]
+    ],
+    "moq": "۱ عدد",
+    "chips": [
+      "ابزار شارژی"
+    ],
+    "imgs": [
+      "https://s.alicdn.com/@sc04/kf/He78be66f0f4d448ca40a063c172f46d4h.jpg_960x960q80.jpg"
+    ],
+    "specs": [
+      [
+        "نوع",
+        "ابزار شارژی"
+      ],
+      [
+        "حداقل سفارش",
+        "۱ عدد"
+      ]
+    ],
+    "desc": "دریل شارژی چکشی ۲۰ ولت برس‌لس؛ اطلاعات بر اساس آگهی فروشنده است و مشخصات و اصالت برند باید پیش از سفارش بررسی شود.",
+    "supplier": "Shenzhen Lintan Electronic Technology Co., Ltd",
+    "ship": "ارسال تا درب فروشگاه • دریایی ۷۰–۱۲۰ روز • زمینی ۴۵–۶۰ روز",
+    "url": "https://www.alibaba.com/product-detail/subject_1601856301249.html"
+  },
+  265: {
+    "cat": "tool",
+    "catLabel": "ابزار و تجهیزات",
+    "fa": "سشوار صنعتی شارژی ۱۸ ولت",
+    "en": "18V Cordless Adjustable Hot Air Gun",
+    "badge": "ابزار شارژی",
+    "price": "$26",
+    "unit": "قیمت هر عدد",
+    "tiers": [
+      [
+        "۱ تا ۹ عدد",
+        "$26 / عدد"
+      ],
+      [
+        "۱۰ تا ۴۹۹ عدد",
+        "$25 / عدد"
+      ],
+      [
+        "۵۰۰ تا ۹۹۹ عدد",
+        "$20 / عدد"
+      ],
+      [
+        "۱٬۰۰۰ عدد و بیشتر",
+        "$18 / عدد"
+      ]
+    ],
+    "moq": "۱ عدد",
+    "chips": [
+      "ابزار شارژی"
+    ],
+    "imgs": [
+      "https://s.alicdn.com/@sc04/kf/Ad280325555184f98afba47f9c2bc5c1de.jpg_960x960q80.jpg"
+    ],
+    "specs": [
+      [
+        "نوع",
+        "ابزار شارژی"
+      ],
+      [
+        "حداقل سفارش",
+        "۱ عدد"
+      ]
+    ],
+    "desc": "سشوار صنعتی شارژی ۱۸ ولت؛ اطلاعات بر اساس آگهی فروشنده است و مشخصات و اصالت برند باید پیش از سفارش بررسی شود.",
+    "supplier": "Shenzhen Lintan Electronic Technology Co., Ltd",
+    "ship": "ارسال تا درب فروشگاه • دریایی ۷۰–۱۲۰ روز • زمینی ۴۵–۶۰ روز",
+    "url": "https://www.alibaba.com/product-detail/subject_1601856364048.html"
+  },
+  266: {
+    "cat": "tool",
+    "catLabel": "ابزار و تجهیزات",
+    "fa": "فرز شارژی ۱۸ ولت ۱۲۵ میلی‌متر",
+    "en": "18V Cordless 125mm Angle Grinder",
+    "badge": "ابزار شارژی",
+    "price": "از $26",
+    "unit": "قیمت هر عدد",
+    "tiers": [
+      [
+        "سفارش عمده",
+        "$26 – $95.50 / عدد"
+      ]
+    ],
+    "moq": "۱ عدد",
+    "chips": [
+      "ابزار شارژی"
+    ],
+    "imgs": [
+      "https://s.alicdn.com/@sc04/kf/Hc93eeb49bbc3476cb2fce9d75baca580F.png_960x960q80.jpg"
+    ],
+    "specs": [
+      [
+        "نوع",
+        "ابزار شارژی"
+      ],
+      [
+        "حداقل سفارش",
+        "۱ عدد"
+      ]
+    ],
+    "desc": "فرز شارژی ۱۸ ولت ۱۲۵ میلی‌متر؛ اطلاعات بر اساس آگهی فروشنده است و مشخصات و اصالت برند باید پیش از سفارش بررسی شود.",
+    "supplier": "Shenzhen Lintan Electronic Technology Co., Ltd",
+    "ship": "ارسال تا درب فروشگاه • دریایی ۷۰–۱۲۰ روز • زمینی ۴۵–۶۰ روز",
+    "url": "https://www.alibaba.com/product-detail/subject_11000036973398.html"
+  },
+  267: {
+    "cat": "tool",
+    "catLabel": "ابزار و تجهیزات",
+    "fa": "کیت ابزار شارژی ۲۰ کاره با باتری",
+    "en": "Cordless 20-in-1 Power Tool Combo Kit",
+    "badge": "ابزار صنعتی",
+    "price": "$636",
+    "unit": "قیمت هر ست",
+    "tiers": [
+      [
+        "۱ تا ۴ ست",
+        "$636 / ست"
+      ],
+      [
+        "۵ تا ۴۹ ست",
+        "$632 / ست"
+      ],
+      [
+        "۵۰ و بیشتر ست",
+        "$628 / ست"
+      ]
+    ],
+    "moq": "۱ ست",
+    "chips": [
+      "ابزار صنعتی"
+    ],
+    "imgs": [
+      "https://s.alicdn.com/@sc04/kf/Aea2f77dc317b4321a0918c8189e8a84b8.jpg_960x960q80.jpg"
+    ],
+    "specs": [
+      [
+        "کاربرد",
+        "ابزار و تجهیزات"
+      ],
+      [
+        "حداقل سفارش",
+        "۱ ست"
+      ]
+    ],
+    "desc": "کیت ابزار شارژی ۲۰ کاره با باتری؛ اطلاعات بر اساس آگهی فروشنده است و مشخصات و اصالت برند باید پیش از سفارش بررسی شود.",
+    "supplier": "Shenzhen Lintan Electronic Technology Co., Ltd",
+    "ship": "ارسال تا درب فروشگاه • دریایی ۷۰–۱۲۰ روز • زمینی ۴۵–۶۰ روز",
+    "url": "https://www.alibaba.com/product-detail/subject_1601856324291.html"
+  },
+  268: {
+    "cat": "tool",
+    "catLabel": "ابزار و تجهیزات",
+    "fa": "مجموعه ابزار شارژی ۹ کاره ۱۸ ولت",
+    "en": "18V Cordless 9-in-1 Power Tool Kit",
+    "badge": "ابزار صنعتی",
+    "price": "$232.50",
+    "unit": "قیمت هر ست",
+    "tiers": [
+      [
+        "۱ تا ۹ ست",
+        "$232.50 / ست"
+      ],
+      [
+        "۱۰ و بیشتر ست",
+        "$228.50 / ست"
+      ]
+    ],
+    "moq": "۱ ست",
+    "chips": [
+      "ابزار صنعتی"
+    ],
+    "imgs": [
+      "https://s.alicdn.com/@sc04/kf/H9d8c957cd69f41bdab1e0939e01b6b0d6.jpg_960x960q80.jpg"
+    ],
+    "specs": [
+      [
+        "کاربرد",
+        "ابزار و تجهیزات"
+      ],
+      [
+        "حداقل سفارش",
+        "۱ ست"
+      ]
+    ],
+    "desc": "مجموعه ابزار شارژی ۹ کاره ۱۸ ولت؛ اطلاعات بر اساس آگهی فروشنده است و مشخصات و اصالت برند باید پیش از سفارش بررسی شود.",
+    "supplier": "Shenzhen Lintan Electronic Technology Co., Ltd",
+    "ship": "ارسال تا درب فروشگاه • دریایی ۷۰–۱۲۰ روز • زمینی ۴۵–۶۰ روز",
+    "url": "https://www.alibaba.com/product-detail/subject_1601856190996.html"
+  },
+  269: {
+    "cat": "tool",
+    "catLabel": "ابزار و تجهیزات",
+    "fa": "منگنه‌کوب شارژی نجاری برس‌لس",
+    "en": "Cordless Brushless Woodworking Staple Gun",
+    "badge": "ابزار صنعتی",
+    "price": "$41.50",
+    "unit": "قیمت هر عدد",
+    "tiers": [
+      [
+        "۱ تا ۴۹ عدد",
+        "$41.50 / عدد"
+      ],
+      [
+        "۵۰ تا ۹۹۹ عدد",
+        "$41 / عدد"
+      ],
+      [
+        "۱٬۰۰۰ تا ۹٬۹۹۹ عدد",
+        "$40.50 / عدد"
+      ],
+      [
+        "۱۰٬۰۰۰ و بیشتر عدد",
+        "$40 / عدد"
+      ]
+    ],
+    "moq": "۱ عدد",
+    "chips": [
+      "ابزار صنعتی"
+    ],
+    "imgs": [
+      "https://s.alicdn.com/@sc04/kf/H0aff4854b8714027aa91de52e9cd6d51h.jpg_960x960q80.jpg"
+    ],
+    "specs": [
+      [
+        "کاربرد",
+        "ابزار و تجهیزات"
+      ],
+      [
+        "حداقل سفارش",
+        "۱ عدد"
+      ]
+    ],
+    "desc": "منگنه‌کوب شارژی نجاری برس‌لس؛ اطلاعات بر اساس آگهی فروشنده است و مشخصات و اصالت برند باید پیش از سفارش بررسی شود.",
+    "supplier": "Shenzhen Lintan Electronic Technology Co., Ltd",
+    "ship": "ارسال تا درب فروشگاه • دریایی ۷۰–۱۲۰ روز • زمینی ۴۵–۶۰ روز",
+    "url": "https://www.alibaba.com/product-detail/subject_1601856301615.html"
+  },
+  270: {
+    "cat": "tool",
+    "catLabel": "ابزار و تجهیزات",
+    "fa": "اره گردبر شارژی ۱۸ ولت ۱۲۵ میلی‌متر",
+    "en": "18V 125mm Cordless Circular Saw",
+    "badge": "ابزار صنعتی",
+    "price": "$28",
+    "unit": "قیمت هر عدد",
+    "tiers": [
+      [
+        "۱ تا ۴۹ عدد",
+        "$28 / عدد"
+      ],
+      [
+        "۵۰ تا ۹۹۹ عدد",
+        "$27.50 / عدد"
+      ],
+      [
+        "۱٬۰۰۰ تا ۹٬۹۹۹ عدد",
+        "$27 / عدد"
+      ],
+      [
+        "۱۰٬۰۰۰ و بیشتر عدد",
+        "$25 / عدد"
+      ]
+    ],
+    "moq": "۱ عدد",
+    "chips": [
+      "ابزار صنعتی"
+    ],
+    "imgs": [
+      "https://s.alicdn.com/@sc04/kf/H5cac2fb52c3d4ba2aa961d352be3e209G.jpeg_960x960q80.jpg"
+    ],
+    "specs": [
+      [
+        "کاربرد",
+        "ابزار و تجهیزات"
+      ],
+      [
+        "حداقل سفارش",
+        "۱ عدد"
+      ]
+    ],
+    "desc": "اره گردبر شارژی ۱۸ ولت ۱۲۵ میلی‌متر؛ اطلاعات بر اساس آگهی فروشنده است و مشخصات و اصالت برند باید پیش از سفارش بررسی شود.",
+    "supplier": "Shenzhen Lintan Electronic Technology Co., Ltd",
+    "ship": "ارسال تا درب فروشگاه • دریایی ۷۰–۱۲۰ روز • زمینی ۴۵–۶۰ روز",
+    "url": "https://www.alibaba.com/product-detail/subject_1601856301474.html"
+  },
+  271: {
+    "cat": "tool",
+    "catLabel": "ابزار و تجهیزات",
+    "fa": "اره افقی‌بر شارژی ۱۸ ولت",
+    "en": "18V Cordless Reciprocating Saw",
+    "badge": "ابزار صنعتی",
+    "price": "$27",
+    "unit": "قیمت هر عدد",
+    "tiers": [
+      [
+        "۲ تا ۴۹ عدد",
+        "$27 / عدد"
+      ],
+      [
+        "۵۰ تا ۹۹۹ عدد",
+        "$26.50 / عدد"
+      ],
+      [
+        "۱٬۰۰۰ تا ۹٬۹۹۹ عدد",
+        "$26 / عدد"
+      ],
+      [
+        "۱۰٬۰۰۰ و بیشتر عدد",
+        "$25 / عدد"
+      ]
+    ],
+    "moq": "۲ عدد",
+    "chips": [
+      "ابزار صنعتی"
+    ],
+    "imgs": [
+      "https://s.alicdn.com/@sc04/kf/Haf56eeab4fe14a4c897af47893de4cfaJ.jpg_960x960q80.jpg"
+    ],
+    "specs": [
+      [
+        "کاربرد",
+        "ابزار و تجهیزات"
+      ],
+      [
+        "حداقل سفارش",
+        "۲ عدد"
+      ]
+    ],
+    "desc": "اره افقی‌بر شارژی ۱۸ ولت؛ اطلاعات بر اساس آگهی فروشنده است و مشخصات و اصالت برند باید پیش از سفارش بررسی شود.",
+    "supplier": "Shenzhen Lintan Electronic Technology Co., Ltd",
+    "ship": "ارسال تا درب فروشگاه • دریایی ۷۰–۱۲۰ روز • زمینی ۴۵–۶۰ روز",
+    "url": "https://www.alibaba.com/product-detail/subject_1601856220770.html"
+  },
+  272: {
+    "cat": "tool",
+    "catLabel": "ابزار و تجهیزات",
+    "fa": "رنده نجاری شارژی ۱۸ ولت",
+    "en": "18V Cordless Electric Wood Planer",
+    "badge": "ابزار صنعتی",
+    "price": "$36.50",
+    "unit": "قیمت هر بسته",
+    "tiers": [
+      [
+        "۱ تا ۴۹ بسته",
+        "$36.50 / بسته"
+      ],
+      [
+        "۵۰ تا ۴۹۹ بسته",
+        "$36 / بسته"
+      ],
+      [
+        "۵۰۰ تا ۹۹۹ بسته",
+        "$35.50 / بسته"
+      ],
+      [
+        "۱٬۰۰۰ و بیشتر بسته",
+        "$34.50 / بسته"
+      ]
+    ],
+    "moq": "۱ بسته",
+    "chips": [
+      "ابزار صنعتی"
+    ],
+    "imgs": [
+      "https://s.alicdn.com/@sc04/kf/A8d5793cb69ec40c3ad7389d9c36ad94dj.jpg_960x960q80.jpg"
+    ],
+    "specs": [
+      [
+        "کاربرد",
+        "ابزار و تجهیزات"
+      ],
+      [
+        "حداقل سفارش",
+        "۱ بسته"
+      ]
+    ],
+    "desc": "رنده نجاری شارژی ۱۸ ولت؛ اطلاعات بر اساس آگهی فروشنده است و مشخصات و اصالت برند باید پیش از سفارش بررسی شود.",
+    "supplier": "Shenzhen Lintan Electronic Technology Co., Ltd",
+    "ship": "ارسال تا درب فروشگاه • دریایی ۷۰–۱۲۰ روز • زمینی ۴۵–۶۰ روز",
+    "url": "https://www.alibaba.com/product-detail/subject_1601856343339.html"
+  },
+  273: {
+    "cat": "tool",
+    "catLabel": "ابزار و تجهیزات",
+    "fa": "دریل بتن‌کن برقی HR2470F",
+    "en": "220V Electric Hammer Drill HR2470F",
+    "badge": "ابزار و تجهیزات",
+    "price": "$69",
+    "unit": "قیمت هر عدد",
+    "tiers": [
+      [
+        "۲ تا ۴۹ عدد",
+        "$69 / عدد"
+      ],
+      [
+        "۵۰ تا ۴۹۹ عدد",
+        "$68 / عدد"
+      ],
+      [
+        "۵۰۰ و بیشتر عدد",
+        "$67 / عدد"
+      ]
+    ],
+    "moq": "۲ عدد",
+    "chips": [
+      "ابزار و تجهیزات"
+    ],
+    "imgs": [
+      "https://s.alicdn.com/@sc04/kf/H24d6fd57ba93442780b3c88b39fbbb90b.jpg_960x960q80.jpg"
+    ],
+    "specs": [
+      [
+        "کاربرد",
+        "ابزار و تجهیزات"
+      ],
+      [
+        "حداقل سفارش",
+        "۲ عدد"
+      ]
+    ],
+    "desc": "دریل بتن‌کن برقی HR2470F؛ اطلاعات براساس آگهی فروشنده است و اصالت و مشخصات باید بررسی شود.",
+    "supplier": "Shenzhen Lintan Electronic Technology Co., Ltd",
+    "ship": "هزینه و شرایط ارسال باید استعلام شود.",
+    "url": "https://www.alibaba.com/x/19ImBq?ck=pdp"
+  },
+  274: {
+    "cat": "tool",
+    "catLabel": "ابزار و تجهیزات",
+    "fa": "اره زنجیری شارژی ۱۸ ولت",
+    "en": "18V Cordless Portable Chainsaw",
+    "badge": "ابزار و تجهیزات",
+    "price": "$34.50",
+    "unit": "قیمت هر عدد",
+    "tiers": [
+      [
+        "۱ تا ۴۹ عدد",
+        "$34.50 / عدد"
+      ],
+      [
+        "۵۰ تا ۴۹۹ عدد",
+        "$33.50 / عدد"
+      ],
+      [
+        "۵۰۰ و بیشتر عدد",
+        "$32.50 / عدد"
+      ]
+    ],
+    "moq": "۱ عدد",
+    "chips": [
+      "ابزار و تجهیزات"
+    ],
+    "imgs": [
+      "https://s.alicdn.com/@sc04/kf/H5083040a9dd44d43930d39bf609f5c7dV.jpg_960x960q80.jpg"
+    ],
+    "specs": [
+      [
+        "کاربرد",
+        "ابزار و تجهیزات"
+      ],
+      [
+        "حداقل سفارش",
+        "۱ عدد"
+      ]
+    ],
+    "desc": "اره زنجیری شارژی ۱۸ ولت؛ اطلاعات براساس آگهی فروشنده است و اصالت و مشخصات باید بررسی شود.",
+    "supplier": "Shenzhen Lintan Electronic Technology Co., Ltd",
+    "ship": "هزینه و شرایط ارسال باید استعلام شود.",
+    "url": "https://www.alibaba.com/x/19ImBs?ck=pdp"
+  },
+  275: {
+    "cat": "tool",
+    "catLabel": "ابزار و تجهیزات",
+    "fa": "کیت کامل ابزار شارژی صنعتی ۱۸ ولت",
+    "en": "18V Brushless Cordless Complete Power Tool Combo Kit",
+    "badge": "ابزار و تجهیزات",
+    "price": "$875",
+    "unit": "قیمت هر ست",
+    "tiers": [
+      [
+        "۱ تا ۴ ست",
+        "$875 / ست"
+      ],
+      [
+        "۵ تا ۴۹ ست",
+        "$870 / ست"
+      ],
+      [
+        "۵۰ و بیشتر ست",
+        "$865 / ست"
+      ]
+    ],
+    "moq": "۱ ست",
+    "chips": [
+      "ابزار و تجهیزات"
+    ],
+    "imgs": [
+      "https://s.alicdn.com/@sc04/kf/Ha4f9e4911326450ebe618ffa74609c64N.jpg_960x960q80.jpg"
+    ],
+    "specs": [
+      [
+        "کاربرد",
+        "ابزار و تجهیزات"
+      ],
+      [
+        "حداقل سفارش",
+        "۱ ست"
+      ]
+    ],
+    "desc": "کیت کامل ابزار شارژی صنعتی ۱۸ ولت؛ اطلاعات براساس آگهی فروشنده است و اصالت و مشخصات باید بررسی شود.",
+    "supplier": "Shenzhen Lintan Electronic Technology Co., Ltd",
+    "ship": "هزینه و شرایط ارسال باید استعلام شود.",
+    "url": "https://www.alibaba.com/x/19ImBv?ck=pdp"
+  },
+  276: {
+    "cat": "tool",
+    "catLabel": "ابزار و تجهیزات",
+    "fa": "جعبه ابزار برق‌کاری همراه مولتی‌متر",
+    "en": "Professional Electrician Repair Tool Kit Multimeter",
+    "badge": "ابزار و تجهیزات",
+    "price": "$19",
+    "unit": "قیمت هر عدد",
+    "tiers": [
+      [
+        "۱ و بیشتر عدد",
+        "$19 / عدد"
+      ]
+    ],
+    "moq": "۱ عدد",
+    "chips": [
+      "ابزار و تجهیزات"
+    ],
+    "imgs": [
+      "https://s.alicdn.com/@sc04/kf/H1f005b5246014740bacb26d36ee3b380h.png_960x960q80.jpg"
+    ],
+    "specs": [
+      [
+        "کاربرد",
+        "ابزار و تجهیزات"
+      ],
+      [
+        "حداقل سفارش",
+        "۱ عدد"
+      ]
+    ],
+    "desc": "جعبه ابزار برق‌کاری همراه مولتی‌متر؛ اطلاعات براساس آگهی فروشنده است و اصالت و مشخصات باید بررسی شود. قیمت تخفیفی موقت است.",
+    "supplier": "Yucheng Shitu Measuring Tools Co., Ltd.",
+    "ship": "هزینه و شرایط ارسال باید استعلام شود.",
+    "url": "https://www.alibaba.com/x/19ImBw?ck=pdp"
+  },
+  277: {
+    "cat": "auto",
+    "catLabel": "صنعت خودرو",
+    "fa": "روغن موتور تمام سنتتیک CK-4 10W-30",
+    "en": "WISUN Full Synthetic Engine Oil CK-4 10W-30",
+    "badge": "صنعت خودرو",
+    "price": "$2.70",
+    "unit": "قیمت هر لیتر",
+    "tiers": [
+      [
+        "۲۰۰ تا ۹۹۹ لیتر",
+        "$2.70 / لیتر"
+      ],
+      [
+        "۱۰۰۰ و بیشتر لیتر",
+        "$2.20 / لیتر"
+      ]
+    ],
+    "moq": "۲۰۰ لیتر",
+    "chips": [
+      "صنعت خودرو"
+    ],
+    "imgs": [
+      "https://s.alicdn.com/@sc04/kf/H899c8ec19aef4cd09344dc2eb448ea60P.jpg_960x960q80.jpg"
+    ],
+    "specs": [
+      [
+        "کاربرد",
+        "صنعت خودرو"
+      ],
+      [
+        "حداقل سفارش",
+        "۲۰۰ لیتر"
+      ]
+    ],
+    "desc": "روغن موتور تمام سنتتیک CK-4 10W-30؛ اطلاعات براساس آگهی فروشنده است و اصالت و مشخصات باید بررسی شود.",
+    "supplier": "Guangzhou Wisun Energy Saving Technology Co., Ltd.",
+    "ship": "هزینه و شرایط ارسال باید استعلام شود.",
+    "url": "https://www.alibaba.com/x/19IkcR?ck=pdp"
+  },
+  278: {
+    "cat": "auto",
+    "catLabel": "صنعت خودرو",
+    "fa": "روغن موتور سنتتیک 5W-30 و 10W-40",
+    "en": "Synthetic Engine Oil 5W-30 / 10W-40",
+    "badge": "صنعت خودرو",
+    "price": "$2.40",
+    "unit": "قیمت هر لیتر",
+    "tiers": [
+      [
+        "۶۰ تا ۵۹۹ لیتر",
+        "$2.40 / لیتر"
+      ],
+      [
+        "۶۰۰ تا ۲۹۹۹ لیتر",
+        "$2.14 / لیتر"
+      ],
+      [
+        "۳۰۰۰ و بیشتر لیتر",
+        "$1.96 / لیتر"
+      ]
+    ],
+    "moq": "۶۰ لیتر",
+    "chips": [
+      "صنعت خودرو"
+    ],
+    "imgs": [
+      "https://s.alicdn.com/@sc04/kf/H9afed1c221e24898b2997a9dacf0def0s.png_960x960q80.jpg"
+    ],
+    "specs": [
+      [
+        "کاربرد",
+        "صنعت خودرو"
+      ],
+      [
+        "حداقل سفارش",
+        "۶۰ لیتر"
+      ]
+    ],
+    "desc": "روغن موتور سنتتیک 5W-30 و 10W-40؛ اطلاعات براساس آگهی فروشنده است و اصالت و مشخصات باید بررسی شود. قیمت تخفیفی موقت است.",
+    "supplier": "Shandong Nerain New Energy Technology Co., Ltd.",
+    "ship": "هزینه و شرایط ارسال باید استعلام شود.",
+    "url": "https://www.alibaba.com/x/19Ilqm?ck=pdp"
+  },
+  279: {
+    "cat": "auto",
+    "catLabel": "صنعت خودرو",
+    "fa": "روغن موتور با بسته‌بندی سفارشی",
+    "en": "OEM ODM Private Label Automotive Engine Oil",
+    "badge": "صنعت خودرو",
+    "price": "از $7.45",
+    "unit": "قیمت هر عدد",
+    "tiers": [],
+    "moq": "۲۰۰۰ عدد",
+    "chips": [
+      "صنعت خودرو"
+    ],
+    "imgs": [
+      "https://s.alicdn.com/@sc04/kf/H7c3e9623637d498c94db82328960f8d2n.png_960x960q80.jpg"
+    ],
+    "specs": [
+      [
+        "کاربرد",
+        "صنعت خودرو"
+      ],
+      [
+        "حداقل سفارش",
+        "۲۰۰۰ عدد"
+      ]
+    ],
+    "desc": "روغن موتور با بسته‌بندی سفارشی؛ اطلاعات براساس آگهی فروشنده است و اصالت و مشخصات باید بررسی شود.",
+    "supplier": "GuangZhou ZhuoHang Technology Co., Ltd.",
+    "ship": "هزینه و شرایط ارسال باید استعلام شود.",
+    "url": "https://www.alibaba.com/x/19Ilqr?ck=pdp"
+  },
+  280: {
+    "cat": "auto",
+    "catLabel": "صنعت خودرو",
+    "fa": "روغن ترمز هیدرولیک DOT 3 و DOT 4",
+    "en": "Hydraulic Brake Fluid DOT 3 DOT 4",
+    "badge": "صنعت خودرو",
+    "price": "از $0.48",
+    "unit": "قیمت هر کیلوگرم",
+    "tiers": [],
+    "moq": "۳۰۰۰ کیلوگرم",
+    "chips": [
+      "صنعت خودرو"
+    ],
+    "imgs": [
+      "https://s.alicdn.com/@sc04/kf/Hb593e51d57aa450eb9bbea74c0728453G.png_960x960q80.jpg"
+    ],
+    "specs": [
+      [
+        "کاربرد",
+        "صنعت خودرو"
+      ],
+      [
+        "حداقل سفارش",
+        "۳۰۰۰ کیلوگرم"
+      ]
+    ],
+    "desc": "روغن ترمز هیدرولیک DOT 3 و DOT 4؛ اطلاعات براساس آگهی فروشنده است و اصالت و مشخصات باید بررسی شود.",
+    "supplier": "Anhui Guanao Industry Co.,ltd",
+    "ship": "هزینه و شرایط ارسال باید استعلام شود.",
+    "url": "https://www.alibaba.com/x/19Ilqu?ck=pdp"
+  },
+  281: {
+    "cat": "auto",
+    "catLabel": "صنعت خودرو",
+    "fa": "روغن موتور سنتتیک 5W-40 ترزو",
+    "en": "TERZO Fully Synthetic Engine Oil 5W40",
+    "badge": "صنعت خودرو",
+    "price": "$16.25",
+    "unit": "قیمت هر عدد",
+    "tiers": [
+      [
+        "۱ تا ۴۰ عدد",
+        "$16.25 / عدد"
+      ],
+      [
+        "۴۱ تا ۲۰۰ عدد",
+        "$13 / عدد"
+      ],
+      [
+        "۲۰۱ و بیشتر عدد",
+        "$10.83 / عدد"
+      ]
+    ],
+    "moq": "۱ عدد",
+    "chips": [
+      "صنعت خودرو"
+    ],
+    "imgs": [
+      "https://s.alicdn.com/@sc04/kf/A8baf94ab4a1c43d48ce49e6299ad57e71.jpg_960x960q80.jpg"
+    ],
+    "specs": [
+      [
+        "کاربرد",
+        "صنعت خودرو"
+      ],
+      [
+        "حداقل سفارش",
+        "۱ عدد"
+      ]
+    ],
+    "desc": "روغن موتور سنتتیک 5W-40 ترزو؛ اطلاعات براساس آگهی فروشنده است و اصالت و مشخصات باید بررسی شود.",
+    "supplier": "Guangdong Orun Petrochemical Co., Ltd.",
+    "ship": "هزینه و شرایط ارسال باید استعلام شود.",
+    "url": "https://www.alibaba.com/x/19IlaO?ck=pdp"
+  },
+  282: {
+    "cat": "auto",
+    "catLabel": "صنعت خودرو",
+    "fa": "روغن موتور دیزل سنگین نرین",
+    "en": "Nerain Heavy Duty Diesel Engine Oil",
+    "badge": "صنعت خودرو",
+    "price": "$1.40",
+    "unit": "قیمت هر لیتر",
+    "tiers": [
+      [
+        "۱۰۰ تا ۴۹۹ لیتر",
+        "$1.40 / لیتر"
+      ],
+      [
+        "۵۰۰ تا ۹۹۹ لیتر",
+        "$1.33 / لیتر"
+      ],
+      [
+        "۱۰۰۰ و بیشتر لیتر",
+        "$1.26 / لیتر"
+      ]
+    ],
+    "moq": "۱۰۰ لیتر",
+    "chips": [
+      "صنعت خودرو"
+    ],
+    "imgs": [
+      "https://s.alicdn.com/@sc04/kf/H4ec8b3ddec95485eae1ed7c70cbd614ee.jpg_960x960q80.jpg"
+    ],
+    "specs": [
+      [
+        "کاربرد",
+        "صنعت خودرو"
+      ],
+      [
+        "حداقل سفارش",
+        "۱۰۰ لیتر"
+      ]
+    ],
+    "desc": "روغن موتور دیزل سنگین نرین؛ اطلاعات براساس آگهی فروشنده است و اصالت و مشخصات باید بررسی شود.",
+    "supplier": "Shandong Nerain New Energy Technology Co., Ltd.",
+    "ship": "هزینه و شرایط ارسال باید استعلام شود.",
+    "url": "https://www.alibaba.com/x/19IlaP?ck=pdp"
+  },
+  283: {
+    "cat": "auto",
+    "catLabel": "صنعت خودرو",
+    "fa": "شمع موتور TORCH F5RTC",
+    "en": "TORCH F5RTC Spark Plug",
+    "badge": "صنعت خودرو",
+    "price": "$0.89",
+    "unit": "قیمت هر عدد",
+    "tiers": [
+      [
+        "۲۰۰ تا ۶۰۰ عدد",
+        "$0.89 / عدد"
+      ],
+      [
+        "۸۰۰ و بیشتر عدد",
+        "$0.77 / عدد"
+      ]
+    ],
+    "moq": "۲۰۰ عدد",
+    "chips": [
+      "صنعت خودرو"
+    ],
+    "imgs": [
+      "https://s.alicdn.com/@sc04/kf/Hf63fb00644a44c958bc1226239b13828U.jpg_960x960q80.jpg"
+    ],
+    "specs": [
+      [
+        "کاربرد",
+        "صنعت خودرو"
+      ],
+      [
+        "حداقل سفارش",
+        "۲۰۰ عدد"
+      ]
+    ],
+    "desc": "شمع موتور TORCH F5RTC؛ اطلاعات براساس آگهی فروشنده است و اصالت و مشخصات باید بررسی شود.",
+    "supplier": "Fob Auto Parts Co., Ltd.",
+    "ship": "هزینه و شرایط ارسال باید استعلام شود.",
+    "url": "https://www.alibaba.com/x/1lBgOkN?ck=pdp"
+  },
+  284: {
+    "cat": "auto",
+    "catLabel": "صنعت خودرو",
+    "fa": "شمع موتور 18878 مناسب کیا و هیوندای",
+    "en": "Automotive Spark Plugs 18878-08115 Kia Hyundai",
+    "badge": "صنعت خودرو",
+    "price": "$4.03",
+    "unit": "قیمت هر عدد",
+    "tiers": [
+      [
+        "۱۱ تا ۱۹۹ عدد",
+        "$4.03 / عدد"
+      ],
+      [
+        "۲۰۰ تا ۴۹۹ عدد",
+        "$3.74 / عدد"
+      ],
+      [
+        "۵۰۰ و بیشتر عدد",
+        "$3.43 / عدد"
+      ]
+    ],
+    "moq": "۱۱ عدد",
+    "chips": [
+      "صنعت خودرو"
+    ],
+    "imgs": [
+      "https://s.alicdn.com/@sc04/kf/H69cc303acbfd4e23afd49095c5135d631.jpg_960x960q80.jpg"
+    ],
+    "specs": [
+      [
+        "کاربرد",
+        "صنعت خودرو"
+      ],
+      [
+        "حداقل سفارش",
+        "۱۱ عدد"
+      ]
+    ],
+    "desc": "شمع موتور 18878 مناسب کیا و هیوندای؛ اطلاعات براساس آگهی فروشنده است و اصالت و مشخصات باید بررسی شود.",
+    "supplier": "Beijing Jingxiang Auto Parts Co., Ltd.",
+    "ship": "هزینه و شرایط ارسال باید استعلام شود.",
+    "url": "https://www.alibaba.com/x/1lBgOkY?ck=pdp"
+  },
+  285: {
+    "cat": "auto",
+    "catLabel": "صنعت خودرو",
+    "fa": "شمع ایریدیوم MG HS شماره 10427930",
+    "en": "Iridium Spark Plug OE 10427930 for MG HS",
+    "badge": "صنعت خودرو",
+    "price": "$41.40",
+    "unit": "قیمت هر عدد",
+    "tiers": [
+      [
+        "۱ تا ۱۹ عدد",
+        "$41.40 / عدد"
+      ],
+      [
+        "۲۰ تا ۴۹ عدد",
+        "$39.33 / عدد"
+      ],
+      [
+        "۵۰ و بیشتر عدد",
+        "$35.39 / عدد"
+      ]
+    ],
+    "moq": "۱ عدد",
+    "chips": [
+      "صنعت خودرو"
+    ],
+    "imgs": [
+      "https://s.alicdn.com/@sc04/kf/Hbd6c198ea2174ab1bc94f5df6f33976d2.png_960x960q80.jpg"
+    ],
+    "specs": [
+      [
+        "کاربرد",
+        "صنعت خودرو"
+      ],
+      [
+        "حداقل سفارش",
+        "۱ عدد"
+      ]
+    ],
+    "desc": "شمع ایریدیوم MG HS شماره 10427930؛ اطلاعات براساس آگهی فروشنده است و اصالت و مشخصات باید بررسی شود.",
+    "supplier": "Chongqing Mingfu Trading Co., Ltd.",
+    "ship": "هزینه و شرایط ارسال باید استعلام شود.",
+    "url": "https://www.alibaba.com/x/1lBgOkb?ck=pdp"
+  },
+  286: {
+    "cat": "auto",
+    "catLabel": "صنعت خودرو",
+    "fa": "شمع خودرو شورولت 41-962",
+    "en": "41-962 Spark Plug for Chevrolet",
+    "badge": "صنعت خودرو",
+    "price": "$0.89",
+    "unit": "قیمت هر عدد",
+    "tiers": [
+      [
+        "۴ و بیشتر عدد",
+        "$0.89 / عدد"
+      ]
+    ],
+    "moq": "۴ عدد",
+    "chips": [
+      "صنعت خودرو"
+    ],
+    "imgs": [
+      "https://s.alicdn.com/@sc04/kf/H8c7946a4636b4fbab7995babfdb3c9c6L.png_960x960q80.jpg"
+    ],
+    "specs": [
+      [
+        "کاربرد",
+        "صنعت خودرو"
+      ],
+      [
+        "حداقل سفارش",
+        "۴ عدد"
+      ]
+    ],
+    "desc": "شمع خودرو شورولت 41-962؛ اطلاعات براساس آگهی فروشنده است و اصالت و مشخصات باید بررسی شود.",
+    "supplier": "Wenzhou Yusheng Technology Co., Ltd.",
+    "ship": "هزینه و شرایط ارسال باید استعلام شود.",
+    "url": "https://www.alibaba.com/x/1lBgOkc?ck=pdp"
+  },
+  287: {
+    "cat": "auto",
+    "catLabel": "صنعت خودرو",
+    "fa": "شمع موتور LZKR6B-10E",
+    "en": "LZKR6B-10E Spark Plug",
+    "badge": "صنعت خودرو",
+    "price": "$0.58",
+    "unit": "قیمت هر عدد",
+    "tiers": [
+      [
+        "۱۰۰ تا ۲۹۹ عدد",
+        "$0.58 / عدد"
+      ],
+      [
+        "۳۰۰ تا ۹۹۹ عدد",
+        "$0.56 / عدد"
+      ],
+      [
+        "۱۰۰۰ و بیشتر عدد",
+        "$0.55 / عدد"
+      ]
+    ],
+    "moq": "۱۰۰ عدد",
+    "chips": [
+      "صنعت خودرو"
+    ],
+    "imgs": [
+      "https://s.alicdn.com/@sc04/kf/H31a43f72ddf9478eb70275c41c44de85m.jpg_960x960q80.jpg"
+    ],
+    "specs": [
+      [
+        "حداقل سفارش",
+        "۱۰۰ عدد"
+      ]
+    ],
+    "desc": "شمع موتور LZKR6B-10E؛ مشخصات، سازگاری و اصالت پیش از سفارش بررسی شود.",
+    "supplier": "Ningbo Aoben Autoparts Co., Ltd.",
+    "ship": "هزینه و شرایط ارسال باید استعلام شود.",
+    "url": "https://www.alibaba.com/x/1lBgO73?ck=pdp"
+  },
+  288: {
+    "cat": "auto",
+    "catLabel": "صنعت خودرو",
+    "fa": "مانیتور پشت‌سری ۱۳ اینچ XTRONS",
+    "en": "XTRONS 13 Inch Rear-Seat Android Monitor",
+    "badge": "صنعت خودرو",
+    "price": "$170.10",
+    "unit": "قیمت هر عدد",
+    "tiers": [
+      [
+        "۲ تا ۲۰ عدد",
+        "$170.10 / عدد"
+      ],
+      [
+        "۲۱ تا ۵۰ عدد",
+        "$165.60 / عدد"
+      ],
+      [
+        "۵۱ و بیشتر عدد",
+        "$161.10 / عدد"
+      ]
+    ],
+    "moq": "۲ عدد",
+    "chips": [
+      "صنعت خودرو"
+    ],
+    "imgs": [
+      "https://s.alicdn.com/@sc04/kf/H5a59a38185f140b78576b6b444e3e2b7T.jpg_960x960q80.jpg"
+    ],
+    "specs": [
+      [
+        "حداقل سفارش",
+        "۲ عدد"
+      ]
+    ],
+    "desc": "مانیتور پشت‌سری ۱۳ اینچ XTRONS؛ مشخصات، سازگاری و اصالت پیش از سفارش بررسی شود. قیمت تخفیفی موقت است.",
+    "supplier": "UG ELECTRONICS LIMITED",
+    "ship": "هزینه و شرایط ارسال باید استعلام شود.",
+    "url": "https://www.alibaba.com/x/1lBgO76?ck=pdp"
+  },
+  289: {
+    "cat": "auto",
+    "catLabel": "صنعت خودرو",
+    "fa": "مانیتور ۱۵ اینچ جیپ رانگلر",
+    "en": "15 Inch Jeep Wrangler Navigation CarPlay",
+    "badge": "صنعت خودرو",
+    "price": "از $496",
+    "unit": "قیمت هر عدد",
+    "tiers": [
+      [
+        "۱ و بیشتر عدد",
+        "از $496 / عدد"
+      ]
+    ],
+    "moq": "۱ عدد",
+    "chips": [
+      "صنعت خودرو"
+    ],
+    "imgs": [
+      "https://s.alicdn.com/@sc04/kf/Hbb03bf25af0245b7835cd87847b816f7A.png_960x960q80.jpg"
+    ],
+    "specs": [
+      [
+        "حداقل سفارش",
+        "۱ عدد"
+      ]
+    ],
+    "desc": "مانیتور ۱۵ اینچ جیپ رانگلر؛ مشخصات، سازگاری و اصالت پیش از سفارش بررسی شود. قیمت بسته به مدل و مشخصات متغیر است.",
+    "supplier": "Zhengzhou Chenghang Import And Export Co., Ltd.",
+    "ship": "هزینه و شرایط ارسال باید استعلام شود.",
+    "url": "https://www.alibaba.com/x/1lBgOki?ck=pdp"
+  },
+  290: {
+    "cat": "auto",
+    "catLabel": "صنعت خودرو",
+    "fa": "مانیتور سقفی خودرو Denza D9",
+    "en": "Denza D9 Android Car Roof Monitor",
+    "badge": "صنعت خودرو",
+    "price": "$495",
+    "unit": "قیمت هر عدد",
+    "tiers": [
+      [
+        "۳ تا ۴۹ عدد",
+        "$495 / عدد"
+      ],
+      [
+        "۵۰ تا ۹۹ عدد",
+        "$300 / عدد"
+      ],
+      [
+        "۱۰۰ و بیشتر عدد",
+        "$225 / عدد"
+      ]
+    ],
+    "moq": "۳ عدد",
+    "chips": [
+      "صنعت خودرو"
+    ],
+    "imgs": [
+      "https://s.alicdn.com/@sc04/kf/H76a9fef82ae6489694719265836c9d1ax.jpg_960x960q80.jpg"
+    ],
+    "specs": [
+      [
+        "حداقل سفارش",
+        "۳ عدد"
+      ]
+    ],
+    "desc": "مانیتور سقفی خودرو Denza D9؛ مشخصات، سازگاری و اصالت پیش از سفارش بررسی شود.",
+    "supplier": "POPELF TECHNOLOGY LIMITED",
+    "ship": "هزینه و شرایط ارسال باید استعلام شود.",
+    "url": "https://www.alibaba.com/x/1lBgOkk?ck=pdp"
+  },
+  291: {
+    "cat": "auto",
+    "catLabel": "صنعت خودرو",
+    "fa": "پخش اندروید ۸٫۸ اینچ مرسدس W204",
+    "en": "Mercedes W204 Android Multimedia Player 8.8 Inch",
+    "badge": "صنعت خودرو",
+    "price": "از $155",
+    "unit": "قیمت هر ست",
+    "tiers": [
+      [
+        "۱ و بیشتر ست",
+        "از $155 / ست"
+      ]
+    ],
+    "moq": "۱ ست",
+    "chips": [
+      "صنعت خودرو"
+    ],
+    "imgs": [
+      "https://s.alicdn.com/@sc04/kf/Hebde5345d7ae44bea2ee49013ec54f67X.png_960x960q80.jpg"
+    ],
+    "specs": [
+      [
+        "حداقل سفارش",
+        "۱ ست"
+      ]
+    ],
+    "desc": "پخش اندروید ۸٫۸ اینچ مرسدس W204؛ مشخصات، سازگاری و اصالت پیش از سفارش بررسی شود. قیمت بسته به مدل و مشخصات متغیر است.",
+    "supplier": "Shenzhen Decheng Dingxin Technology Co., Ltd.",
+    "ship": "هزینه و شرایط ارسال باید استعلام شود.",
+    "url": "https://www.alibaba.com/x/1lBgO7H?ck=pdp"
+  },
+  292: {
+    "cat": "auto",
+    "catLabel": "صنعت خودرو",
+    "fa": "دیسک ترمز خودرو جلو و عقب",
+    "en": "Auto Rear Front Brake Disc",
+    "badge": "صنعت خودرو",
+    "price": "$9",
+    "unit": "قیمت هر عدد",
+    "tiers": [
+      [
+        "۳۰ تا ۲۹۹ عدد",
+        "$9 / عدد"
+      ],
+      [
+        "۳۰۰ تا ۹۹۹ عدد",
+        "$7.80 / عدد"
+      ],
+      [
+        "۱۰۰۰ و بیشتر عدد",
+        "$5.20 / عدد"
+      ]
+    ],
+    "moq": "۳۰ عدد",
+    "chips": [
+      "صنعت خودرو"
+    ],
+    "imgs": [
+      "https://s.alicdn.com/@sc04/kf/H83b7d690e1c4492bb6f13a3a47739f41V.jpg_960x960q80.jpg"
+    ],
+    "specs": [
+      [
+        "حداقل سفارش",
+        "۳۰ عدد"
+      ]
+    ],
+    "desc": "دیسک ترمز خودرو جلو و عقب؛ مشخصات، سازگاری و اصالت پیش از سفارش بررسی شود.",
+    "supplier": "Shandong Frontech Auto Parts Co., Ltd.",
+    "ship": "هزینه و شرایط ارسال باید استعلام شود.",
+    "url": "https://www.alibaba.com/x/1lBgO7M?ck=pdp"
+  },
+  293: {
+    "cat": "auto",
+    "catLabel": "صنعت خودرو",
+    "fa": "لنت ترمز عقب هوندا D621",
+    "en": "D621 Ceramic Rear Brake Pads for Honda",
+    "badge": "صنعت خودرو",
+    "price": "$6.83",
+    "unit": "قیمت هر ست",
+    "tiers": [
+      [
+        "۱۰۰ تا ۱۹۹ ست",
+        "$6.83 / ست"
+      ],
+      [
+        "۲۰۰ و بیشتر ست",
+        "$6.33 / ست"
+      ]
+    ],
+    "moq": "۱۰۰ ست",
+    "chips": [
+      "صنعت خودرو"
+    ],
+    "imgs": [
+      "https://s.alicdn.com/@sc04/kf/H3ff39bcb16fb450a9a806d23202f382dU.jpg_960x960q80.jpg"
+    ],
+    "specs": [
+      [
+        "حداقل سفارش",
+        "۱۰۰ ست"
+      ]
+    ],
+    "desc": "لنت ترمز عقب هوندا D621؛ مشخصات، سازگاری و اصالت پیش از سفارش بررسی شود.",
+    "supplier": "Shandong Changxu Auto Parts Co., Ltd.",
+    "ship": "هزینه و شرایط ارسال باید استعلام شود.",
+    "url": "https://www.alibaba.com/x/1lBgOkw?ck=pdp"
+  },
+  294: {
+    "cat": "auto",
+    "catLabel": "صنعت خودرو",
+    "fa": "لنت ترمز سرامیکی خودرو D2375",
+    "en": "Ceramic Brake Pads D2375-9603",
+    "badge": "صنعت خودرو",
+    "price": "$3.18",
+    "unit": "قیمت هر ست",
+    "tiers": [
+      [
+        "۵۰ تا ۴۹۹ ست",
+        "$3.18 / ست"
+      ],
+      [
+        "۵۰۰ تا ۹۹۹ ست",
+        "$2.52 / ست"
+      ],
+      [
+        "۱۰۰۰ و بیشتر ست",
+        "$2.23 / ست"
+      ]
+    ],
+    "moq": "۵۰ ست",
+    "chips": [
+      "صنعت خودرو"
+    ],
+    "imgs": [
+      "https://s.alicdn.com/@sc04/kf/H8852cbaa8ab9421eb039c170a037117bD.jpg_960x960q80.jpg"
+    ],
+    "specs": [
+      [
+        "حداقل سفارش",
+        "۵۰ ست"
+      ]
+    ],
+    "desc": "لنت ترمز سرامیکی خودرو D2375؛ مشخصات، سازگاری و اصالت پیش از سفارش بررسی شود.",
+    "supplier": "Rizhao Dss International Trading Co., Ltd.",
+    "ship": "هزینه و شرایط ارسال باید استعلام شود.",
+    "url": "https://www.alibaba.com/x/1lBgO7R?ck=pdp"
+  },
+  295: {
+    "cat": "auto",
+    "catLabel": "صنعت خودرو",
+    "fa": "لنت ترمز D1394 تویوتا پرادو",
+    "en": "D1394 Brake Pads Toyota Prado",
+    "badge": "صنعت خودرو",
+    "price": "$6.20",
+    "unit": "قیمت هر عدد",
+    "tiers": [
+      [
+        "۵ تا ۹۹ عدد",
+        "$6.20 / عدد"
+      ],
+      [
+        "۱۰۰ تا ۴۹۹۹ عدد",
+        "$5.70 / عدد"
+      ],
+      [
+        "۵۰۰۰ و بیشتر عدد",
+        "$4.20 / عدد"
+      ]
+    ],
+    "moq": "۵ عدد",
+    "chips": [
+      "صنعت خودرو"
+    ],
+    "imgs": [
+      "https://s.alicdn.com/@sc04/kf/Hbb6cf14ba5274727b2163cf3ce4db7c1A.png_960x960q80.jpg"
+    ],
+    "specs": [
+      [
+        "حداقل سفارش",
+        "۵ عدد"
+      ]
+    ],
+    "desc": "لنت ترمز D1394 تویوتا پرادو؛ مشخصات، سازگاری و اصالت پیش از سفارش بررسی شود.",
+    "supplier": "Zhengzhou Naisaluo Auto Parts Co., Ltd.",
+    "ship": "هزینه و شرایط ارسال باید استعلام شود.",
+    "url": "https://www.alibaba.com/x/1lBgO7Z?ck=pdp"
+  },
+  296: {
+    "cat": "auto",
+    "catLabel": "صنعت خودرو",
+    "fa": "تسمه تایم صنعتی 3M 5M 8M",
+    "en": "3M 5M 8M Industrial Rubber Timing Belt",
+    "badge": "صنعت خودرو",
+    "price": "$0.25",
+    "unit": "قیمت هر عدد",
+    "tiers": [
+      [
+        "۱۰ تا ۴۹ عدد",
+        "$0.25 / عدد"
+      ],
+      [
+        "۵۰ تا ۹۹ عدد",
+        "$0.18 / عدد"
+      ],
+      [
+        "۱۰۰ و بیشتر عدد",
+        "$0.17 / عدد"
+      ]
+    ],
+    "moq": "۱۰ عدد",
+    "chips": [
+      "صنعت خودرو"
+    ],
+    "imgs": [
+      "https://s.alicdn.com/@sc04/kf/H432ca22c42f04753a868cd14f1d9469ao.jpg_960x960q80.jpg"
+    ],
+    "specs": [
+      [
+        "حداقل سفارش",
+        "۱۰ عدد"
+      ]
+    ],
+    "desc": "تسمه تایم صنعتی 3M 5M 8M؛ مشخصات، سازگاری و اصالت پیش از سفارش بررسی شود.",
+    "supplier": "Ningbo Sinoconve Belt Co., Ltd.",
+    "ship": "هزینه و شرایط ارسال باید استعلام شود.",
+    "url": "https://www.alibaba.com/x/1lBgO7i?ck=pdp"
+  },
+  297: {
+    "cat": "auto",
+    "catLabel": "صنعت خودرو",
+    "fa": "تسمه تایم صنعتی B40XXL-6.4",
+    "en": "B40XXL-6.4 Rubber Timing Belt",
+    "badge": "صنعت خودرو",
+    "price": "$0.90",
+    "unit": "قیمت هر عدد",
+    "tiers": [
+      [
+        "۲ تا ۹ عدد",
+        "$0.90 / عدد"
+      ],
+      [
+        "۱۰ تا ۳۹ عدد",
+        "$0.80 / عدد"
+      ],
+      [
+        "۴۰ تا ۱۹۹ عدد",
+        "$0.75 / عدد"
+      ],
+      [
+        "۲۰۰ و بیشتر عدد",
+        "$0.65 / عدد"
+      ]
+    ],
+    "moq": "۲ عدد",
+    "chips": [
+      "صنعت خودرو"
+    ],
+    "imgs": [
+      "https://s.alicdn.com/@sc04/kf/Hb3c47f6112684a04a2924e6fc719fdfcj.png_960x960q80.jpg"
+    ],
+    "specs": [
+      [
+        "حداقل سفارش",
+        "۲ عدد"
+      ]
+    ],
+    "desc": "تسمه تایم صنعتی B40XXL-6.4؛ مشخصات، سازگاری و اصالت پیش از سفارش بررسی شود. آگهی در توضیحات حداقل ۱۰ عدد نیز ذکر کرده؛ پیش از سفارش استعلام شود.",
+    "supplier": "Yunqi Electromechanical Technology (Wuxi) Co., Ltd.",
+    "ship": "هزینه و شرایط ارسال باید استعلام شود.",
+    "url": "https://www.alibaba.com/x/1lBgO7k?ck=pdp"
+  },
+  298: {
+    "cat": "auto",
+    "catLabel": "صنعت خودرو",
+    "fa": "تسمه شیاردار خودرو 6PK1665",
+    "en": "PK Ribbed V Belt 6PK1665",
+    "badge": "صنعت خودرو",
+    "price": "$3.21",
+    "unit": "قیمت هر عدد",
+    "tiers": [
+      [
+        "۱۰۰ تا ۹۹۹ عدد",
+        "$3.21 / عدد"
+      ],
+      [
+        "۱۰۰۰ تا ۴۹۹۹ عدد",
+        "$2.71 / عدد"
+      ],
+      [
+        "۵۰۰۰ و بیشتر عدد",
+        "$2.59 / عدد"
+      ]
+    ],
+    "moq": "۱۰۰ عدد",
+    "chips": [
+      "صنعت خودرو"
+    ],
+    "imgs": [
+      "https://s.alicdn.com/@sc04/kf/Ha64c74c238a44f73b912f0370935e5303.jpg_960x960q80.jpg"
+    ],
+    "specs": [
+      [
+        "حداقل سفارش",
+        "۱۰۰ عدد"
+      ]
+    ],
+    "desc": "تسمه شیاردار خودرو 6PK1665؛ مشخصات، سازگاری و اصالت پیش از سفارش بررسی شود.",
+    "supplier": "Ningbo Fulong Synchronous Belt Co., Ltd.",
+    "ship": "هزینه و شرایط ارسال باید استعلام شود.",
+    "url": "https://www.alibaba.com/x/1lBgOl7?ck=pdp"
+  },
+  299: {
+    "cat": "auto",
+    "catLabel": "صنعت خودرو",
+    "fa": "لاستیک آفرود LT275/55R20",
+    "en": "LT275/55R20 All Terrain Tire",
+    "badge": "صنعت خودرو",
+    "price": "$156",
+    "unit": "قیمت هر عدد",
+    "tiers": [
+      [
+        "۱۰ تا ۴۹ عدد",
+        "$156 / عدد"
+      ],
+      [
+        "۵۰ و بیشتر عدد",
+        "$136 / عدد"
+      ]
+    ],
+    "moq": "۱۰ عدد",
+    "chips": [
+      "صنعت خودرو"
+    ],
+    "imgs": [
+      "https://s.alicdn.com/@sc04/kf/Ha1a17a021b374b5cb096c51e631b6fbeX.png_960x960q80.jpg"
+    ],
+    "specs": [
+      [
+        "حداقل سفارش",
+        "۱۰ عدد"
+      ]
+    ],
+    "desc": "لاستیک آفرود LT275/55R20؛ مشخصات، سازگاری و اصالت پیش از سفارش بررسی شود.",
+    "supplier": "Jinan Rising International Trading Co., Ltd.",
+    "ship": "هزینه و شرایط ارسال باید استعلام شود.",
+    "url": "https://www.alibaba.com/x/1lBgOlF?ck=pdp"
+  },
+  300: {
+    "cat": "auto",
+    "catLabel": "صنعت خودرو",
+    "fa": "لاستیک سواری ZMAX سایزهای مختلف",
+    "en": "ZMAX Tires 14–19 Inch",
+    "badge": "صنعت خودرو",
+    "price": "$23",
+    "unit": "قیمت هر عدد",
+    "tiers": [
+      [
+        "۱۰۰ تا ۱۹۹ عدد",
+        "$23 / عدد"
+      ],
+      [
+        "۲۰۰ و بیشتر عدد",
+        "$21 / عدد"
+      ]
+    ],
+    "moq": "۱۰۰ عدد",
+    "chips": [
+      "صنعت خودرو"
+    ],
+    "imgs": [
+      "https://s.alicdn.com/@sc04/kf/H8d700bd1c6e040c0aa78ef74bf0d2023n.jpg_960x960q80.jpg"
+    ],
+    "specs": [
+      [
+        "حداقل سفارش",
+        "۱۰۰ عدد"
+      ]
+    ],
+    "desc": "لاستیک سواری ZMAX سایزهای مختلف؛ مشخصات، سازگاری و اصالت پیش از سفارش بررسی شود.",
+    "supplier": "Qinghe County Kunlin Trading Co., Ltd",
+    "ship": "هزینه و شرایط ارسال باید استعلام شود.",
+    "url": "https://www.alibaba.com/x/1lBgOlJ?ck=pdp"
+  },
+  301: {
+    "cat": "auto",
+    "catLabel": "صنعت خودرو",
+    "fa": "لاستیک خودرو نو یا کارکرده عمده",
+    "en": "New or Used Car Tyres in Bulk",
+    "badge": "صنعت خودرو",
+    "price": "$2",
+    "unit": "قیمت هر عدد",
+    "tiers": [
+      [
+        "۱۰۰ و بیشتر عدد",
+        "$2 / عدد"
+      ]
+    ],
+    "moq": "۱۰۰ عدد",
+    "chips": [
+      "صنعت خودرو"
+    ],
+    "imgs": [
+      "https://s.alicdn.com/@sc04/kf/A214fb8e5c64841a2822c9e949068b19cQ.jpg_960x960q80.jpg"
+    ],
+    "specs": [
+      [
+        "حداقل سفارش",
+        "۱۰۰ عدد"
+      ]
+    ],
+    "desc": "لاستیک خودرو نو یا کارکرده عمده؛ مشخصات، سازگاری و اصالت پیش از سفارش بررسی شود.",
+    "supplier": "EE TRADE HOLDING",
+    "ship": "هزینه و شرایط ارسال باید استعلام شود.",
+    "url": "https://www.alibaba.com/x/1lBgOlN?ck=pdp"
+  },
+  302: {
+    "cat": "auto",
+    "catLabel": "صنعت خودرو",
+    "fa": "لاستیک یوکوهاما AE51B 215/55R17",
+    "en": "Yokohama AE51B 215/55R17 Tire",
+    "badge": "صنعت خودرو",
+    "price": "$65.99",
+    "unit": "قیمت هر عدد",
+    "tiers": [
+      [
+        "۱ تا ۹۹ عدد",
+        "$65.99 / عدد"
+      ],
+      [
+        "۱۰۰ و بیشتر عدد",
+        "$59.99 / عدد"
+      ]
+    ],
+    "moq": "۱ عدد",
+    "chips": [
+      "صنعت خودرو"
+    ],
+    "imgs": [
+      "https://s.alicdn.com/@sc04/kf/H4132ff0b2ace41379afb1c405e58bcf2w.jpg_960x960q80.jpg"
+    ],
+    "specs": [
+      [
+        "حداقل سفارش",
+        "۱ عدد"
+      ]
+    ],
+    "desc": "لاستیک یوکوهاما AE51B 215/55R17؛ مشخصات، سازگاری و اصالت پیش از سفارش بررسی شود.",
+    "supplier": "Changzhou Chengxin Automotive Fittings Co., Ltd.",
+    "ship": "هزینه و شرایط ارسال باید استعلام شود.",
+    "url": "https://www.alibaba.com/x/1lBgOlO?ck=pdp"
+  },
+  303: {
+    "cat": "auto",
+    "catLabel": "صنعت خودرو",
+    "fa": "لاستیک آفرود AT MT سایز ۱۶",
+    "en": "AT MT 235/70R16 LT245/75R16 Tire",
+    "badge": "صنعت خودرو",
+    "price": "$21.22",
+    "unit": "قیمت هر عدد",
+    "tiers": [
+      [
+        "۴ تا ۱۹۹۹ عدد",
+        "$21.22 / عدد"
+      ],
+      [
+        "۲۰۰۰ تا ۴۹۹۹ عدد",
+        "$19.21 / عدد"
+      ],
+      [
+        "۵۰۰۰ و بیشتر عدد",
+        "$15.21 / عدد"
+      ]
+    ],
+    "moq": "۴ عدد",
+    "chips": [
+      "صنعت خودرو"
+    ],
+    "imgs": [
+      "https://s.alicdn.com/@sc04/kf/H86a1ee9683604870bb8bcf90ddd58ee1i.jpg_960x960q80.jpg"
+    ],
+    "specs": [
+      [
+        "حداقل سفارش",
+        "۴ عدد"
+      ]
+    ],
+    "desc": "لاستیک آفرود AT MT سایز ۱۶؛ مشخصات، سازگاری و اصالت پیش از سفارش بررسی شود.",
+    "supplier": "Qingdao Wanlong Tire Technology Co., Ltd.",
+    "ship": "هزینه و شرایط ارسال باید استعلام شود.",
+    "url": "https://www.alibaba.com/x/1lBgO84?ck=pdp"
+  },
+  304: {
+    "cat": "auto",
+    "catLabel": "صنعت خودرو",
+    "fa": "لاستیک سواری کِبِک سایزهای مختلف",
+    "en": "Kebek Passenger Car Tires",
+    "badge": "صنعت خودرو",
+    "price": "$21",
+    "unit": "قیمت هر عدد",
+    "tiers": [
+      [
+        "۱۰۰ تا ۹۹۹۹ عدد",
+        "$21 / عدد"
+      ],
+      [
+        "۱۰۰۰۰ و بیشتر عدد",
+        "$14 / عدد"
+      ]
+    ],
+    "moq": "۱۰۰ عدد",
+    "chips": [
+      "صنعت خودرو"
+    ],
+    "imgs": [
+      "https://s.alicdn.com/@sc04/kf/He9b574339e194effa509d28ad9b955c4o.jpg_960x960q80.jpg"
+    ],
+    "specs": [
+      [
+        "حداقل سفارش",
+        "۱۰۰ عدد"
+      ]
+    ],
+    "desc": "لاستیک سواری کِبِک سایزهای مختلف؛ مشخصات، سازگاری و اصالت پیش از سفارش بررسی شود.",
+    "supplier": "Qingdao Kebek Tire Co., Ltd.",
+    "ship": "هزینه و شرایط ارسال باید استعلام شود.",
+    "url": "https://www.alibaba.com/x/1lBgOlR?ck=pdp"
+  },
+  305: {
+    "cat": "auto",
+    "catLabel": "صنعت خودرو",
+    "fa": "لاستیک رادیال سواری 195/65R15",
+    "en": "195/65R15 Radial Passenger Car Tire",
+    "badge": "صنعت خودرو",
+    "price": "$12",
+    "unit": "قیمت هر عدد",
+    "tiers": [
+      [
+        "۴ و بیشتر عدد",
+        "$12 / عدد"
+      ]
+    ],
+    "moq": "۴ عدد",
+    "chips": [
+      "صنعت خودرو"
+    ],
+    "imgs": [
+      "https://s.alicdn.com/@sc04/kf/Ha156462594e0453a8368576a48dc9fa89.jpg_960x960q80.jpg"
+    ],
+    "specs": [
+      [
+        "حداقل سفارش",
+        "۴ عدد"
+      ]
+    ],
+    "desc": "لاستیک رادیال سواری 195/65R15؛ مشخصات، سازگاری و اصالت پیش از سفارش بررسی شود.",
+    "supplier": "Hubei Aulice Tyre Co., Ltd.",
+    "ship": "هزینه و شرایط ارسال باید استعلام شود.",
+    "url": "https://www.alibaba.com/x/1lBgO8A?ck=pdp"
+  },
   /*__NEXT__*/
 };
 
@@ -4961,5 +8995,6 @@ const CATEGORIES = [
   { key: "elevator", label: "آسانسور" },
   { key: "kitchen", label: "آشپزخانه" },
   { key: "hvac", label: "گرمایش و سرمایش" },
-  { key: "stone", label: "صنعت سنگ و بتن" }
+  { key: "stone", label: "صنعت سنگ و بتن" },
+  { key: "auto", label: "صنعت خودرو" }
 ];
